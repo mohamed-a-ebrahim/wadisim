@@ -1,6 +1,6 @@
 # Contributing
 
-WadiSim is parked: it is not actively maintained.
+WadiSim is a research prototype. It is not under active development at the moment.
 
 - **Bug reports are welcome**, as [issues](https://github.com/mohamed-a-ebrahim/wadisim/issues). There is no promise of a reply or a fix.
 - **Code contributions are not accepted.** Pull requests will be closed without review. The [MIT licence](LICENSE) lets you fork the repository and take it further yourself.

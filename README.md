@@ -8,7 +8,7 @@ Flood scenarios for a neighbourhood, in the browser. WadiSim runs a flood over r
 
 > **Not for emergency or operational decisions.** WadiSim is a research prototype. Its results have never been compared with a real flood. Do not use it to warn, evacuate, design protection, insure or plan.
 
-**Status: parked.** It works and it is documented, and it is not actively maintained. Development stopped in December 2026.
+**Status: research prototype.** It works and it is documented. It is not under active development at the moment.
 
 ## What a barrier changes
 
