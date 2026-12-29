@@ -1,0 +1,538 @@
+{
+  "cadastre_buildings_46005": {
+    "path": "data/raw/catastro/A.ES.SDGC.BU.46005.zip",
+    "url": "https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/46/46005-ALAQUAS/A.ES.SDGC.BU.46005.zip",
+    "status": "downloaded",
+    "bytes": 1458916,
+    "sha256": "fc30da5703a411a07a010473b23eacc6b787c05d0ee1af697114ccdc9c21c417",
+    "etag": "\"5f3bb8397c31dd1:0\"",
+    "last_modified": "Fri, 21 Aug 2026 14:49:10 GMT",
+    "date": "Wed, 25 Nov 2026 08:20:03 GMT",
+    "members": [
+      {
+        "name": "A.ES.SDGC.BU.46005.building.gml",
+        "bytes": 11504432,
+        "modified": "2026-08-21",
+        "sha256": "13adf90e268862284e2342cd55cc7ffadf7326b898ebaf806eb7977b391eb5d4"
+      },
+      {
+        "name": "A.ES.SDGC.BU.46005.buildingpart.gml",
+        "bytes": 23002384,
+        "modified": "2026-08-21",
+        "sha256": "17892b28c02cdbbc23a433539904fe0f8d564c526845cf0168768b406e9091fb"
+      },
+      {
+        "name": "A.ES.SDGC.BU.46005.otherconstruction.gml",
+        "bytes": 73124,
+        "modified": "2026-08-21",
+        "sha256": "cccec7b388fad89cb9aee2b1e1684fbbc0ea48066630828984de6c38d669ddbb"
+      },
+      {
+        "name": "A.ES.SDGC.BU.MD.46005.xml",
+        "bytes": 20010,
+        "modified": "2026-08-21",
+        "sha256": "a1ecc753d5e0f096acab3c07141454628dfa6f304126b2ae8f1bf4093d993ff7"
+      }
+    ]
+  },
+  "cadastre_parcels_46005": {
+    "path": "data/raw/catastro/A.ES.SDGC.CP.46005.zip",
+    "url": "https://www.catastro.hacienda.gob.es/INSPIRE/CadastralParcels/46/46005-ALAQUAS/A.ES.SDGC.CP.46005.zip",
+    "status": "downloaded",
+    "bytes": 583770,
+    "sha256": "02db7822919afdc4c960ad4d2d232064d2708620554084a066321024528a1b8d",
+    "etag": "\"f12260af6a31dd1:0\"",
+    "last_modified": "Fri, 21 Aug 2026 12:43:36 GMT",
+    "date": "Wed, 25 Nov 2026 08:20:07 GMT",
+    "members": [
+      {
+        "name": "A.ES.SDGC.CP.46005.cadastralparcel.gml",
+        "bytes": 6198502,
+        "modified": "2026-08-21",
+        "sha256": "f9075ee4180bebdba77a420ad349fc93c3b1978102908d59fd8f1a7001524ae4"
+      },
+      {
+        "name": "A.ES.SDGC.CP.46005.cadastralzoning.gml",
+        "bytes": 866951,
+        "modified": "2026-08-21",
+        "sha256": "aa47cf54b6324917d1e22ec82aae346d5c4e1b62f89be8f07646c3196e91693e"
+      },
+      {
+        "name": "A.ES.SDGC.CP.MD..46005.xml",
+        "bytes": 25498,
+        "modified": "2026-08-21",
+        "sha256": "99f4825dc48316d1e304f6da6709d9139c297925b8974391672c67e7e191e638"
+      }
+    ]
+  },
+  "cadastre_buildings_46021": {
+    "path": "data/raw/catastro/A.ES.SDGC.BU.46021.zip",
+    "url": "https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/46/46021-ALDAIA/A.ES.SDGC.BU.46021.zip",
+    "status": "downloaded",
+    "bytes": 2001839,
+    "sha256": "a34e15f8b336097e5ad9545afb3fd3a18ea5c0f08cca443ba21ccecba5ba98b4",
+    "etag": "\"9744faa7d31dd1:0\"",
+    "last_modified": "Fri, 21 Aug 2026 14:59:28 GMT",
+    "date": "Wed, 25 Nov 2026 08:20:11 GMT",
+    "members": [
+      {
+        "name": "A.ES.SDGC.BU.46021.building.gml",
+        "bytes": 17051387,
+        "modified": "2026-08-21",
+        "sha256": "eab4e8ede60d7f4dd0dd0069bb55a5ad137355861a631e2c1643f7975d8b60b7"
+      },
+      {
+        "name": "A.ES.SDGC.BU.46021.buildingpart.gml",
+        "bytes": 29826150,
+        "modified": "2026-08-21",
+        "sha256": "cb3b219cc0c26ad74de2b7072c1b7e8eb254d3af970316d61e92bd4a074e7c62"
+      },
+      {
+        "name": "A.ES.SDGC.BU.46021.otherconstruction.gml",
+        "bytes": 186676,
+        "modified": "2026-08-21",
+        "sha256": "13e26ae0169118321cc41ed312d91d07716f384ca75a15966a0e4b7edcae84bc"
+      },
+      {
+        "name": "A.ES.SDGC.BU.MD.46021.xml",
+        "bytes": 20009,
+        "modified": "2026-08-21",
+        "sha256": "3cfe5ed020d6cb32bfa423adc65c627c3900a32b142b8125549c52c907f6b7c3"
+      }
+    ]
+  },
+  "cadastre_parcels_46021": {
+    "path": "data/raw/catastro/A.ES.SDGC.CP.46021.zip",
+    "url": "https://www.catastro.hacienda.gob.es/INSPIRE/CadastralParcels/46/46021-ALDAIA/A.ES.SDGC.CP.46021.zip",
+    "status": "downloaded",
+    "bytes": 1377061,
+    "sha256": "d995f1c59544b81f4eaf0c36fce8bc8ba5d79c506bc9b5d3d1c3f0f0f614f55d",
+    "etag": "\"fc66fc26a31dd1:0\"",
+    "last_modified": "Fri, 21 Aug 2026 12:44:08 GMT",
+    "date": "Wed, 25 Nov 2026 08:20:23 GMT",
+    "members": [
+      {
+        "name": "A.ES.SDGC.CP.46021.cadastralparcel.gml",
+        "bytes": 14400489,
+        "modified": "2026-08-21",
+        "sha256": "8432163a1a65d4a79b91c962513632a290e1a5c9212eb8c420e48d8d44d12f07"
+      },
+      {
+        "name": "A.ES.SDGC.CP.46021.cadastralzoning.gml",
+        "bytes": 1169708,
+        "modified": "2026-08-21",
+        "sha256": "d5263f9b04d6be11a80d07906b6945c9a723a9e98b48795f1665d34ef6b78e80"
+      },
+      {
+        "name": "A.ES.SDGC.CP.MD..46021.xml",
+        "bytes": 25496,
+        "modified": "2026-08-21",
+        "sha256": "760691f7f7558109b4e2396153f1fc9c81bd2ed73d660121ab187f0f1af976fa"
+      }
+    ]
+  },
+  "cadastre_buildings_46096": {
+    "path": "data/raw/catastro/A.ES.SDGC.BU.46096.zip",
+    "url": "https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/46/46096-CATARROJA/A.ES.SDGC.BU.46096.zip",
+    "status": "downloaded",
+    "bytes": 2026754,
+    "sha256": "62802f04b7baeb8dceb18a04f78035f0ead63d1fb5b11f99bf35072198002ba9",
+    "etag": "\"a57ad1b48431dd1:0\"",
+    "last_modified": "Fri, 21 Aug 2026 15:49:53 GMT",
+    "date": "Wed, 25 Nov 2026 08:20:29 GMT",
+    "members": [
+      {
+        "name": "A.ES.SDGC.BU.46096.building.gml",
+        "bytes": 17755644,
+        "modified": "2026-08-21",
+        "sha256": "1f46d256d06caf591b9a3f8d3380123e8cddb4b294fb2013e0a39216de34e9e1"
+      },
+      {
+        "name": "A.ES.SDGC.BU.46096.buildingpart.gml",
+        "bytes": 32504666,
+        "modified": "2026-08-21",
+        "sha256": "0a03d8958dd11b8cec0fc9cbd6313b981cb29e123bfeeddf620c1d498a22244f"
+      },
+      {
+        "name": "A.ES.SDGC.BU.46096.otherconstruction.gml",
+        "bytes": 200494,
+        "modified": "2026-08-21",
+        "sha256": "b4e8878aa307adffacf1d8f4783a5a7b3847141cfd4347d535dd4737eb05c847"
+      },
+      {
+        "name": "A.ES.SDGC.BU.MD.46096.xml",
+        "bytes": 20013,
+        "modified": "2026-08-21",
+        "sha256": "83253132d77639ae4ef769dd70e8ff917a4d345c3bbbf6cbb626e5c8e291f21b"
+      }
+    ]
+  },
+  "cadastre_parcels_46096": {
+    "path": "data/raw/catastro/A.ES.SDGC.CP.46096.zip",
+    "url": "https://www.catastro.hacienda.gob.es/INSPIRE/CadastralParcels/46/46096-CATARROJA/A.ES.SDGC.CP.46096.zip",
+    "status": "downloaded",
+    "bytes": 1242341,
+    "sha256": "f3c2fb49a4f136156f92aae003a85bacee080cbb5aa95d9b0d3c7df9b428fda8",
+    "etag": "\"157a4a426b31dd1:0\"",
+    "last_modified": "Fri, 21 Aug 2026 12:47:43 GMT",
+    "date": "Wed, 25 Nov 2026 08:20:39 GMT",
+    "members": [
+      {
+        "name": "A.ES.SDGC.CP.46096.cadastralparcel.gml",
+        "bytes": 14606014,
+        "modified": "2026-08-21",
+        "sha256": "365a39626e5abfc742a4add537205168b893e4394dc8e67949915c739a841c82"
+      },
+      {
+        "name": "A.ES.SDGC.CP.46096.cadastralzoning.gml",
+        "bytes": 924855,
+        "modified": "2026-08-21",
+        "sha256": "5b4ae0fd5fb75ca85abaab5555bad31352b85b3ee996e6c3cc1b23958f8e5c82"
+      },
+      {
+        "name": "A.ES.SDGC.CP.MD..46096.xml",
+        "bytes": 25499,
+        "modified": "2026-08-21",
+        "sha256": "d07db53e056abef10d5d2f2bc84a878c761e59bcb3dfd933e74860bae46d1c38"
+      }
+    ]
+  },
+  "cadastre_buildings_46188": {
+    "path": "data/raw/catastro/A.ES.SDGC.BU.46188.zip",
+    "url": "https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/46/46188-PAIPORTA/A.ES.SDGC.BU.46188.zip",
+    "status": "kept",
+    "bytes": 1575782,
+    "sha256": "b356e3922e3a9429d9868162edb472ee555aa4c6d7b3f6cf0c7315f75cb09bd2",
+    "members": [
+      {
+        "name": "A.ES.SDGC.BU.46188.building.gml",
+        "bytes": 10817694,
+        "modified": "2026-08-21",
+        "sha256": "3edd5e2502b066fb587897bb307a72b66c45a1b0b032d75f7e915f641b00f2d8"
+      },
+      {
+        "name": "A.ES.SDGC.BU.46188.buildingpart.gml",
+        "bytes": 25588184,
+        "modified": "2026-08-21",
+        "sha256": "587ec01d6657deeada332eec7afb2b7e78fff0e38e664d1651f01d67260e9854"
+      },
+      {
+        "name": "A.ES.SDGC.BU.46188.otherconstruction.gml",
+        "bytes": 271137,
+        "modified": "2026-08-21",
+        "sha256": "f6abe38c6f04b1fc8d856a667228a5314b44a1f0dce86baaffad17f11efe9557"
+      },
+      {
+        "name": "A.ES.SDGC.BU.MD.46188.xml",
+        "bytes": 20011,
+        "modified": "2026-08-21",
+        "sha256": "5cf398a26817b9e1b0fae82b5b632c7b32a411036be16a83d350dfc2bb73ac53"
+      }
+    ]
+  },
+  "cadastre_parcels_46188": {
+    "path": "data/raw/catastro/A.ES.SDGC.CP.46188.zip",
+    "url": "https://www.catastro.hacienda.gob.es/INSPIRE/CadastralParcels/46/46188-PAIPORTA/A.ES.SDGC.CP.46188.zip",
+    "status": "kept",
+    "bytes": 621596,
+    "sha256": "0a0e8419dd1ad51b19f68104685d85564d4ac759a811a8f4c2faa9f5bb1673be",
+    "members": [
+      {
+        "name": "A.ES.SDGC.CP.46188.cadastralparcel.gml",
+        "bytes": 6693341,
+        "modified": "2026-08-21",
+        "sha256": "b629d6cb6cd58fac99fffb2de7f5c3e2113fd1fda12fc2bd187437842214b5ee"
+      },
+      {
+        "name": "A.ES.SDGC.CP.46188.cadastralzoning.gml",
+        "bytes": 895950,
+        "modified": "2026-08-21",
+        "sha256": "1d4e3b55084822e6136c38be3aea7a407ec407e19ebace3e01142f28b58012ad"
+      },
+      {
+        "name": "A.ES.SDGC.CP.MD..46188.xml",
+        "bytes": 25499,
+        "modified": "2026-08-21",
+        "sha256": "4eaf9a77fa9999df2f584bb6da8a7bc4dc8f0c8596a8c34a9e58c806aeb76040"
+      }
+    ]
+  },
+  "cadastre_buildings_46195": {
+    "path": "data/raw/catastro/A.ES.SDGC.BU.46195.zip",
+    "url": "https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/46/46195-PICANYA/A.ES.SDGC.BU.46195.zip",
+    "status": "downloaded",
+    "bytes": 1051377,
+    "sha256": "68dacb1dfb8d3a5868095d54929004a25745ff347c19a0e425cf650dc4df6ac5",
+    "etag": "\"1d84d88d9031dd1:0\"",
+    "last_modified": "Fri, 21 Aug 2026 17:14:41 GMT",
+    "date": "Wed, 25 Nov 2026 08:20:45 GMT",
+    "members": [
+      {
+        "name": "A.ES.SDGC.BU.46195.building.gml",
+        "bytes": 7093496,
+        "modified": "2026-08-21",
+        "sha256": "5c89c9a4c1a79db7431a7cdbcb53ee149df155e4e6c94395722e514bb4205a27"
+      },
+      {
+        "name": "A.ES.SDGC.BU.46195.buildingpart.gml",
+        "bytes": 16177952,
+        "modified": "2026-08-21",
+        "sha256": "471de991145dec3e6f0cc8a088af5baab0ba75d0b3f29cb1da8509c2b248bb04"
+      },
+      {
+        "name": "A.ES.SDGC.BU.46195.otherconstruction.gml",
+        "bytes": 324547,
+        "modified": "2026-08-21",
+        "sha256": "cdbe55541f6d848ff8dbeb3c464e7da6d16293fa6e9019377b75614f54551f4e"
+      },
+      {
+        "name": "A.ES.SDGC.BU.MD.46195.xml",
+        "bytes": 20011,
+        "modified": "2026-08-21",
+        "sha256": "f02fc90d450dfe111f3abe1dcfae613e8f8a75a6dda00e902662f822ee2e6c75"
+      }
+    ]
+  },
+  "cadastre_parcels_46195": {
+    "path": "data/raw/catastro/A.ES.SDGC.CP.46195.zip",
+    "url": "https://www.catastro.hacienda.gob.es/INSPIRE/CadastralParcels/46/46195-PICANYA/A.ES.SDGC.CP.46195.zip",
+    "status": "downloaded",
+    "bytes": 647305,
+    "sha256": "eab84655947fccfddb5c9e375d647ee70df6d6014568ce75a93cfb82879f667d",
+    "etag": "\"e72990356c31dd1:0\"",
+    "last_modified": "Fri, 21 Aug 2026 12:54:31 GMT",
+    "date": "Wed, 25 Nov 2026 08:20:55 GMT",
+    "members": [
+      {
+        "name": "A.ES.SDGC.CP.46195.cadastralparcel.gml",
+        "bytes": 6701639,
+        "modified": "2026-08-21",
+        "sha256": "28f48395b9adc4135a933950f04bd62665c1af476709e757eef6d80946abbaba"
+      },
+      {
+        "name": "A.ES.SDGC.CP.46195.cadastralzoning.gml",
+        "bytes": 667104,
+        "modified": "2026-08-21",
+        "sha256": "7a9911cc2ed0d52fd4067eb8e0f67dbf2d74c2776a333a4ae6c46ca0167a53c9"
+      },
+      {
+        "name": "A.ES.SDGC.CP.MD..46195.xml",
+        "bytes": 25499,
+        "modified": "2026-08-21",
+        "sha256": "e9f00f4be61b4b6a547ea68a158adeafee77067dbf133684aeb0d2bbba270936"
+      }
+    ]
+  },
+  "cadastre_buildings_46246": {
+    "path": "data/raw/catastro/A.ES.SDGC.BU.46246.zip",
+    "url": "https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/46/46246-TORRENT/A.ES.SDGC.BU.46246.zip",
+    "status": "downloaded",
+    "bytes": 8704271,
+    "sha256": "21d5da74453db32dfbf4426726e6309e41a65497c3cd3380563ccf3e94b5c9b2",
+    "etag": "\"201ca6229631dd1:0\"",
+    "last_modified": "Fri, 21 Aug 2026 17:54:38 GMT",
+    "date": "Wed, 25 Nov 2026 08:20:57 GMT",
+    "members": [
+      {
+        "name": "A.ES.SDGC.BU.46246.building.gml",
+        "bytes": 65808731,
+        "modified": "2026-08-21",
+        "sha256": "b881cad9afecd54b44963448a6a4cc5e3700f0fbf61193384706b6127f9a1b6a"
+      },
+      {
+        "name": "A.ES.SDGC.BU.46246.buildingpart.gml",
+        "bytes": 120917529,
+        "modified": "2026-08-21",
+        "sha256": "18bcbe50402e7256e65f1132b752b486358e7afb8b9afcd2d00ce52e131e8a41"
+      },
+      {
+        "name": "A.ES.SDGC.BU.46246.otherconstruction.gml",
+        "bytes": 13047630,
+        "modified": "2026-08-21",
+        "sha256": "12c902742e4fb6d862315c064ade5b2f0a81e3bea9878accfc31c6a8169b57bb"
+      },
+      {
+        "name": "A.ES.SDGC.BU.MD.46246.xml",
+        "bytes": 20010,
+        "modified": "2026-08-21",
+        "sha256": "baccc4bdc1ec47f3e12ea78f598c2c45517f4c70396769c780aaa98014f9fb82"
+      }
+    ]
+  },
+  "cadastre_parcels_46246": {
+    "path": "data/raw/catastro/A.ES.SDGC.CP.46246.zip",
+    "url": "https://www.catastro.hacienda.gob.es/INSPIRE/CadastralParcels/46/46246-TORRENT/A.ES.SDGC.CP.46246.zip",
+    "status": "downloaded",
+    "bytes": 6571758,
+    "sha256": "5ed654f90888a97755681f11385085cebb5ef5732c97fccd38b9a695f8606d8b",
+    "etag": "\"e8ece1af6c31dd1:0\"",
+    "last_modified": "Fri, 21 Aug 2026 12:57:56 GMT",
+    "date": "Wed, 25 Nov 2026 08:21:40 GMT",
+    "members": [
+      {
+        "name": "A.ES.SDGC.CP.46246.cadastralparcel.gml",
+        "bytes": 52822705,
+        "modified": "2026-08-21",
+        "sha256": "8a349164bb680e81cb4806a789c43590c3bceaae2a69e0412834d3d823013f9b"
+      },
+      {
+        "name": "A.ES.SDGC.CP.46246.cadastralzoning.gml",
+        "bytes": 5570583,
+        "modified": "2026-08-21",
+        "sha256": "6062c40b798d50141122a7679aa746bb6fc18dfdab5ce84e672eb669f51ee023"
+      },
+      {
+        "name": "A.ES.SDGC.CP.MD..46246.xml",
+        "bytes": 25496,
+        "modified": "2026-08-21",
+        "sha256": "590b90f5feb607f8d6f447e7bd926bd2bcfde30735f56a78b8008f277ad461d1"
+      }
+    ]
+  },
+  "cadastre_buildings_46900": {
+    "path": "data/raw/catastro/A.ES.SDGC.BU.46900.zip",
+    "url": "https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/46/46900-VALENCIA/A.ES.SDGC.BU.46900.zip",
+    "status": "downloaded",
+    "bytes": 35915979,
+    "sha256": "55fd72416544006495649609a6228f247001ce0eb253fd040dc5ab184f6b3ca0",
+    "etag": "\"30e4cbb79931dd1:0\"",
+    "last_modified": "Fri, 21 Aug 2026 18:20:17 GMT",
+    "date": "Wed, 25 Nov 2026 08:21:49 GMT",
+    "members": [
+      {
+        "name": "A.ES.SDGC.BU.46900.building.gml",
+        "bytes": 179750547,
+        "modified": "2026-08-21",
+        "sha256": "4970fe1cef26338ebccf876ddcb1308e71f646d37712d7a2afcfd9324757876b"
+      },
+      {
+        "name": "A.ES.SDGC.BU.46900.buildingpart.gml",
+        "bytes": 563165032,
+        "modified": "2026-08-21",
+        "sha256": "e21f189fac1794e51ca21e7ba340138a146b1b276e904e703afcfd3fdef1ad0c"
+      },
+      {
+        "name": "A.ES.SDGC.BU.46900.otherconstruction.gml",
+        "bytes": 2060865,
+        "modified": "2026-08-21",
+        "sha256": "3928818359d96e8a82762ab565d547dce6e5077e9f93a3e23f8575f3d634de27"
+      },
+      {
+        "name": "A.ES.SDGC.BU.MD.46900.xml",
+        "bytes": 20012,
+        "modified": "2026-08-21",
+        "sha256": "6fce8d634153f5a0f20aaddb36913d388ad7539b0668cd87ad140d06c4b7a1fe"
+      }
+    ]
+  },
+  "cadastre_parcels_46900": {
+    "path": "data/raw/catastro/A.ES.SDGC.CP.46900.zip",
+    "url": "https://www.catastro.hacienda.gob.es/INSPIRE/CadastralParcels/46/46900-VALENCIA/A.ES.SDGC.CP.46900.zip",
+    "status": "downloaded",
+    "bytes": 15176172,
+    "sha256": "e51102d182ba0ad678ddbd86c9d1a7e4fbc787f28f1074645cbcbe0df31c4ca4",
+    "etag": "\"869d23cd6c31dd1:0\"",
+    "last_modified": "Fri, 21 Aug 2026 12:58:45 GMT",
+    "date": "Wed, 25 Nov 2026 08:24:00 GMT",
+    "members": [
+      {
+        "name": "A.ES.SDGC.CP.46900.cadastralparcel.gml",
+        "bytes": 130736980,
+        "modified": "2026-08-21",
+        "sha256": "95c4c20b5b1e9a5cf20b27d4d889d6be1ec9891989d4198b17d63325a44bedde"
+      },
+      {
+        "name": "A.ES.SDGC.CP.46900.cadastralzoning.gml",
+        "bytes": 19065871,
+        "modified": "2026-08-21",
+        "sha256": "86b2d639240475cfacff6bdfff01fbd9cae4f5f55d97f365d05dc6dc18ae17c6"
+      },
+      {
+        "name": "A.ES.SDGC.CP.MD..46900.xml",
+        "bytes": 25498,
+        "modified": "2026-08-21",
+        "sha256": "ea7668a87121b3b8480e7585047701170c06430c0ab8f7b51fa6424d7ca881c8"
+      }
+    ]
+  },
+  "terrain": {
+    "sheet_url": "https://descargas.icv.gva.es/dcd/03_mde/02_mdt/2015_PVAL_0100/01_Malla/01_25830_01_Hoja_CV50_03_TIF/030201_MDT_2015PVAL0100_25830_01_Hoja_CV50_0722.tif",
+    "path": "data/raw/icv/030201_MDT_2015PVAL0100_hoja_0722_window_717000_4365500_723000_4369500.tif",
+    "sheet": {
+      "etag": "\"52057ce0-64e4fc4e7879a\"",
+      "last_modified": "Tue, 31 Mar 2026 10:52:53 GMT",
+      "content_length": 1376091360,
+      "accept_ranges": "bytes",
+      "head_date": "Wed, 25 Nov 2026 08:25:51 GMT",
+      "width": 29360,
+      "height": 19460,
+      "tie_point_as_written": [
+        713110.5,
+        4376099.5
+      ],
+      "cell_size": [
+        1.0,
+        1.0
+      ],
+      "strip_table_at": 1375935152,
+      "strip_table_bytes": 156208
+    },
+    "window": {
+      "col_off": 3890,
+      "row_off": 6600,
+      "width": 6000,
+      "height": 4000,
+      "whole_strips_bytes": 289090858,
+      "planned_prefix_bytes": 168000000,
+      "prefix_wanted_bytes_per_row": 39560,
+      "requests": 42,
+      "bytes_received": 168569176,
+      "rounds": 1,
+      "seconds": 311.0,
+      "prefix_bytes_used_min": 39358,
+      "prefix_bytes_used_max": 40780,
+      "prefix_bytes_used_sum": 160190981
+    },
+    "status": "extracted",
+    "write_options": "GTiff, Float32, DEFLATE zlevel 9, predictor 3, tiled 512x512",
+    "read": "By the start of each strip (tools/sites/paiporta-domain/strips.py): multi-range requests of 100 rows, LZW decoded by this site's own decoder up to the box's east edge",
+    "bytes": 51765602,
+    "sha256": "9bcf12010eba4355f47405dbcb724d3d863ba4823bc3b8f1b9de067fe7671829",
+    "values_sha256": "6f433a326aedd07417d5ad7e2de6480af575d9805665b3e3a2d53a1de38d06fc",
+    "nodata": -9999.0,
+    "nodata_cells": 0,
+    "min": 10.765201568603516,
+    "max": 94.13629150390625,
+    "pilot_window_check": {
+      "pilot_file": "data/raw/icv/030201_MDT_2015PVAL0100_hoja_0722_window_721600_4366900_722600_4367900.tif",
+      "cells": 1000000,
+      "bit_identical": true
+    }
+  },
+  "osm_highway": {
+    "path": "data/raw/osm/overpass_highway_paiporta-domain.json",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "query": "[out:json][timeout:60];way[\"highway\"](39.41,-0.48,39.448,-0.408);out geom;",
+    "status": "downloaded",
+    "bytes": 4417198,
+    "sha256": "d9750e91fba18425414a5dcb4c49a470d3e70a4ce0d88b195e7d849c99c1766d",
+    "osm_base": "2026-11-25T08:31:06Z",
+    "generator": "Overpass API 0.7.62.11 87bfad18",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+    "ways": 6106,
+    "date": "Wed, 25 Nov 2026 08:32:40 GMT"
+  },
+  "osm_waterway": {
+    "path": "data/raw/osm/overpass_waterway_paiporta-domain.json",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "query": "[out:json][timeout:60];way[\"waterway\"](39.41,-0.48,39.448,-0.408);out geom;",
+    "status": "downloaded",
+    "bytes": 190403,
+    "sha256": "5b46b56ba2e0d851a8662742e6b265a557f72c947946808bae6a9aeaa81c3f06",
+    "osm_base": "2026-11-25T08:32:04Z",
+    "generator": "Overpass API 0.7.62.11 87bfad18",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+    "ways": 271,
+    "date": "Wed, 25 Nov 2026 08:33:21 GMT"
+  }
+}

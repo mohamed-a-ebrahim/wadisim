@@ -1,0 +1,1350 @@
+{
+  "siteId": "paiporta-domain",
+  "packageVersion": 1,
+  "files": {
+    "building_parts.json": {
+      "bytes": 17076528,
+      "sha256": "82dcc00823a68344144b0432fdbdc00c4ca482dc1ac461dd6936b5c1b63bbdc1"
+    },
+    "buildings.json": {
+      "bytes": 7414262,
+      "sha256": "986a69816154e70bf83cd42dfe4aed528aa3298dccf98bea03867b9517ff9df4"
+    },
+    "network.json": {
+      "bytes": 2836258,
+      "sha256": "62cb6f93d389dd34bdf98ae8d984b94eb51129dd310c8fdb322763b624b0bc29"
+    },
+    "parcels.json": {
+      "bytes": 8028411,
+      "sha256": "09f724b799c63770fe27e6e72a962f97848e004a2bd3ce8995b39bc288f59cc3"
+    },
+    "roads.json": {
+      "bytes": 1591292,
+      "sha256": "3e8172dbaeda2d3fbe7305bf19149219d76f00d632f882e0b8f11c77e4a859e5"
+    },
+    "site.json": {
+      "bytes": 31049,
+      "sha256": "0f6d5d080f46be3578ad53b7e25de183f68a4fcd69608845b5a57369a2f0efb3"
+    },
+    "terrain-cog.tif": {
+      "bytes": 70592246,
+      "sha256": "1d9e55789eb78014684504e5068441ce1b754531d5e1f08f52043235110c1f60"
+    },
+    "terrain-mask.u8": {
+      "bytes": 24000000,
+      "sha256": "d05f25f38d3b7eac5f7e504425bd2da005497d9fa32cbb4a66c75f03cdff89dd"
+    },
+    "terrain.f32": {
+      "bytes": 96000000,
+      "sha256": "6f433a326aedd07417d5ad7e2de6480af575d9805665b3e3a2d53a1de38d06fc"
+    }
+  },
+  "terrainCog": {
+    "file": "terrain-cog.tif",
+    "problems": [],
+    "tileSize": [
+      512,
+      512
+    ],
+    "overviews": {
+      "factors": [
+        2,
+        4,
+        8,
+        16
+      ],
+      "resampling": "the mean of the cells"
+    }
+  },
+  "contractErrors": [],
+  "terrain": {
+    "grid": {
+      "nx": 6000,
+      "ny": 4000,
+      "cellSize": 1.0
+    },
+    "extentEqualsTheBox": true,
+    "minHeight": 10.765201568603516,
+    "maxHeight": 94.13629150390625,
+    "maskClasses": [
+      {
+        "value": 0,
+        "label": "as published"
+      },
+      {
+        "value": 1,
+        "label": "as published, cell centre under a building part footprint: interpolated by the publisher (reasoned, not known)"
+      }
+    ],
+    "maskCellCounts": {
+      "0": 21276899,
+      "1": 2723101
+    },
+    "maskCountsMatchTheManifest": true,
+    "originInsideTheBox": true
+  },
+  "layers": {
+    "buildings": {
+      "count": 8972,
+      "geometry": "multipolygon",
+      "sortedByIdentity": true,
+      "coordinatesOnMillimetre": true,
+      "invalidPolygons": [],
+      "ringsWithWrongDirection": 0,
+      "withHoles": 674,
+      "polygons": 10724,
+      "featuresOfSeveralPolygons": {
+        "count": 1196,
+        "mostPolygonsInOneFeature": 56,
+        "identities": [
+          "000130300YJ26E",
+          "000210100YJ26E",
+          "000301000YJ26G",
+          "000730100YJ26E",
+          "000800100YJ26G",
+          "001120200YJ26E",
+          "001200100YJ26G",
+          "001300100YJ26G",
+          "001311200YJ16H",
+          "001330100YJ26E",
+          "00163A600YJ26G",
+          "00163B600YJ26G",
+          "00173A100YJ26G",
+          "001810100YJ26G",
+          "001810200YJ26G",
+          "001810500YJ26G",
+          "001810600YJ26G",
+          "001910300YJ26E",
+          "0284501YJ2608S",
+          "0385501YJ2608N",
+          "0483405YJ2608S",
+          "0483406YJ2608S",
+          "0581402YJ2608S",
+          "0581403YJ2608S",
+          "0581404YJ2608S",
+          "0582103YJ2608S",
+          "0582305YJ2608S",
+          "0583804YJ2608S",
+          "0678701YJ2607N",
+          "0680503YJ2608S",
+          "0681301YJ2608S",
+          "0682402YJ2608S",
+          "0682404YJ2608S",
+          "0682407YJ2608S",
+          "0682409YJ2608S",
+          "0682804YJ2608S",
+          "0682806YJ2608S",
+          "0683105YJ2608S",
+          "0683207YJ2608S",
+          "0683609YJ2608S",
+          "0684403YJ2608S",
+          "0684412YJ2608S",
+          "0684413YJ2608S",
+          "0684814YJ2608S",
+          "0685604YJ2608N",
+          "0685605YJ2608N",
+          "0687605YJ2608N",
+          "0782914YJ2608S",
+          "0783111YJ2608S",
+          "0783711YJ2608S",
+          "0783715YJ2608S",
+          "0784906YJ2608S",
+          "0784915YJ2608S",
+          "0784916YJ2608S",
+          "0784917YJ2608S",
+          "0785102YJ2608N",
+          "0785104YJ2608N",
+          "0785108YJ2608N",
+          "0785905YJ2608N",
+          "0785915YJ2608N"
+        ]
+      },
+      "featuresWhosePolygonsOverlap": {
+        "count": 0,
+        "list": []
+      },
+      "featuresWhosePolygonsShareABoundaryLine": {
+        "count": 0,
+        "list": []
+      },
+      "entirelyInsideTheBox": 8861,
+      "crossingTheBoxEdge": 111,
+      "entirelyOutsideTheBox": 0,
+      "missingValues": {
+        "constructionYear": 9,
+        "currentUse": 27
+      },
+      "relations": {
+        "parcel": {
+          "to": "parcels",
+          "withATarget": 8972,
+          "distinctTargets": 8972
+        }
+      }
+    },
+    "building_parts": {
+      "count": 36231,
+      "geometry": "polygon",
+      "sortedByIdentity": true,
+      "coordinatesOnMillimetre": true,
+      "invalidPolygons": [],
+      "ringsWithWrongDirection": 0,
+      "withHoles": 1432,
+      "entirelyInsideTheBox": 35875,
+      "crossingTheBoxEdge": 183,
+      "entirelyOutsideTheBox": 173,
+      "relations": {
+        "building": {
+          "to": "buildings",
+          "withATarget": 36231,
+          "distinctTargets": 8972
+        }
+      }
+    },
+    "parcels": {
+      "count": 14121,
+      "geometry": "multipolygon",
+      "sortedByIdentity": true,
+      "coordinatesOnMillimetre": true,
+      "invalidPolygons": [],
+      "ringsWithWrongDirection": 0,
+      "withHoles": 54,
+      "polygons": 14149,
+      "featuresOfSeveralPolygons": {
+        "count": 22,
+        "mostPolygonsInOneFeature": 4,
+        "identities": [
+          "001810500YJ26G",
+          "001910300YJ26E",
+          "2479910YJ2627N",
+          "2975803YJ2627S",
+          "46195A00909010",
+          "46195A00909034",
+          "46195A01409008",
+          "46246A01200202",
+          "46246A01200267",
+          "46246A01200440",
+          "46246A01209007",
+          "46246A01209024",
+          "46246A01300214",
+          "46246A03809005",
+          "46246A04109015",
+          "46246A05700021",
+          "46900A05509204",
+          "46900A05609101",
+          "46900A11509004",
+          "7167705YJ1676N",
+          "7167720YJ1676N",
+          "7871805YJ1677S"
+        ]
+      },
+      "featuresWhosePolygonsOverlap": {
+        "count": 0,
+        "list": []
+      },
+      "featuresWhosePolygonsShareABoundaryLine": {
+        "count": 0,
+        "list": []
+      },
+      "entirelyInsideTheBox": 13651,
+      "crossingTheBoxEdge": 470,
+      "entirelyOutsideTheBox": 0
+    },
+    "roads": {
+      "count": 5816,
+      "geometry": "lines",
+      "sortedByIdentity": true,
+      "coordinatesOnMillimetre": true,
+      "entirelyInsideTheBox": 5816,
+      "crossingTheBoxEdge": 0,
+      "entirelyOutsideTheBox": 0,
+      "missingValues": {
+        "name": 3839,
+        "area": 5766
+      }
+    }
+  },
+  "solids": [
+    {
+      "layer": "building_parts",
+      "base": "hBase",
+      "top": "hTop",
+      "feature": "building",
+      "solids": 36231,
+      "features": 8972,
+      "withAMissingBaseOrTop": {
+        "count": 0,
+        "identities": []
+      },
+      "withATopEqualToTheBase": {
+        "count": 202,
+        "identities": [
+          "001220300YJ26E_part1",
+          "0284503YJ2608C_part5",
+          "0284512YJ2608C_part4",
+          "0284513YJ2608C_part2",
+          "0284514YJ2608C_part2",
+          "0582305YJ2608S_part3",
+          "0582306YJ2608S_part3",
+          "0584409YJ2608S_part1",
+          "0585110YJ2608N_part1",
+          "0585110YJ2608N_part26",
+          "0585702YJ2608N_part1",
+          "0585704YJ2608N_part4",
+          "0585706YJ2608N_part4",
+          "0684820YJ2608S_part4",
+          "0781804YJ2608S_part1",
+          "0783703YJ2608S_part1",
+          "0887411YJ2608N_part1",
+          "0887411YJ2608N_part10",
+          "0887411YJ2608N_part11",
+          "0887411YJ2608N_part12",
+          "0887411YJ2608N_part13",
+          "0887411YJ2608N_part17",
+          "0887411YJ2608N_part6",
+          "0887411YJ2608N_part7",
+          "0887436YJ2608N_part1",
+          "0982609YJ2608S_part2",
+          "0983305YJ2608S_part5",
+          "0984603YJ2608S_part12",
+          "0984603YJ2608S_part13",
+          "0984603YJ2608S_part14",
+          "0984603YJ2608S_part3",
+          "0984603YJ2608S_part9",
+          "0984804YJ2608S_part1",
+          "1087701YJ2618N_part2",
+          "1087701YJ2618N_part9",
+          "1182702YJ2618S_part3",
+          "1480318YJ2618S_part2",
+          "1480318YJ2618S_part4",
+          "1682423YJ2618S_part1",
+          "1777304YJ2617N_part19",
+          "1777304YJ2617N_part3",
+          "1777304YJ2617N_part4",
+          "1777304YJ2617N_part8",
+          "1972004YJ2617S_part1",
+          "1976501YJ2617N_part8",
+          "1977702YJ2617N_part10",
+          "1977702YJ2617N_part11",
+          "1981901YJ2618S_part1",
+          "2167212YJ2626N_part1",
+          "2167223YJ2626N_part1",
+          "2167231YJ2626N_part1",
+          "2167235YJ2626N_part1",
+          "2171617YJ2627S_part1",
+          "2174605YJ2627S_part1",
+          "2178912YJ2627N_part3",
+          "2266211YJ2626N_part1",
+          "2266224YJ2626N_part1",
+          "2273818YJ2627S_part1",
+          "2274808YJ2627S_part3",
+          "2274822YJ2627S_part8"
+        ]
+      },
+      "withATopBelowTheBase": {
+        "count": 0,
+        "identities": []
+      },
+      "drawn": 36029,
+      "overlapInPlan": {
+        "minAreaM2": 0.01,
+        "pairs": 33,
+        "pairsOfDifferentFeatures": 29,
+        "pairsThatAlsoOverlapInHeight": 33,
+        "largestAreaM2": 11.162,
+        "list": [
+          {
+            "solids": [
+              "0884214YJ2608S_part1",
+              "0884215YJ2608S_part1"
+            ],
+            "features": [
+              "0884214YJ2608S",
+              "0884215YJ2608S"
+            ],
+            "sameFeature": false,
+            "areaM2": 11.162,
+            "shareOfTheSmaller": 1.0,
+            "overlapInHeightM": 5.291
+          },
+          {
+            "solids": [
+              "7871803YJ1677S_part16",
+              "7871803YJ1677S_part2"
+            ],
+            "features": [
+              "7871803YJ1677S",
+              "7871803YJ1677S"
+            ],
+            "sameFeature": true,
+            "areaM2": 3.979,
+            "shareOfTheSmaller": 0.9962,
+            "overlapInHeightM": 15.0
+          },
+          {
+            "solids": [
+              "7871803YJ1677S_part1",
+              "7871803YJ1677S_part10"
+            ],
+            "features": [
+              "7871803YJ1677S",
+              "7871803YJ1677S"
+            ],
+            "sameFeature": true,
+            "areaM2": 2.968,
+            "shareOfTheSmaller": 0.9981,
+            "overlapInHeightM": 15.0
+          },
+          {
+            "solids": [
+              "7274137YJ1677S_part3",
+              "7274139YJ1677S_part5"
+            ],
+            "features": [
+              "7274137YJ1677S",
+              "7274139YJ1677S"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.107,
+            "shareOfTheSmaller": 0.0004,
+            "overlapInHeightM": 17.871
+          },
+          {
+            "solids": [
+              "1485301YJ2618N_part1",
+              "1485307YJ2618N_part1"
+            ],
+            "features": [
+              "1485301YJ2618N",
+              "1485307YJ2618N"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.049,
+            "shareOfTheSmaller": 0.0002,
+            "overlapInHeightM": 2.919
+          },
+          {
+            "solids": [
+              "8178701YJ1687N_part1",
+              "8178701YJ1687N_part2"
+            ],
+            "features": [
+              "8178701YJ1687N",
+              "8178701YJ1687N"
+            ],
+            "sameFeature": true,
+            "areaM2": 0.037,
+            "shareOfTheSmaller": 0.001,
+            "overlapInHeightM": 12.0
+          },
+          {
+            "solids": [
+              "8484407YJ1688S_part2",
+              "8484408YJ1688S_part1"
+            ],
+            "features": [
+              "8484407YJ1688S",
+              "8484408YJ1688S"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.036,
+            "shareOfTheSmaller": 0.0004,
+            "overlapInHeightM": 5.988
+          },
+          {
+            "solids": [
+              "8283501YJ1688S_part1",
+              "8283531YJ1688S_part2"
+            ],
+            "features": [
+              "8283501YJ1688S",
+              "8283531YJ1688S"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.031,
+            "shareOfTheSmaller": 0.0006,
+            "overlapInHeightM": 8.901
+          },
+          {
+            "solids": [
+              "1777302YJ2617N_part5",
+              "1777303YJ2617N_part18"
+            ],
+            "features": [
+              "1777302YJ2617N",
+              "1777303YJ2617N"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.026,
+            "shareOfTheSmaller": 0.0008,
+            "overlapInHeightM": 6.0
+          },
+          {
+            "solids": [
+              "7574311YJ1677S_part2",
+              "7574321YJ1677S_part2"
+            ],
+            "features": [
+              "7574311YJ1677S",
+              "7574321YJ1677S"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.024,
+            "shareOfTheSmaller": 0.0004,
+            "overlapInHeightM": 3.0
+          },
+          {
+            "solids": [
+              "8581101YJ1688S_part17",
+              "8581101YJ1688S_part9"
+            ],
+            "features": [
+              "8581101YJ1688S",
+              "8581101YJ1688S"
+            ],
+            "sameFeature": true,
+            "areaM2": 0.023,
+            "shareOfTheSmaller": 0.0021,
+            "overlapInHeightM": 15.0
+          },
+          {
+            "solids": [
+              "7164713YJ1676S_part1",
+              "7164714YJ1676S_part1"
+            ],
+            "features": [
+              "7164713YJ1676S",
+              "7164714YJ1676S"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.022,
+            "shareOfTheSmaller": 0.0002,
+            "overlapInHeightM": 5.996
+          },
+          {
+            "solids": [
+              "2374615YJ2627S_part1",
+              "2374616YJ2627S_part3"
+            ],
+            "features": [
+              "2374615YJ2627S",
+              "2374616YJ2627S"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.019,
+            "shareOfTheSmaller": 0.0004,
+            "overlapInHeightM": 5.931
+          },
+          {
+            "solids": [
+              "8482902YJ1688S_part3",
+              "8482903YJ1688S_part2"
+            ],
+            "features": [
+              "8482902YJ1688S",
+              "8482903YJ1688S"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.018,
+            "shareOfTheSmaller": 0.0004,
+            "overlapInHeightM": 5.565
+          },
+          {
+            "solids": [
+              "7274137YJ1677S_part2",
+              "7274139YJ1677S_part3"
+            ],
+            "features": [
+              "7274137YJ1677S",
+              "7274139YJ1677S"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.017,
+            "shareOfTheSmaller": 0.0002,
+            "overlapInHeightM": 17.871
+          },
+          {
+            "solids": [
+              "8482902YJ1688S_part1",
+              "8482903YJ1688S_part3"
+            ],
+            "features": [
+              "8482902YJ1688S",
+              "8482903YJ1688S"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.016,
+            "shareOfTheSmaller": 0.0008,
+            "overlapInHeightM": 2.565
+          },
+          {
+            "solids": [
+              "8484407YJ1688S_part1",
+              "8484408YJ1688S_part2"
+            ],
+            "features": [
+              "8484407YJ1688S",
+              "8484408YJ1688S"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.014,
+            "shareOfTheSmaller": 0.0005,
+            "overlapInHeightM": 3.0
+          },
+          {
+            "solids": [
+              "1085919YJ2618N_part1",
+              "1085920YJ2618N_part1"
+            ],
+            "features": [
+              "1085919YJ2618N",
+              "1085920YJ2618N"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.013,
+            "shareOfTheSmaller": 0.0004,
+            "overlapInHeightM": 5.928
+          },
+          {
+            "solids": [
+              "2369910YJ2626N_part7",
+              "2369928YJ2626N_part3"
+            ],
+            "features": [
+              "2369910YJ2626N",
+              "2369928YJ2626N"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.013,
+            "shareOfTheSmaller": 0.0004,
+            "overlapInHeightM": 5.922
+          },
+          {
+            "solids": [
+              "7274137YJ1677S_part2",
+              "7274139YJ1677S_part4"
+            ],
+            "features": [
+              "7274137YJ1677S",
+              "7274139YJ1677S"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.013,
+            "shareOfTheSmaller": 0.0002,
+            "overlapInHeightM": 17.871
+          },
+          {
+            "solids": [
+              "7297609YJ1679N_part1",
+              "7297620YJ1679N_part1"
+            ],
+            "features": [
+              "7297609YJ1679N",
+              "7297620YJ1679N"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.013,
+            "shareOfTheSmaller": 0.0,
+            "overlapInHeightM": 2.992
+          },
+          {
+            "solids": [
+              "0785704YJ2608N_part1",
+              "0785713YJ2608N_part1"
+            ],
+            "features": [
+              "0785704YJ2608N",
+              "0785713YJ2608N"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.012,
+            "shareOfTheSmaller": 0.0002,
+            "overlapInHeightM": 5.867
+          },
+          {
+            "solids": [
+              "2374121YJ2627S_part3",
+              "2374122YJ2627S_part3"
+            ],
+            "features": [
+              "2374121YJ2627S",
+              "2374122YJ2627S"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.012,
+            "shareOfTheSmaller": 0.0007,
+            "overlapInHeightM": 3.0
+          },
+          {
+            "solids": [
+              "7574310YJ1677S_part3",
+              "7574311YJ1677S_part2"
+            ],
+            "features": [
+              "7574310YJ1677S",
+              "7574311YJ1677S"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.012,
+            "shareOfTheSmaller": 0.0002,
+            "overlapInHeightM": 3.0
+          },
+          {
+            "solids": [
+              "8482902YJ1688S_part4",
+              "8482903YJ1688S_part2"
+            ],
+            "features": [
+              "8482902YJ1688S",
+              "8482903YJ1688S"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.012,
+            "shareOfTheSmaller": 0.0014,
+            "overlapInHeightM": 5.565
+          },
+          {
+            "solids": [
+              "1687201YJ2618N_part1",
+              "1687202YJ2618N_part3"
+            ],
+            "features": [
+              "1687201YJ2618N",
+              "1687202YJ2618N"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.011,
+            "shareOfTheSmaller": 0.0,
+            "overlapInHeightM": 2.967
+          },
+          {
+            "solids": [
+              "2682503YJ2628S_part1",
+              "2682504YJ2628S_part3"
+            ],
+            "features": [
+              "2682503YJ2628S",
+              "2682504YJ2628S"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.011,
+            "shareOfTheSmaller": 0.0,
+            "overlapInHeightM": 2.954
+          },
+          {
+            "solids": [
+              "3073715YJ2637S_part1",
+              "3073716YJ2637S_part4"
+            ],
+            "features": [
+              "3073715YJ2637S",
+              "3073716YJ2637S"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.011,
+            "shareOfTheSmaller": 0.0001,
+            "overlapInHeightM": 2.866
+          },
+          {
+            "solids": [
+              "8283501YJ1688S_part3",
+              "8283531YJ1688S_part2"
+            ],
+            "features": [
+              "8283501YJ1688S",
+              "8283531YJ1688S"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.011,
+            "shareOfTheSmaller": 0.0005,
+            "overlapInHeightM": 5.901
+          },
+          {
+            "solids": [
+              "8388415YJ1688N_part1",
+              "8388416YJ1688N_part2"
+            ],
+            "features": [
+              "8388415YJ1688N",
+              "8388416YJ1688N"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.011,
+            "shareOfTheSmaller": 0.0002,
+            "overlapInHeightM": 5.725
+          },
+          {
+            "solids": [
+              "8482902YJ1688S_part2",
+              "8482903YJ1688S_part4"
+            ],
+            "features": [
+              "8482902YJ1688S",
+              "8482903YJ1688S"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.011,
+            "shareOfTheSmaller": 0.0005,
+            "overlapInHeightM": 5.565
+          },
+          {
+            "solids": [
+              "2973216YJ2627S_part1",
+              "2973217YJ2627S_part2"
+            ],
+            "features": [
+              "2973216YJ2627S",
+              "2973217YJ2627S"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.01,
+            "shareOfTheSmaller": 0.0,
+            "overlapInHeightM": 2.802
+          },
+          {
+            "solids": [
+              "8283501YJ1688S_part3",
+              "8283531YJ1688S_part1"
+            ],
+            "features": [
+              "8283501YJ1688S",
+              "8283531YJ1688S"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.01,
+            "shareOfTheSmaller": 0.0005,
+            "overlapInHeightM": 3.0
+          }
+        ]
+      },
+      "terrainAboveTheTop": {
+        "solids": 270,
+        "features": 116,
+        "wholeSolidUnderTheTerrain": 122,
+        "largestM": 6.969,
+        "solidsWithNoCellCentreInside": 596,
+        "list": [
+          {
+            "solid": "8377506YJ1687N_part3",
+            "feature": "8377506YJ1687N",
+            "cellsAboveTheTop": 69,
+            "cellsUnderTheSolid": 178,
+            "terrainAboveTheTopByM": 6.969,
+            "wholeSolidUnderTheTerrain": false
+          },
+          {
+            "solid": "7375801YJ1677N_part6",
+            "feature": "7375801YJ1677N",
+            "cellsAboveTheTop": 55,
+            "cellsUnderTheSolid": 55,
+            "terrainAboveTheTopByM": 6.942,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "7375801YJ1677N_part11",
+            "feature": "7375801YJ1677N",
+            "cellsAboveTheTop": 452,
+            "cellsUnderTheSolid": 452,
+            "terrainAboveTheTopByM": 6.921,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "8377503YJ1687N_part8",
+            "feature": "8377503YJ1687N",
+            "cellsAboveTheTop": 22,
+            "cellsUnderTheSolid": 22,
+            "terrainAboveTheTopByM": 6.165,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "7375801YJ1677N_part10",
+            "feature": "7375801YJ1677N",
+            "cellsAboveTheTop": 90,
+            "cellsUnderTheSolid": 90,
+            "terrainAboveTheTopByM": 5.852,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "8377503YJ1687N_part7",
+            "feature": "8377503YJ1687N",
+            "cellsAboveTheTop": 275,
+            "cellsUnderTheSolid": 275,
+            "terrainAboveTheTopByM": 5.691,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "8480403YJ1688S_part1",
+            "feature": "8480403YJ1688S",
+            "cellsAboveTheTop": 16,
+            "cellsUnderTheSolid": 16,
+            "terrainAboveTheTopByM": 5.319,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "8480403YJ1688S_part2",
+            "feature": "8480403YJ1688S",
+            "cellsAboveTheTop": 92,
+            "cellsUnderTheSolid": 92,
+            "terrainAboveTheTopByM": 5.219,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "8375801YJ1687N_part5",
+            "feature": "8375801YJ1687N",
+            "cellsAboveTheTop": 941,
+            "cellsUnderTheSolid": 941,
+            "terrainAboveTheTopByM": 4.919,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "000800100YJ26G_part2",
+            "feature": "000800100YJ26G",
+            "cellsAboveTheTop": 304,
+            "cellsUnderTheSolid": 304,
+            "terrainAboveTheTopByM": 4.279,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "7478802YJ1677N_part1",
+            "feature": "7478802YJ1677N",
+            "cellsAboveTheTop": 1730,
+            "cellsUnderTheSolid": 1730,
+            "terrainAboveTheTopByM": 4.13,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "7258424YJ1675N_part1",
+            "feature": "7258424YJ1675N",
+            "cellsAboveTheTop": 38,
+            "cellsUnderTheSolid": 38,
+            "terrainAboveTheTopByM": 4.012,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "8377506YJ1687N_part2",
+            "feature": "8377506YJ1687N",
+            "cellsAboveTheTop": 32,
+            "cellsUnderTheSolid": 244,
+            "terrainAboveTheTopByM": 3.983,
+            "wholeSolidUnderTheTerrain": false
+          },
+          {
+            "solid": "7258424YJ1675N_part4",
+            "feature": "7258424YJ1675N",
+            "cellsAboveTheTop": 16,
+            "cellsUnderTheSolid": 16,
+            "terrainAboveTheTopByM": 3.869,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "7385210YJ1678N_part1",
+            "feature": "7385210YJ1678N",
+            "cellsAboveTheTop": 3987,
+            "cellsUnderTheSolid": 4249,
+            "terrainAboveTheTopByM": 3.611,
+            "wholeSolidUnderTheTerrain": false
+          },
+          {
+            "solid": "7258424YJ1675N_part5",
+            "feature": "7258424YJ1675N",
+            "cellsAboveTheTop": 22,
+            "cellsUnderTheSolid": 22,
+            "terrainAboveTheTopByM": 3.513,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "7478802YJ1677N_part13",
+            "feature": "7478802YJ1677N",
+            "cellsAboveTheTop": 42,
+            "cellsUnderTheSolid": 42,
+            "terrainAboveTheTopByM": 3.42,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "7478801YJ1677N_part3",
+            "feature": "7478801YJ1677N",
+            "cellsAboveTheTop": 185,
+            "cellsUnderTheSolid": 194,
+            "terrainAboveTheTopByM": 3.39,
+            "wholeSolidUnderTheTerrain": false
+          },
+          {
+            "solid": "7167708YJ1676N_part1",
+            "feature": "7167708YJ1676N",
+            "cellsAboveTheTop": 126,
+            "cellsUnderTheSolid": 131,
+            "terrainAboveTheTopByM": 3.277,
+            "wholeSolidUnderTheTerrain": false
+          },
+          {
+            "solid": "46246A01100002_part2",
+            "feature": "46246A01100002",
+            "cellsAboveTheTop": 210,
+            "cellsUnderTheSolid": 210,
+            "terrainAboveTheTopByM": 3.266,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "7478802YJ1677N_part6",
+            "feature": "7478802YJ1677N",
+            "cellsAboveTheTop": 40,
+            "cellsUnderTheSolid": 40,
+            "terrainAboveTheTopByM": 3.117,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "7478802YJ1677N_part9",
+            "feature": "7478802YJ1677N",
+            "cellsAboveTheTop": 42,
+            "cellsUnderTheSolid": 42,
+            "terrainAboveTheTopByM": 3.094,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "7478802YJ1677N_part11",
+            "feature": "7478802YJ1677N",
+            "cellsAboveTheTop": 38,
+            "cellsUnderTheSolid": 38,
+            "terrainAboveTheTopByM": 3.08,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "7786719YJ1678N_part2",
+            "feature": "7786719YJ1678N",
+            "cellsAboveTheTop": 107,
+            "cellsUnderTheSolid": 107,
+            "terrainAboveTheTopByM": 2.999,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "46246A01100002_part1",
+            "feature": "46246A01100002",
+            "cellsAboveTheTop": 21,
+            "cellsUnderTheSolid": 21,
+            "terrainAboveTheTopByM": 2.733,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "7385210YJ1678N_part3",
+            "feature": "7385210YJ1678N",
+            "cellsAboveTheTop": 11,
+            "cellsUnderTheSolid": 11,
+            "terrainAboveTheTopByM": 2.712,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "8377506YJ1687N_part1",
+            "feature": "8377506YJ1687N",
+            "cellsAboveTheTop": 92,
+            "cellsUnderTheSolid": 107,
+            "terrainAboveTheTopByM": 2.577,
+            "wholeSolidUnderTheTerrain": false
+          },
+          {
+            "solid": "8190305YJ1689S_part38",
+            "feature": "8190305YJ1689S",
+            "cellsAboveTheTop": 889,
+            "cellsUnderTheSolid": 889,
+            "terrainAboveTheTopByM": 2.498,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "7375801YJ1677N_part8",
+            "feature": "7375801YJ1677N",
+            "cellsAboveTheTop": 78,
+            "cellsUnderTheSolid": 137,
+            "terrainAboveTheTopByM": 2.453,
+            "wholeSolidUnderTheTerrain": false
+          },
+          {
+            "solid": "2890601YJ2629B_part22",
+            "feature": "2890601YJ2629B",
+            "cellsAboveTheTop": 57,
+            "cellsUnderTheSolid": 57,
+            "terrainAboveTheTopByM": 2.377,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "8377503YJ1687N_part10",
+            "feature": "8377503YJ1687N",
+            "cellsAboveTheTop": 134,
+            "cellsUnderTheSolid": 140,
+            "terrainAboveTheTopByM": 2.374,
+            "wholeSolidUnderTheTerrain": false
+          },
+          {
+            "solid": "7258419YJ1675N_part3",
+            "feature": "7258419YJ1675N",
+            "cellsAboveTheTop": 193,
+            "cellsUnderTheSolid": 322,
+            "terrainAboveTheTopByM": 2.367,
+            "wholeSolidUnderTheTerrain": false
+          },
+          {
+            "solid": "7786719YJ1678N_part1",
+            "feature": "7786719YJ1678N",
+            "cellsAboveTheTop": 4,
+            "cellsUnderTheSolid": 10,
+            "terrainAboveTheTopByM": 2.289,
+            "wholeSolidUnderTheTerrain": false
+          },
+          {
+            "solid": "7985219YJ1678N_part6",
+            "feature": "7985219YJ1678N",
+            "cellsAboveTheTop": 55,
+            "cellsUnderTheSolid": 55,
+            "terrainAboveTheTopByM": 2.238,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "7985219YJ1678N_part16",
+            "feature": "7985219YJ1678N",
+            "cellsAboveTheTop": 20,
+            "cellsUnderTheSolid": 20,
+            "terrainAboveTheTopByM": 2.21,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "7985219YJ1678N_part15",
+            "feature": "7985219YJ1678N",
+            "cellsAboveTheTop": 8,
+            "cellsUnderTheSolid": 8,
+            "terrainAboveTheTopByM": 2.146,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "2890601YJ2629B_part21",
+            "feature": "2890601YJ2629B",
+            "cellsAboveTheTop": 17,
+            "cellsUnderTheSolid": 17,
+            "terrainAboveTheTopByM": 2.142,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "7985219YJ1678N_part14",
+            "feature": "7985219YJ1678N",
+            "cellsAboveTheTop": 5,
+            "cellsUnderTheSolid": 5,
+            "terrainAboveTheTopByM": 2.106,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "2890601YJ2629B_part20",
+            "feature": "2890601YJ2629B",
+            "cellsAboveTheTop": 12,
+            "cellsUnderTheSolid": 12,
+            "terrainAboveTheTopByM": 2.099,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "46246A01100002_part3",
+            "feature": "46246A01100002",
+            "cellsAboveTheTop": 94,
+            "cellsUnderTheSolid": 94,
+            "terrainAboveTheTopByM": 2.092,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "8190305YJ1689S_part26",
+            "feature": "8190305YJ1689S",
+            "cellsAboveTheTop": 20,
+            "cellsUnderTheSolid": 20,
+            "terrainAboveTheTopByM": 2.079,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "7786712YJ1678N_part1",
+            "feature": "7786712YJ1678N",
+            "cellsAboveTheTop": 575,
+            "cellsUnderTheSolid": 604,
+            "terrainAboveTheTopByM": 2.06,
+            "wholeSolidUnderTheTerrain": false
+          },
+          {
+            "solid": "46246A01100002_part5",
+            "feature": "46246A01100002",
+            "cellsAboveTheTop": 234,
+            "cellsUnderTheSolid": 234,
+            "terrainAboveTheTopByM": 2.039,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "7375801YJ1677N_part4",
+            "feature": "7375801YJ1677N",
+            "cellsAboveTheTop": 23,
+            "cellsUnderTheSolid": 23,
+            "terrainAboveTheTopByM": 2.031,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "8377502YJ1687N_part4",
+            "feature": "8377502YJ1687N",
+            "cellsAboveTheTop": 20,
+            "cellsUnderTheSolid": 20,
+            "terrainAboveTheTopByM": 1.988,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "46246A01100002_part9",
+            "feature": "46246A01100002",
+            "cellsAboveTheTop": 23,
+            "cellsUnderTheSolid": 23,
+            "terrainAboveTheTopByM": 1.983,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "7985219YJ1678N_part4",
+            "feature": "7985219YJ1678N",
+            "cellsAboveTheTop": 1,
+            "cellsUnderTheSolid": 1,
+            "terrainAboveTheTopByM": 1.964,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "46246A01100002_part6",
+            "feature": "46246A01100002",
+            "cellsAboveTheTop": 111,
+            "cellsUnderTheSolid": 111,
+            "terrainAboveTheTopByM": 1.931,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "7258421YJ1675N_part5",
+            "feature": "7258421YJ1675N",
+            "cellsAboveTheTop": 17,
+            "cellsUnderTheSolid": 17,
+            "terrainAboveTheTopByM": 1.922,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "7788649YJ1678N_part1",
+            "feature": "7788649YJ1678N",
+            "cellsAboveTheTop": 27,
+            "cellsUnderTheSolid": 655,
+            "terrainAboveTheTopByM": 1.92,
+            "wholeSolidUnderTheTerrain": false
+          },
+          {
+            "solid": "7985225YJ1678N_part2",
+            "feature": "7985225YJ1678N",
+            "cellsAboveTheTop": 46,
+            "cellsUnderTheSolid": 79,
+            "terrainAboveTheTopByM": 1.912,
+            "wholeSolidUnderTheTerrain": false
+          },
+          {
+            "solid": "7985219YJ1678N_part8",
+            "feature": "7985219YJ1678N",
+            "cellsAboveTheTop": 17,
+            "cellsUnderTheSolid": 17,
+            "terrainAboveTheTopByM": 1.911,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "7258426YJ1675N_part2",
+            "feature": "7258426YJ1675N",
+            "cellsAboveTheTop": 138,
+            "cellsUnderTheSolid": 222,
+            "terrainAboveTheTopByM": 1.901,
+            "wholeSolidUnderTheTerrain": false
+          },
+          {
+            "solid": "46246A01100002_part7",
+            "feature": "46246A01100002",
+            "cellsAboveTheTop": 7,
+            "cellsUnderTheSolid": 7,
+            "terrainAboveTheTopByM": 1.895,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "7786713YJ1678N_part3",
+            "feature": "7786713YJ1678N",
+            "cellsAboveTheTop": 11,
+            "cellsUnderTheSolid": 11,
+            "terrainAboveTheTopByM": 1.872,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "7370606YJ1677S_part12",
+            "feature": "7370606YJ1677S",
+            "cellsAboveTheTop": 2,
+            "cellsUnderTheSolid": 2,
+            "terrainAboveTheTopByM": 1.85,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "7385209YJ1678N_part1",
+            "feature": "7385209YJ1678N",
+            "cellsAboveTheTop": 1041,
+            "cellsUnderTheSolid": 1041,
+            "terrainAboveTheTopByM": 1.848,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "7985204YJ1678N_part3",
+            "feature": "7985204YJ1678N",
+            "cellsAboveTheTop": 41,
+            "cellsUnderTheSolid": 86,
+            "terrainAboveTheTopByM": 1.819,
+            "wholeSolidUnderTheTerrain": false
+          },
+          {
+            "solid": "6887903YJ1668N_part3",
+            "feature": "6887903YJ1668N",
+            "cellsAboveTheTop": 42,
+            "cellsUnderTheSolid": 80,
+            "terrainAboveTheTopByM": 1.806,
+            "wholeSolidUnderTheTerrain": false
+          },
+          {
+            "solid": "8377502YJ1687N_part1",
+            "feature": "8377502YJ1687N",
+            "cellsAboveTheTop": 956,
+            "cellsUnderTheSolid": 1150,
+            "terrainAboveTheTopByM": 1.804,
+            "wholeSolidUnderTheTerrain": false
+          }
+        ]
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "layer": "buildings",
+      "columns": [
+        "hGround"
+      ],
+      "marker": "hGroundFromCells",
+      "featuresMarked": 8967,
+      "features": 8972
+    },
+    {
+      "layer": "buildings",
+      "columns": [
+        "hGround"
+      ],
+      "marker": "hGroundFromInteriorPoint",
+      "featuresMarked": 5,
+      "features": 8972
+    },
+    {
+      "layer": "building_parts",
+      "columns": [
+        "hBase"
+      ],
+      "marker": "hBaseAssumed",
+      "featuresMarked": 36231,
+      "features": 36231
+    },
+    {
+      "layer": "building_parts",
+      "columns": [
+        "hTop"
+      ],
+      "marker": "hTopAssumed",
+      "featuresMarked": 36231,
+      "features": 36231
+    }
+  ],
+  "failures": []
+}

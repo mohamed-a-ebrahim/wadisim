@@ -1,0 +1,206 @@
+{
+ "what": "experiment 009, task B.4: Float32 arithmetic of a volume balance, emulated with Math.fround; not a solver, not a GPU",
+ "quantumM": 0.0000019073486328125,
+ "timeStepS": 0.0706746288284613,
+ "rainOnStillWater": [
+  {
+   "mmPerHour": 1,
+   "depthM": 0.05,
+   "rainInOneHourM": 0.001000006734240045,
+   "naiveErrorPercent": -5.1212203249510155,
+   "quantisedErrorM": 0,
+   "stillPendingM": 5.560506462957289e-7
+  },
+  {
+   "mmPerHour": 1,
+   "depthM": 0.5,
+   "rainInOneHourM": 0.001000006734240045,
+   "naiveErrorPercent": -100,
+   "quantisedErrorM": 0,
+   "stillPendingM": 5.560506462957289e-7
+  },
+  {
+   "mmPerHour": 1,
+   "depthM": 2,
+   "rainInOneHourM": 0.001000006734240045,
+   "naiveErrorPercent": -100,
+   "quantisedErrorM": 0,
+   "stillPendingM": 5.560506462957289e-7
+  },
+  {
+   "mmPerHour": 1,
+   "depthM": 8,
+   "rainInOneHourM": 0.001000006734240045,
+   "naiveErrorPercent": -100,
+   "quantisedErrorM": 0,
+   "stillPendingM": 5.560506462957289e-7
+  },
+  {
+   "mmPerHour": 10,
+   "depthM": 0.05,
+   "rainInOneHourM": 0.01000006734240045,
+   "naiveErrorPercent": 0.5715064555519233,
+   "quantisedErrorM": 0,
+   "stillPendingM": 0.0000017458091973246712
+  },
+  {
+   "mmPerHour": 10,
+   "depthM": 0.5,
+   "rainInOneHourM": 0.01000006734240045,
+   "naiveErrorPercent": -8.916371511952976,
+   "quantisedErrorM": 0,
+   "stillPendingM": 0.0000017458091973246712
+  },
+  {
+   "mmPerHour": 10,
+   "depthM": 2,
+   "rainInOneHourM": 0.01000006734240045,
+   "naiveErrorPercent": 21.4448379840627,
+   "quantisedErrorM": 0,
+   "stillPendingM": 0.0000017458091973246712
+  },
+  {
+   "mmPerHour": 10,
+   "depthM": 8,
+   "rainInOneHourM": 0.01000006734240045,
+   "naiveErrorPercent": -100,
+   "quantisedErrorM": 0,
+   "stillPendingM": 0.0000017458091973246712
+  },
+  {
+   "mmPerHour": 50,
+   "depthM": 0.05,
+   "rainInOneHourM": 0.05000033671200225,
+   "naiveErrorPercent": 0.09693001918130836,
+   "quantisedErrorM": 0,
+   "stillPendingM": 0.0000010996514553733558
+  },
+  {
+   "mmPerHour": 50,
+   "depthM": 0.5,
+   "rainInOneHourM": 0.05000033671200225,
+   "naiveErrorPercent": -2.8441296127498403,
+   "quantisedErrorM": 0,
+   "stillPendingM": 0.0000010996514553733558
+  },
+  {
+   "mmPerHour": 50,
+   "depthM": 2,
+   "rainInOneHourM": 0.05000033671200225,
+   "naiveErrorPercent": -2.8441296127498403,
+   "quantisedErrorM": 0,
+   "stillPendingM": 0.0000010996514553733558
+  },
+  {
+   "mmPerHour": 50,
+   "depthM": 8,
+   "rainInOneHourM": 0.05000033671200225,
+   "naiveErrorPercent": -2.8441296127498403,
+   "quantisedErrorM": 0,
+   "stillPendingM": 0.0000010996514553733558
+  }
+ ],
+ "trickleIntoDeepWater": [
+  {
+   "dischargeM2S": 0.00002,
+   "deepCellM": 0.5,
+   "movedM": 0.028269851531384522,
+   "naiveVolumeMadeM": 0,
+   "naivePercentOfMoved": 0,
+   "quantisedVolumeMadeM": 0,
+   "quantisedMovedM": 0.03814697265625
+  },
+  {
+   "dischargeM2S": 0.00002,
+   "deepCellM": 4,
+   "movedM": 0.028269851531384522,
+   "naiveVolumeMadeM": 0,
+   "naivePercentOfMoved": 0,
+   "quantisedVolumeMadeM": 0,
+   "quantisedMovedM": 0.03814697265625
+  },
+  {
+   "dischargeM2S": 0.00002,
+   "deepCellM": 9,
+   "movedM": 0.028269851531384522,
+   "naiveVolumeMadeM": -0.0095367431640625,
+   "naivePercentOfMoved": -33.734677217795195,
+   "quantisedVolumeMadeM": 0,
+   "quantisedMovedM": 0.03814697265625
+  },
+  {
+   "dischargeM2S": 0.0002,
+   "deepCellM": 0.5,
+   "movedM": 0.2826985153138452,
+   "naiveVolumeMadeM": 0,
+   "naivePercentOfMoved": 0,
+   "quantisedVolumeMadeM": 0,
+   "quantisedMovedM": 0.26702880859375
+  },
+  {
+   "dischargeM2S": 0.0002,
+   "deepCellM": 4,
+   "movedM": 0.2826985153138452,
+   "naiveVolumeMadeM": 0.0035762786865234375,
+   "naivePercentOfMoved": 1.2650503956673198,
+   "quantisedVolumeMadeM": 0,
+   "quantisedMovedM": 0.26702880859375
+  },
+  {
+   "dischargeM2S": 0.0002,
+   "deepCellM": 9,
+   "movedM": 0.2826985153138452,
+   "naiveVolumeMadeM": 0.0035762786865234375,
+   "naivePercentOfMoved": 1.2650503956673198,
+   "quantisedVolumeMadeM": 0,
+   "quantisedMovedM": 0.26702880859375
+  },
+  {
+   "dischargeM2S": 0.002,
+   "deepCellM": 0.5,
+   "movedM": 2.8269851531384522,
+   "naiveVolumeMadeM": 0.0004247426986694336,
+   "naivePercentOfMoved": 0.015024581865875535,
+   "quantisedVolumeMadeM": 0,
+   "quantisedMovedM": 2.8228759765625
+  },
+  {
+   "dischargeM2S": 0.002,
+   "deepCellM": 4,
+   "movedM": 2.8269851531384522,
+   "naiveVolumeMadeM": -0.004132628440856934,
+   "naivePercentOfMoved": -0.14618500688866323,
+   "quantisedVolumeMadeM": 0,
+   "quantisedMovedM": 2.8228759765625
+  },
+  {
+   "dischargeM2S": 0.002,
+   "deepCellM": 9,
+   "movedM": 2.8269851531384522,
+   "naiveVolumeMadeM": -0.004132628440856934,
+   "naivePercentOfMoved": -0.14618500688866323,
+   "quantisedVolumeMadeM": 0,
+   "quantisedMovedM": 2.8228759765625
+  }
+ ],
+ "outflowSum": [
+  {
+   "steps": 150000,
+   "simulatedSeconds": 10601.194324269196,
+   "naiveErrorPercent": 0.0001188812240400382,
+   "twoWordErrorM": 0
+  },
+  {
+   "steps": 1000000,
+   "simulatedSeconds": 70674.6288284613,
+   "naiveErrorPercent": 0.1863375704725429,
+   "twoWordErrorM": 0
+  },
+  {
+   "steps": 4600000,
+   "simulatedSeconds": 325103.292610922,
+   "naiveErrorPercent": -2.1587152851808735,
+   "twoWordErrorM": 0
+  }
+ ]
+}

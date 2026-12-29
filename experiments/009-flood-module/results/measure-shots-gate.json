@@ -1,0 +1,410 @@
+{
+ "what": "experiment 009, task F: block \"shots\" (visible page)",
+ "startedAt": "2026-11-14T08:14:44.011Z",
+ "options": {
+  "run": "experiments/009-flood-module/runs/paiporta-pilot.json",
+  "limit": "3",
+  "name": "gate",
+  "block": "shots"
+ },
+ "run": {
+  "comment": "The flood-the-streets run of experiment 008 on the second site, as the measurement of experiment 009 gives it to the viewer. The viewer and the modules name no site: what is of this site is here. The inflow stretch is columns 459 to 539 of the package's north row, in frame coordinates (E): the channel within 8 m of the row's lowest cell, as experiment 008 chose it. Every edge is a free outflow, as it was there.",
+  "siteId": "paiporta-pilot",
+  "inflow": {
+   "edge": "north",
+   "from": 722059,
+   "to": 722140,
+   "discharge": 3200,
+   "rampSeconds": 120
+  },
+  "outflow": "all",
+  "depthCap": 10,
+  "manning": 0.035,
+  "fullExtentSimulatedSeconds": 3000
+ },
+ "canvas": {
+  "width": 1280,
+  "height": 720
+ },
+ "rule": {
+  "restSeconds": 180,
+  "runSeconds": 180,
+  "baselineSeconds": 5,
+  "warmUpStepsPerFrame": 120,
+  "warmUpAtMostSeconds": 75
+ },
+ "stoppedAtLimit": false,
+ "pageWasHidden": false,
+ "cases": [
+  {
+   "case": "webgpu",
+   "backend": "webgpu",
+   "simFactor": 1,
+   "stepsPerFrame": 15,
+   "line": 60,
+   "yardstick": 63.5,
+   "complete": true,
+   "atLoad": {
+    "runId": "flood-gpu-1-0",
+    "steps": 0,
+    "time": 0,
+    "running": false,
+    "stopped": null,
+    "ratio": 0,
+    "stepsLastFrame": 0,
+    "pace": {
+     "kind": "steps",
+     "perFrame": 15
+    },
+    "timeStep": 0.0706746288284613,
+    "cellSize": 1,
+    "cells": 1000000,
+    "blockedCells": 406558,
+    "memoryBytes": 36206644,
+    "intervalReads": 0,
+    "waterTriangles": 1996002
+   },
+   "host": {
+    "siteId": "paiporta-pilot",
+    "frame": {
+     "horizontalCrs": "EPSG:25830",
+     "verticalDatum": null,
+     "origin": {
+      "e": 722100,
+      "n": 4367400,
+      "h": 0
+     },
+     "bbox": {
+      "minE": 721600,
+      "minN": 4366900,
+      "maxE": 722600,
+      "maxN": 4367900
+     }
+    },
+    "layers": {
+     "buildings": 1638,
+     "building_parts": 7137,
+     "parcels": 1745,
+     "roads": 641
+    },
+    "host": {
+     "renderer": "WebGPURenderer",
+     "backend": "webgpu",
+     "threeRevision": "187",
+     "canvas": {
+      "cssWidth": 1280,
+      "cssHeight": 720,
+      "width": 2560,
+      "height": 1440
+     },
+     "pixelRatio": 2,
+     "antialias": true,
+     "samples": 4,
+     "gpu": "vendor \"apple\", architecture \"metal-3\"",
+     "cameraNear": 0.7071067811865476,
+     "cameraFar": 14142.135623730952
+    },
+    "terrain": {
+     "factor": 1,
+     "renderGrid": {
+      "westE": 721600,
+      "northN": 4367900,
+      "cellSize": 1,
+      "nx": 1000,
+      "ny": 1000
+     },
+     "chunks": 64,
+     "vertices": 1014049,
+     "triangles": 1996002,
+     "buildMs": 84.20000004768372,
+     "workMs": 82.799999833107,
+     "longestBlockMs": 16.399999976158142,
+     "minHeight": 14.263168334960938,
+     "maxHeight": 28.568025588989258
+    },
+    "terrainFactor": {
+     "factor": 1,
+     "cellSize": 1,
+     "triangles": 1996002,
+     "withinBudget": true,
+     "byRule": true
+    },
+    "terrainBounds": {
+     "minE": 721600,
+     "minN": 4366900,
+     "maxE": 722600,
+     "maxN": 4367900,
+     "minH": 14.263168334960938,
+     "maxH": 28.568025588989258
+    },
+    "primarySolids": {
+     "features": 1638,
+     "solids": 7137,
+     "vertices": 299605,
+     "triangles": 166638,
+     "skippedSolids": 38,
+     "areaCheckFailures": 0,
+     "largestRoofAreaErrorM2": 5.684341886080801e-13,
+     "buildMs": 40.800000071525574
+    },
+    "solids": [
+     {
+      "declaration": {
+       "layer": "building_parts",
+       "base": "hBase",
+       "top": "hTop",
+       "feature": "building"
+      },
+      "featureLayer": "buildings",
+      "stats": {
+       "features": 1638,
+       "solids": 7137,
+       "vertices": 299605,
+       "triangles": 166638,
+       "skippedSolids": 38,
+       "areaCheckFailures": 0,
+       "largestRoofAreaErrorM2": 5.684341886080801e-13,
+       "buildMs": 40.800000071525574
+      }
+     }
+    ],
+    "maskClasses": [
+     {
+      "value": 0,
+      "label": "as published"
+     },
+     {
+      "value": 1,
+      "label": "as published, cell centre under a building part footprint: interpolated by the publisher (reasoned, not known)"
+     }
+    ],
+    "loadTimings": {
+     "fetchMs": 28.899999976158142,
+     "parseMs": 38.10000002384186,
+     "buildMs": 1.6999999284744263,
+     "totalMs": 68.69999992847443,
+     "longestBlockMs": 39.199999928474426
+    },
+    "window": {
+     "innerWidth": 1320,
+     "innerHeight": 693,
+     "devicePixelRatio": 2
+    },
+    "visibilityState": "visible",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36"
+   },
+   "shots": [
+    {
+     "moment": 60,
+     "simulatedSeconds": 93.29051005356754,
+     "stopped": null,
+     "file": ".scratch/qa/flood-paiporta-pilot/webgpu-t60.png"
+    },
+    {
+     "moment": 300,
+     "simulatedSeconds": 313.7953519983654,
+     "stopped": null,
+     "file": ".scratch/qa/flood-paiporta-pilot/webgpu-t300.png"
+    },
+    {
+     "moment": 1200,
+     "simulatedSeconds": 1204.295675237026,
+     "stopped": null,
+     "file": ".scratch/qa/flood-paiporta-pilot/webgpu-t1200.png"
+    },
+    {
+     "moment": 3000,
+     "simulatedSeconds": 3019.2201435512143,
+     "stopped": null,
+     "file": ".scratch/qa/flood-paiporta-pilot/webgpu-t3000.png"
+    }
+   ]
+  },
+  {
+   "case": "webgl2",
+   "backend": "webgl2",
+   "simFactor": 2,
+   "stepsPerFrame": 3,
+   "line": 20,
+   "yardstick": 25.4,
+   "complete": true,
+   "atLoad": {
+    "runId": "flood-gpu-1-0",
+    "steps": 0,
+    "time": 0,
+    "running": false,
+    "stopped": null,
+    "ratio": 0,
+    "stepsLastFrame": 0,
+    "pace": {
+     "kind": "steps",
+     "perFrame": 3
+    },
+    "timeStep": 0.1413492576569226,
+    "cellSize": 2,
+    "cells": 250000,
+    "blockedCells": 107394,
+    "memoryBytes": 9088020,
+    "intervalReads": 0,
+    "waterTriangles": 498002
+   },
+   "host": {
+    "siteId": "paiporta-pilot",
+    "frame": {
+     "horizontalCrs": "EPSG:25830",
+     "verticalDatum": null,
+     "origin": {
+      "e": 722100,
+      "n": 4367400,
+      "h": 0
+     },
+     "bbox": {
+      "minE": 721600,
+      "minN": 4366900,
+      "maxE": 722600,
+      "maxN": 4367900
+     }
+    },
+    "layers": {
+     "buildings": 1638,
+     "building_parts": 7137,
+     "parcels": 1745,
+     "roads": 641
+    },
+    "host": {
+     "renderer": "WebGPURenderer",
+     "backend": "webgl2",
+     "threeRevision": "187",
+     "canvas": {
+      "cssWidth": 1280,
+      "cssHeight": 720,
+      "width": 2560,
+      "height": 1440
+     },
+     "pixelRatio": 2,
+     "antialias": true,
+     "samples": 4,
+     "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)",
+     "cameraNear": 0.7071067811865476,
+     "cameraFar": 14142.135623730952
+    },
+    "terrain": {
+     "factor": 1,
+     "renderGrid": {
+      "westE": 721600,
+      "northN": 4367900,
+      "cellSize": 1,
+      "nx": 1000,
+      "ny": 1000
+     },
+     "chunks": 64,
+     "vertices": 1014049,
+     "triangles": 1996002,
+     "buildMs": 93.60000002384186,
+     "workMs": 91.5,
+     "longestBlockMs": 19.5,
+     "minHeight": 14.263168334960938,
+     "maxHeight": 28.568025588989258
+    },
+    "terrainFactor": {
+     "factor": 1,
+     "cellSize": 1,
+     "triangles": 1996002,
+     "withinBudget": true,
+     "byRule": true
+    },
+    "terrainBounds": {
+     "minE": 721600,
+     "minN": 4366900,
+     "maxE": 722600,
+     "maxN": 4367900,
+     "minH": 14.263168334960938,
+     "maxH": 28.568025588989258
+    },
+    "primarySolids": {
+     "features": 1638,
+     "solids": 7137,
+     "vertices": 299605,
+     "triangles": 166638,
+     "skippedSolids": 38,
+     "areaCheckFailures": 0,
+     "largestRoofAreaErrorM2": 5.684341886080801e-13,
+     "buildMs": 42.5
+    },
+    "solids": [
+     {
+      "declaration": {
+       "layer": "building_parts",
+       "base": "hBase",
+       "top": "hTop",
+       "feature": "building"
+      },
+      "featureLayer": "buildings",
+      "stats": {
+       "features": 1638,
+       "solids": 7137,
+       "vertices": 299605,
+       "triangles": 166638,
+       "skippedSolids": 38,
+       "areaCheckFailures": 0,
+       "largestRoofAreaErrorM2": 5.684341886080801e-13,
+       "buildMs": 42.5
+      }
+     }
+    ],
+    "maskClasses": [
+     {
+      "value": 0,
+      "label": "as published"
+     },
+     {
+      "value": 1,
+      "label": "as published, cell centre under a building part footprint: interpolated by the publisher (reasoned, not known)"
+     }
+    ],
+    "loadTimings": {
+     "fetchMs": 22.399999976158142,
+     "parseMs": 36.700000047683716,
+     "buildMs": 1.899999976158142,
+     "totalMs": 61,
+     "longestBlockMs": 38
+    },
+    "window": {
+     "innerWidth": 1320,
+     "innerHeight": 693,
+     "devicePixelRatio": 2
+    },
+    "visibilityState": "visible",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36"
+   },
+   "shots": [
+    {
+     "moment": 60,
+     "simulatedSeconds": 101.77146551298488,
+     "stopped": null,
+     "file": ".scratch/qa/flood-paiporta-pilot/webgl2-t60.png"
+    },
+    {
+     "moment": 300,
+     "simulatedSeconds": 305.3143965389516,
+     "stopped": null,
+     "file": ".scratch/qa/flood-paiporta-pilot/webgl2-t300.png"
+    },
+    {
+     "moment": 1200,
+     "simulatedSeconds": 1204.2956752368184,
+     "stopped": null,
+     "file": ".scratch/qa/flood-paiporta-pilot/webgl2-t1200.png"
+    },
+    {
+     "moment": 3000,
+     "simulatedSeconds": 3019.220143552774,
+     "stopped": null,
+     "file": ".scratch/qa/flood-paiporta-pilot/webgl2-t3000.png"
+    }
+   ]
+  }
+ ],
+ "browser": "Chrome/157.0.8103.38",
+ "elapsedSeconds": 21.049
+}

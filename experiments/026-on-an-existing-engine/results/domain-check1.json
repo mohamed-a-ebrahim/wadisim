@@ -1,0 +1,1090 @@
+{
+ "what": "experiment 026: block \"domain\", hidden page; times indicative",
+ "startedAt": "2026-11-25T10:13:17.880Z",
+ "madeBy": {
+  "recordedAt": "2026-11-25T10:13:17.881Z",
+  "node": "24.18.0",
+  "nodePath": "/opt/homebrew/Cellar/node@24/24.18.0/bin/node",
+  "nodePinned": "24.18.0",
+  "v8": "13.6.233.17-node.50",
+  "platform": "darwin arm64",
+  "osRelease": "27.2.0",
+  "cpu": "Apple M4",
+  "commit": "425045550b23e92d29ffd4df4f0a958f1c6b7924",
+  "treeClean": false,
+  "changed": [
+   " M <a file not published>",
+   " M .dependency-cruiser.cjs",
+   " M package-lock.json",
+   " M package.json",
+   " M tools/check_site.py",
+   " M tools/package.py",
+   "?? apps/viewer-giro3d/",
+   "?? data/runs/paiporta-domain/",
+   "?? docs/adr/015-the-turn.md",
+   "?? experiments/026-on-an-existing-engine/",
+   "?? modules/giro3d/",
+   "?? tools/cog.py"
+  ],
+  "changedCount": 12,
+  "options": {
+   "site": "paiporta-pilot",
+   "limit": "9",
+   "name": "check1",
+   "steps": "25",
+   "results": "experiments/026-on-an-existing-engine/results",
+   "shots-folder": ".scratch/qa/026",
+   "block": "domain"
+  }
+ },
+ "options": {
+  "site": "paiporta-pilot",
+  "limit": "9",
+  "name": "check1",
+  "steps": "25",
+  "results": "experiments/026-on-an-existing-engine/results",
+  "shots-folder": ".scratch/qa/026",
+  "block": "domain"
+ },
+ "loadAtStart": {
+  "loadAverage1m5m15m": [
+   3.5498046875,
+   3.87060546875,
+   3.77685546875
+  ],
+  "logicalCpus": 10,
+  "at": "2026-11-25T10:13:17.920Z"
+ },
+ "stoppedAtLimit": false,
+ "browser": {
+  "version": "Chrome/157.0.8103.38",
+  "launchedAs": "open",
+  "flags": [
+   "--user-data-dir=<repo>/.scratch/browser-profile-9335",
+   "--remote-debugging-port=9335",
+   "--no-first-run",
+   "--no-default-browser-check",
+   "--window-size=1440,900",
+   "--use-mock-keychain",
+   "--disable-background-timer-throttling",
+   "--disable-renderer-backgrounding"
+  ]
+ },
+ "open": {
+  "readySeconds": 3.34,
+  "idleAfterReadySeconds": 0.511,
+  "loadSeconds": 3.851,
+  "timings": {
+   "package": 359.90000000596046,
+   "scene": 386.69999998807907,
+   "flood": 222.09999999403954,
+   "coupling": 325.40000000596046
+  },
+  "loadTimings": {
+   "fetchMs": 154.40000000596046,
+   "parseMs": 191.09999999403954,
+   "buildMs": 14.400000005960464,
+   "totalMs": 359.90000000596046,
+   "longestBlockMs": 204.90000000596046
+  }
+ },
+ "engine": {
+  "parts": 36029,
+  "lines": 5816,
+  "canvas": {
+   "width": 1440,
+   "height": 693,
+   "clientWidth": 1440,
+   "clientHeight": 693,
+   "devicePixelRatio": 2
+  },
+  "memory": {
+   "giro3d": {
+    "gpuMemory": 52547784,
+    "cpuMemory": 52547784
+   },
+   "renderer": {
+    "geometries": 35859,
+    "textures": 9
+   }
+  },
+  "sites": [
+   "paiporta-domain",
+   "paiporta-pilot",
+   "valkenburg-pilot"
+  ]
+ },
+ "picks": {
+  "emptyCells": [],
+  "list": [
+   {
+    "cell": 0,
+    "aimedAt": {
+     "part": "8089613YJ1688N_part5",
+     "building": "8089613YJ1688N",
+     "e": 717924.219,
+     "n": 4368702.609833333,
+     "hTop": 67.533
+    },
+    "pixel": {
+     "x": 720.0000000007791,
+     "y": 346.49999999844187
+    },
+    "picked": {
+     "layer": "buildings",
+     "id": "8089613YJ1688N"
+    },
+    "sameBuilding": true,
+    "attributesAsPackage": true,
+    "attributes": {
+     "store": {
+      "hGround": 46.533,
+      "hGroundFromCells": true,
+      "hGroundFromInteriorPoint": false,
+      "condition": "functional",
+      "constructionYear": 1975,
+      "currentUse": "1_residential",
+      "dwellings": 6,
+      "buildingUnits": 6,
+      "grossFloorArea": 617,
+      "polygons": 1,
+      "crossesBoxEdge": false,
+      "parcel": "8089613YJ1688N"
+     },
+     "package": {
+      "hGround": 46.533,
+      "hGroundFromCells": true,
+      "hGroundFromInteriorPoint": false,
+      "condition": "functional",
+      "constructionYear": 1975,
+      "currentUse": "1_residential",
+      "dwellings": 6,
+      "buildingUnits": 6,
+      "grossFloorArea": 617,
+      "polygons": 1,
+      "crossesBoxEdge": false,
+      "parcel": "8089613YJ1688N"
+     }
+    },
+    "panelNamesIt": true
+   },
+   {
+    "cell": 1,
+    "aimedAt": {
+     "part": "8390614YJ1689S_part3",
+     "building": "8390614YJ1689S",
+     "e": 718206.4152222222,
+     "n": 4368801.928888889,
+     "hTop": 67.374
+    },
+    "pixel": {
+     "x": 720.0000000003896,
+     "y": 346.50000000155813
+    },
+    "picked": {
+     "layer": "buildings",
+     "id": "8390614YJ1689S"
+    },
+    "sameBuilding": true,
+    "attributesAsPackage": true,
+    "panelNamesIt": true
+   },
+   {
+    "cell": 2,
+    "aimedAt": {
+     "part": "000540100YJ16H_part2",
+     "building": "000540100YJ16H",
+     "e": 719778.5339999999,
+     "n": 4369424.038,
+     "hTop": 42.285
+    },
+    "pixel": {
+     "x": 720.0000000007791,
+     "y": 346.5
+    },
+    "picked": {
+     "layer": "buildings",
+     "id": "000540100YJ16H"
+    },
+    "sameBuilding": true,
+    "attributesAsPackage": true,
+    "panelNamesIt": true
+   },
+   {
+    "cell": 3,
+    "aimedAt": {
+     "part": "2295908YJ2629N_part10",
+     "building": "2295908YJ2629N",
+     "e": 720013.49,
+     "n": 4369279.508909091,
+     "hTop": 41.253
+    },
+    "pixel": {
+     "x": 720.0000000003896,
+     "y": 346.5
+    },
+    "picked": {
+     "layer": "buildings",
+     "id": "2295908YJ2629N"
+    },
+    "sameBuilding": true,
+    "attributesAsPackage": true,
+    "panelNamesIt": true
+   },
+   {
+    "cell": 4,
+    "aimedAt": {
+     "part": "1488901YJ2618N_part2",
+     "building": "1488901YJ2618N",
+     "e": 721313.9043333331,
+     "n": 4368713.952999999,
+     "hTop": 40.662
+    },
+    "pixel": {
+     "x": 720.0000000023372,
+     "y": 346.5
+    },
+    "picked": {
+     "layer": "buildings",
+     "id": "1488901YJ2618N"
+    },
+    "sameBuilding": true,
+    "attributesAsPackage": true,
+    "panelNamesIt": true
+   },
+   {
+    "cell": 5,
+    "aimedAt": {
+     "part": "2890601YJ2629B_part14",
+     "building": "2890601YJ2629B",
+     "e": 722729.1159615386,
+     "n": 4368909.958826924,
+     "hTop": 30.626
+    },
+    "pixel": {
+     "x": 720.0000000003896,
+     "y": 346.49999999844187
+    },
+    "picked": {
+     "layer": "buildings",
+     "id": "2890601YJ2629B"
+    },
+    "sameBuilding": true,
+    "attributesAsPackage": true,
+    "panelNamesIt": true
+   },
+   {
+    "cell": 6,
+    "aimedAt": {
+     "part": "7781310YJ1678S_part11",
+     "building": "7781310YJ1678S",
+     "e": 717713.8498000001,
+     "n": 4367972.2171,
+     "hTop": 85.723
+    },
+    "pixel": {
+     "x": 720.0000000003896,
+     "y": 346.5
+    },
+    "picked": {
+     "layer": "buildings",
+     "id": "7781310YJ1678S"
+    },
+    "sameBuilding": true,
+    "attributesAsPackage": true,
+    "panelNamesIt": true
+   },
+   {
+    "cell": 7,
+    "aimedAt": {
+     "part": "8184217YJ1688S_part6",
+     "building": "8184217YJ1688S",
+     "e": 718028.139,
+     "n": 4368250.2924,
+     "hTop": 76.797
+    },
+    "pixel": {
+     "x": 719.9999999992209,
+     "y": 346.5
+    },
+    "picked": {
+     "layer": "buildings",
+     "id": "8184217YJ1688S"
+    },
+    "sameBuilding": true,
+    "attributesAsPackage": true,
+    "panelNamesIt": true
+   },
+   {
+    "cell": 8,
+    "aimedAt": {
+     "part": "46246A01100033_part1",
+     "building": "46246A01100033",
+     "e": 719297.0968,
+     "n": 4368499.3076,
+     "hTop": 44.813
+    },
+    "pixel": {
+     "x": 720,
+     "y": 346.50000000155813
+    },
+    "picked": {
+     "layer": "buildings",
+     "id": "46246A01100033"
+    },
+    "sameBuilding": true,
+    "attributesAsPackage": true,
+    "panelNamesIt": true
+   },
+   {
+    "cell": 9,
+    "aimedAt": {
+     "part": "0583803YJ2608S_part3",
+     "building": "0583803YJ2608S",
+     "e": 720436.1406249999,
+     "n": 4368155.297375,
+     "hTop": 56.23
+    },
+    "pixel": {
+     "x": 720.0000000003896,
+     "y": 346.49999999844187
+    },
+    "picked": {
+     "layer": "buildings",
+     "id": "0583803YJ2608S"
+    },
+    "sameBuilding": true,
+    "attributesAsPackage": true,
+    "panelNamesIt": true
+   },
+   {
+    "cell": 10,
+    "aimedAt": {
+     "part": "1183601YJ2618S_part2",
+     "building": "1183601YJ2618S",
+     "e": 721002.5554444444,
+     "n": 4368120.242888888,
+     "hTop": 51.282
+    },
+    "pixel": {
+     "x": 720.0000000003896,
+     "y": 346.5
+    },
+    "picked": {
+     "layer": "buildings",
+     "id": "1183601YJ2618S"
+    },
+    "sameBuilding": true,
+    "attributesAsPackage": true,
+    "panelNamesIt": true
+   },
+   {
+    "cell": 11,
+    "aimedAt": {
+     "part": "2581902YJ2628S_part2",
+     "building": "2581902YJ2628S",
+     "e": 722463.537,
+     "n": 4367995.624999999,
+     "hTop": 41.247
+    },
+    "pixel": {
+     "x": 720,
+     "y": 346.50000000155813
+    },
+    "picked": {
+     "layer": "buildings",
+     "id": "2581902YJ2628S"
+    },
+    "sameBuilding": true,
+    "attributesAsPackage": true,
+    "panelNamesIt": true
+   },
+   {
+    "cell": 12,
+    "aimedAt": {
+     "part": "7777701YJ1677N_part5",
+     "building": "7777701YJ1677N",
+     "e": 717683.8044444444,
+     "n": 4367499.068888889,
+     "hTop": 119.946
+    },
+    "pixel": {
+     "x": 720,
+     "y": 346.5
+    },
+    "picked": {
+     "layer": "buildings",
+     "id": "7777701YJ1677N"
+    },
+    "sameBuilding": true,
+    "attributesAsPackage": true,
+    "panelNamesIt": true
+   },
+   {
+    "cell": 13,
+    "aimedAt": {
+     "part": "8379602YJ1687N_part4",
+     "building": "8379602YJ1687N",
+     "e": 718228.947142857,
+     "n": 4367705.9028571425,
+     "hTop": 74.215
+    },
+    "pixel": {
+     "x": 720.0000000003896,
+     "y": 346.49999999844187
+    },
+    "picked": {
+     "layer": "buildings",
+     "id": "8379602YJ1687N"
+    },
+    "sameBuilding": true,
+    "attributesAsPackage": true,
+    "panelNamesIt": true
+   },
+   {
+    "cell": 14,
+    "aimedAt": {
+     "part": "46246A01300097_part1",
+     "building": "46246A01300097",
+     "e": 719167.6784,
+     "n": 4367690.4654,
+     "hTop": 41.957
+    },
+    "pixel": {
+     "x": 719.9999999992209,
+     "y": 346.5
+    },
+    "picked": {
+     "layer": "buildings",
+     "id": "46246A01300097"
+    },
+    "sameBuilding": true,
+    "attributesAsPackage": true,
+    "panelNamesIt": true
+   },
+   {
+    "cell": 15,
+    "aimedAt": {
+     "part": "0780801YJ2608S_part1",
+     "building": "0780801YJ2608S",
+     "e": 720604.612,
+     "n": 4367831.309,
+     "hTop": 43.644
+    },
+    "pixel": {
+     "x": 719.9999999992209,
+     "y": 346.5
+    },
+    "picked": {
+     "layer": "buildings",
+     "id": "0780801YJ2608S"
+    },
+    "sameBuilding": true,
+    "attributesAsPackage": true,
+    "panelNamesIt": true
+   },
+   {
+    "cell": 16,
+    "aimedAt": {
+     "part": "1978801YJ2617N_part4",
+     "building": "1978801YJ2617N",
+     "e": 721827.0936666667,
+     "n": 4367630.665166667,
+     "hTop": 48.223
+    },
+    "pixel": {
+     "x": 720.0000000007791,
+     "y": 346.5
+    },
+    "picked": {
+     "layer": "buildings",
+     "id": "1978801YJ2617N"
+    },
+    "sameBuilding": true,
+    "attributesAsPackage": true,
+    "panelNamesIt": true
+   },
+   {
+    "cell": 17,
+    "aimedAt": {
+     "part": "2480108YJ2628S_part5",
+     "building": "2480108YJ2628S",
+     "e": 722273.6768333333,
+     "n": 4367836.870499999,
+     "hTop": 51.754
+    },
+    "pixel": {
+     "x": 720.0000000003896,
+     "y": 346.49999999844187
+    },
+    "picked": {
+     "layer": "buildings",
+     "id": "2480108YJ2628S"
+    },
+    "sameBuilding": true,
+    "attributesAsPackage": true,
+    "panelNamesIt": true
+   },
+   {
+    "cell": 18,
+    "aimedAt": {
+     "part": "7167710YJ1676N_part4",
+     "building": "7167710YJ1676N",
+     "e": 717112.2244444445,
+     "n": 4366473.604444444,
+     "hTop": 95.954
+    },
+    "pixel": {
+     "x": 719.9999999996105,
+     "y": 346.5
+    },
+    "picked": {
+     "layer": "buildings",
+     "id": "7167710YJ1676N"
+    },
+    "sameBuilding": true,
+    "attributesAsPackage": true,
+    "panelNamesIt": true
+   },
+   {
+    "cell": 19,
+    "aimedAt": {
+     "part": "8170501YJ1687S_part21",
+     "building": "8170501YJ1687S",
+     "e": 718043.29,
+     "n": 4366901.4147499995,
+     "hTop": 69.841
+    },
+    "pixel": {
+     "x": 719.9999999980523,
+     "y": 346.49999999844187
+    },
+    "picked": {
+     "layer": "buildings",
+     "id": "8170501YJ1687S"
+    },
+    "sameBuilding": true,
+    "attributesAsPackage": true,
+    "panelNamesIt": true
+   },
+   {
+    "cell": 20,
+    "aimedAt": {
+     "part": "46246A01400033_part21",
+     "building": "46246A01400033",
+     "e": 719230.902,
+     "n": 4366925.615999999,
+     "hTop": 46.699
+    },
+    "pixel": {
+     "x": 720,
+     "y": 346.50000000155813
+    },
+    "picked": {
+     "layer": "buildings",
+     "id": "46246A01400033"
+    },
+    "sameBuilding": true,
+    "attributesAsPackage": true,
+    "panelNamesIt": true
+   },
+   {
+    "cell": 21,
+    "aimedAt": {
+     "part": "46195A01200004_part6",
+     "building": "46195A01200004",
+     "e": 720329.7671428573,
+     "n": 4366691.484285715,
+     "hTop": 43.146
+    },
+    "pixel": {
+     "x": 720.0000000003896,
+     "y": 346.5
+    },
+    "picked": {
+     "layer": "buildings",
+     "id": "46195A01200004"
+    },
+    "sameBuilding": true,
+    "attributesAsPackage": true,
+    "panelNamesIt": true
+   },
+   {
+    "cell": 22,
+    "aimedAt": {
+     "part": "1873923YJ2617S_part24",
+     "building": "1873923YJ2617S",
+     "e": 721825.5524883721,
+     "n": 4367080.695139537,
+     "hTop": 40.889
+    },
+    "pixel": {
+     "x": 720.0000000007791,
+     "y": 346.5
+    },
+    "picked": {
+     "layer": "buildings",
+     "id": "1873923YJ2617S"
+    },
+    "sameBuilding": true,
+    "attributesAsPackage": true,
+    "panelNamesIt": true
+   },
+   {
+    "cell": 23,
+    "aimedAt": {
+     "part": "2173708YJ2627S_part18",
+     "building": "2173708YJ2627S",
+     "e": 722018.1465087722,
+     "n": 4367064.190421052,
+     "hTop": 39.48
+    },
+    "pixel": {
+     "x": 720,
+     "y": 346.5000000031163
+    },
+    "picked": {
+     "layer": "buildings",
+     "id": "2173708YJ2627S"
+    },
+    "sameBuilding": true,
+    "attributesAsPackage": true,
+    "panelNamesIt": true
+   },
+   {
+    "cell": 24,
+    "aimedAt": {
+     "part": "7258428YJ1675N_part4",
+     "building": "7258428YJ1675N",
+     "e": 717052.01,
+     "n": 4365534.859999999,
+     "hTop": 102.71
+    },
+    "pixel": {
+     "x": 720.0000000003896,
+     "y": 346.5
+    },
+    "picked": {
+     "layer": "buildings",
+     "id": "7258428YJ1675N"
+    },
+    "sameBuilding": true,
+    "attributesAsPackage": true,
+    "panelNamesIt": true
+   },
+   {
+    "cell": 25,
+    "aimedAt": {
+     "part": "8257301YJ1685N_part12",
+     "building": "8257301YJ1685N",
+     "e": 718048.1753333333,
+     "n": 4365503.194000001,
+     "hTop": 66.991
+    },
+    "pixel": {
+     "x": 720,
+     "y": 346.5
+    },
+    "picked": {
+     "layer": "buildings",
+     "id": "8257301YJ1685N"
+    },
+    "sameBuilding": true,
+    "attributesAsPackage": true,
+    "panelNamesIt": true
+   },
+   {
+    "cell": 26,
+    "aimedAt": {
+     "part": "46246A01600090_part1",
+     "building": "46246A01600090",
+     "e": 719198.6398000001,
+     "n": 4365866.2984,
+     "hTop": 41.221
+    },
+    "pixel": {
+     "x": 719.9999999996105,
+     "y": 346.4999999968837
+    },
+    "picked": {
+     "layer": "buildings",
+     "id": "46246A01600090"
+    },
+    "sameBuilding": true,
+    "attributesAsPackage": true,
+    "panelNamesIt": true
+   },
+   {
+    "cell": 27,
+    "aimedAt": {
+     "part": "46246A06300001_part3",
+     "building": "46246A06300001",
+     "e": 720237.318,
+     "n": 4366210.73,
+     "hTop": 39.847
+    },
+    "pixel": {
+     "x": 720,
+     "y": 346.5
+    },
+    "picked": {
+     "layer": "buildings",
+     "id": "46246A06300001"
+    },
+    "sameBuilding": true,
+    "attributesAsPackage": true,
+    "panelNamesIt": true
+   },
+   {
+    "cell": 28,
+    "aimedAt": {
+     "part": "46096A00400022_part6",
+     "building": "46096A00400022",
+     "e": 721210.3630000001,
+     "n": 4365500.5382,
+     "hTop": 29.918
+    },
+    "pixel": {
+     "x": 719.9999999996105,
+     "y": 346.5
+    },
+    "picked": {
+     "layer": "buildings",
+     "id": "46096A00400022"
+    },
+    "sameBuilding": true,
+    "attributesAsPackage": true,
+    "panelNamesIt": true
+   },
+   {
+    "cell": 29,
+    "aimedAt": {
+     "part": "001340200YJ26E_part2",
+     "building": "001340200YJ26E",
+     "e": 722077.9845555554,
+     "n": 4366242.964111111,
+     "hTop": 25.761
+    },
+    "pixel": {
+     "x": 719.9999999992209,
+     "y": 346.50000000155813
+    },
+    "picked": {
+     "layer": "buildings",
+     "id": "001340200YJ26E"
+    },
+    "sameBuilding": true,
+    "attributesAsPackage": true,
+    "panelNamesIt": true
+   }
+  ],
+  "summary": {
+   "aimed": 30,
+   "picked": 30,
+   "sameBuilding": 30,
+   "attributesAsPackage": 30,
+   "panelNamesIt": 30,
+   "cellsCovered": 30
+  }
+ },
+ "beforeRun": {
+  "runs": [
+   {
+    "name": "base",
+    "runId": "flood-gpu-1-0",
+    "steps": 0,
+    "time": 0,
+    "stopped": null,
+    "raisedCells": 0,
+    "blocked": 108919
+   }
+  ],
+  "state": {
+   "runId": "flood-gpu-1-0",
+   "steps": 0,
+   "time": 0,
+   "running": false,
+   "stopped": null,
+   "ratio": null,
+   "stepsLastFrame": 0,
+   "pace": {
+    "kind": "ratio",
+    "simulatedPerSecond": 60,
+    "maxStepsPerFrame": 30
+   },
+   "timeStep": 0.27936599985616917,
+   "cellSize": 5,
+   "cells": 960000,
+   "blockedCells": 108919,
+   "stepping": 1,
+   "scenarioOn": false,
+   "shownRun": "base"
+  },
+  "toggle": {
+   "hidden": true,
+   "checked": false,
+   "label": ""
+  }
+ },
+ "run": {
+  "runId": "flood-gpu-1-0",
+  "steps": 10750,
+  "time": 3003.1844984538334,
+  "running": false,
+  "stopped": null,
+  "ratio": null,
+  "stepsLastFrame": 0,
+  "pace": {
+   "kind": "ratio",
+   "simulatedPerSecond": 60,
+   "maxStepsPerFrame": 30
+  },
+  "timeStep": 0.27936599985616917,
+  "cellSize": 5,
+  "cells": 960000,
+  "blockedCells": 108919,
+  "stepping": 1,
+  "scenarioOn": false,
+  "shownRun": "base",
+  "wallMs": 7011.800000011921,
+  "frames": 647,
+  "wallSeconds": 44.244
+ },
+ "runsAfter": [
+  {
+   "name": "base",
+   "runId": "flood-gpu-1-0",
+   "steps": 10750,
+   "time": 3003.1844984538334,
+   "stopped": null,
+   "raisedCells": 0,
+   "blocked": 108919
+  }
+ ],
+ "reads": {
+  "inFrames": 50,
+  "first": [
+   {
+    "frame": 255,
+    "call": "readPixels"
+   },
+   {
+    "frame": 255,
+    "call": "readPixels"
+   },
+   {
+    "frame": 255,
+    "call": "readPixels"
+   },
+   {
+    "frame": 255,
+    "call": "readPixels"
+   },
+   {
+    "frame": 255,
+    "call": "readPixels"
+   },
+   {
+    "frame": 296,
+    "call": "readPixels"
+   },
+   {
+    "frame": 296,
+    "call": "readPixels"
+   },
+   {
+    "frame": 296,
+    "call": "readPixels"
+   },
+   {
+    "frame": 296,
+    "call": "readPixels"
+   },
+   {
+    "frame": 296,
+    "call": "readPixels"
+   },
+   {
+    "frame": 338,
+    "call": "readPixels"
+   },
+   {
+    "frame": 338,
+    "call": "readPixels"
+   },
+   {
+    "frame": 338,
+    "call": "readPixels"
+   },
+   {
+    "frame": 338,
+    "call": "readPixels"
+   },
+   {
+    "frame": 338,
+    "call": "readPixels"
+   },
+   {
+    "frame": 379,
+    "call": "readPixels"
+   },
+   {
+    "frame": 379,
+    "call": "readPixels"
+   },
+   {
+    "frame": 379,
+    "call": "readPixels"
+   },
+   {
+    "frame": 379,
+    "call": "readPixels"
+   },
+   {
+    "frame": 379,
+    "call": "readPixels"
+   }
+  ],
+  "outside": 141,
+  "intervalReads": [
+   10
+  ]
+ },
+ "mapping": {
+  "stamp": {
+   "runId": "flood-gpu-1-0",
+   "steps": 10750,
+   "time": 3003.1844984538334
+  },
+  "cells": 960000,
+  "differ": 0,
+  "wet": 42702,
+  "glError": 0
+ },
+ "read": [
+  {
+   "name": "base",
+   "identity": "fa40fb8e10715817d2f8cb673a20dcc8bf1229714d79e50863c7f43afdc89127",
+   "stamp": {
+    "runId": "flood-gpu-1-0",
+    "steps": 10750,
+    "time": 3003.1844984538334
+   },
+   "features": 14788
+  }
+ ],
+ "against025": {
+  "kept": true,
+  "features": 14788,
+  "keptFeatures": 14788,
+  "same": 14788,
+  "markAsRule": 14788,
+  "differ": [],
+  "identity": {
+   "now": "fa40fb8e10715817d2f8cb673a20dcc8bf1229714d79e50863c7f43afdc89127",
+   "kept": "fa40fb8e10715817d2f8cb673a20dcc8bf1229714d79e50863c7f43afdc89127",
+   "same": true
+  },
+  "stamp": {
+   "now": {
+    "runId": "flood-gpu-1-0",
+    "steps": 10750,
+    "time": 3003.1844984538334
+   },
+   "kept": {
+    "runId": "flood-gpu-1-0",
+    "steps": 10750,
+    "time": 3003.1844984538334
+   }
+  }
+ },
+ "pictureOverview": {
+  "file": ".scratch/qa/026/domain-overview-check1.png",
+  "bytes": 2007538,
+  "sha256": "2706eae32d0911995cd53c66ba732ff456256095fe216b4cf56702d3b80fc6d4"
+ },
+ "pictureStreet": {
+  "file": ".scratch/qa/026/domain-street-check1.png",
+  "bytes": 1118656,
+  "sha256": "39b5f54e52dfe049ec8a1d32144d3e0e74032b3bdf01a2b9a2474249ba207cd0"
+ },
+ "screen": {
+  "floodState": "50 min 3 s of the flood so far, paused.",
+  "shownRun": "On the screen: the water of the flood as the place is.",
+  "pace": "The clock runs at 60 times real time: a minute of the flood every second.",
+  "sun": "2026-11-25, 14:00 local solar time (14:01 UTC). The sun is 22° high, in the south-south-west (214° from true north). Today at 14:00 is the default.",
+  "status": "site: paiporta-domain   frame: EPSG:25830, vertical datum unknown\nengine: Giro3D, its plain look; the terrain from the package's COG; 36029 solids, 5816 lines draped; the sun from modules/sun\nlayers: buildings 8972; building_parts 36231; parcels 14121; roads 5816\nload 360 ms, scene 387 ms, flood 222 ms, link 325 ms\nflood: 3003.2 s simulated, paused; 5 m cells, 960000 of them, 108919 blocked; 1 run(s) stepping\nwater shown: the base run; on WebGL 2, on the engine's context\nresults per feature: base read at 3003 s; identity fa40fb8e1071"
+ },
+ "errors": [
+  "warn: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.",
+  "warn: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.",
+  "warn: Invalid near plane distance: -2854.41649173853",
+  "warn: Invalid near plane distance: -2854.41649173853",
+  "warn: Invalid near plane distance: -2854.41649173853",
+  "warn: Invalid near plane distance: -2854.41649173853",
+  "warn: Invalid near plane distance: -2854.41649173853",
+  "warn: Invalid near plane distance: -2854.41649173853",
+  "warn: Invalid near plane distance: -2854.41649173853",
+  "warn: Invalid near plane distance: -2854.41649173853",
+  "warn: Invalid near plane distance: -2854.41649173853",
+  "warn: Invalid near plane distance: -2854.41649173853",
+  "warn: Invalid near plane distance: -2963.438029987747",
+  "warn: Invalid near plane distance: -2963.438029987747",
+  "warn: Invalid near plane distance: -2963.438029987747",
+  "warn: Invalid near plane distance: -2963.438029987747",
+  "warn: Invalid near plane distance: -2963.438029987747",
+  "warn: Invalid near plane distance: -2963.438029987747",
+  "warn: Invalid near plane distance: -2963.438029987747",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288"
+ ],
+ "loadAtEnd": {
+  "loadAverage1m5m15m": [
+   4.68994140625,
+   4.115234375,
+   3.87548828125
+  ],
+  "logicalCpus": 10,
+  "at": "2026-11-25T10:14:49.567Z"
+ },
+ "blockSeconds": 91.648
+}

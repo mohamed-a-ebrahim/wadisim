@@ -1,0 +1,392 @@
+{
+ "what": "experiment 019: the blocked cells before and after the move of their scan; the link on both sites",
+ "options": {
+  "cases": [
+   {
+    "siteId": "valkenburg-pilot",
+    "scenario": null,
+    "factors": [
+     1,
+     2
+    ]
+   },
+   {
+    "siteId": "paiporta-pilot",
+    "scenario": "data/scenarios/paiporta-pilot/street-barrier.json",
+    "factors": [
+     1,
+     2
+    ]
+   }
+  ],
+  "repeats": 3,
+  "resultsDir": "<repository>/experiments/019-coupling/results"
+ },
+ "madeBy": {
+  "recordedAt": "2026-11-22T08:01:51.156Z",
+  "node": "24.18.0",
+  "nodePath": "/opt/homebrew/Cellar/node@24/24.18.0/bin/node",
+  "nodePinned": "24.18.0",
+  "v8": "13.6.233.17-node.50",
+  "platform": "darwin arm64",
+  "osRelease": "27.2.0",
+  "cpu": "Apple M4",
+  "commit": "ae42928f64cb83955933dfe553426722fe8d1acc",
+  "treeClean": true,
+  "changed": [],
+  "changedCount": 0,
+  "options": {
+   "cases": [
+    {
+     "siteId": "valkenburg-pilot",
+     "scenario": null,
+     "factors": [
+      1,
+      2
+     ]
+    },
+    {
+     "siteId": "paiporta-pilot",
+     "scenario": "data/scenarios/paiporta-pilot/street-barrier.json",
+     "factors": [
+      1,
+      2
+     ]
+    }
+   ],
+   "repeats": 3,
+   "resultsDir": "<repository>/experiments/019-coupling/results"
+  }
+ },
+ "sites": [
+  {
+   "siteId": "valkenburg-pilot",
+   "packageCellSize": 0.5,
+   "views": [
+    {
+     "scenario": null,
+     "version": 0,
+     "factor": 1,
+     "cellSize": 0.5,
+     "raisedCells": 0,
+     "buildMs": [
+      356.10312500000003,
+      316.47475,
+      323.9540000000002
+     ],
+     "medianBuildMs": 323.9540000000002,
+     "layers": [
+      {
+       "layer": "buildings",
+       "kind": "solids",
+       "features": 1488,
+       "statuses": {
+        "read": 1484,
+        "read in its outline": 3,
+        "enclosed": 1
+       },
+       "entries": 84016,
+       "distinctCells": 82518,
+       "cellsInTwoOrMore": 1482
+      },
+      {
+       "layer": "roads",
+       "kind": "lines",
+       "features": 625,
+       "statuses": {
+        "read": 624,
+        "under solids": 1
+       },
+       "entries": 94613,
+       "distinctCells": 92640,
+       "cellsInTwoOrMore": 1599,
+       "lengths": {
+        "readM": 35929.704596084346,
+        "underSolidsM": 1871.4122181223236,
+        "outsideM": 0
+       }
+      }
+     ]
+    },
+    {
+     "scenario": null,
+     "version": 0,
+     "factor": 2,
+     "cellSize": 1,
+     "raisedCells": 0,
+     "buildMs": [
+      169.33320900000012,
+      174.111083,
+      178.93258300000002
+     ],
+     "medianBuildMs": 174.111083,
+     "layers": [
+      {
+       "layer": "buildings",
+       "kind": "solids",
+       "features": 1488,
+       "statuses": {
+        "read": 1484,
+        "read in its outline": 2,
+        "enclosed": 1,
+        "no cell": 1
+       },
+       "entries": 42520,
+       "distinctCells": 40334,
+       "cellsInTwoOrMore": 2149
+      },
+      {
+       "layer": "roads",
+       "kind": "lines",
+       "features": 625,
+       "statuses": {
+        "read": 623,
+        "under solids": 2
+       },
+       "entries": 47054,
+       "distinctCells": 45523,
+       "cellsInTwoOrMore": 1238,
+       "lengths": {
+        "readM": 35396.62795564734,
+        "underSolidsM": 2404.4888585591802,
+        "outsideM": 0
+       }
+      }
+     ]
+    }
+   ],
+   "blockedCells": {
+    "cells": 4000000,
+    "blocked": 819442,
+    "differ": 0,
+    "coarseCells": 1000000,
+    "coarseDiffer": 0
+   }
+  },
+  {
+   "siteId": "paiporta-pilot",
+   "packageCellSize": 1,
+   "views": [
+    {
+     "scenario": null,
+     "version": 0,
+     "factor": 1,
+     "cellSize": 1,
+     "raisedCells": 0,
+     "buildMs": [
+      109.7309580000001,
+      84.91258299999981,
+      114.1437079999996
+     ],
+     "medianBuildMs": 109.7309580000001,
+     "layers": [
+      {
+       "layer": "buildings",
+       "kind": "solids",
+       "features": 1638,
+       "statuses": {
+        "read": 1635,
+        "read in its outline": 2,
+        "enclosed": 1
+       },
+       "entries": 56673,
+       "distinctCells": 54608,
+       "cellsInTwoOrMore": 2053
+      },
+      {
+       "layer": "roads",
+       "kind": "lines",
+       "features": 641,
+       "statuses": {
+        "read": 640,
+        "under solids": 1
+       },
+       "entries": 52189,
+       "distinctCells": 50811,
+       "cellsInTwoOrMore": 1219,
+       "lengths": {
+        "readM": 44786.806566233274,
+        "underSolidsM": 315.10220700319775,
+        "outsideM": 0
+       }
+      }
+     ]
+    },
+    {
+     "scenario": null,
+     "version": 0,
+     "factor": 2,
+     "cellSize": 2,
+     "raisedCells": 0,
+     "buildMs": [
+      66.01591599999983,
+      56.630709000000024,
+      57.451208999999835
+     ],
+     "medianBuildMs": 57.451208999999835,
+     "layers": [
+      {
+       "layer": "buildings",
+       "kind": "solids",
+       "features": 1638,
+       "statuses": {
+        "read": 1635,
+        "read in its outline": 2,
+        "enclosed": 1
+       },
+       "entries": 26336,
+       "distinctCells": 23340,
+       "cellsInTwoOrMore": 2834
+      },
+      {
+       "layer": "roads",
+       "kind": "lines",
+       "features": 641,
+       "statuses": {
+        "read": 640,
+        "under solids": 1
+       },
+       "entries": 25882,
+       "distinctCells": 24467,
+       "cellsInTwoOrMore": 1242,
+       "lengths": {
+        "readM": 43955.96244302936,
+        "underSolidsM": 1145.9463302048025,
+        "outsideM": 0
+       }
+      }
+     ]
+    },
+    {
+     "scenario": "street-barrier",
+     "version": 1,
+     "factor": 1,
+     "cellSize": 1,
+     "raisedCells": 17,
+     "buildMs": [
+      95.7534999999998,
+      89.6353750000003,
+      88.9380000000001
+     ],
+     "medianBuildMs": 89.6353750000003,
+     "layers": [
+      {
+       "layer": "buildings",
+       "kind": "solids",
+       "features": 1638,
+       "statuses": {
+        "read": 1635,
+        "read in its outline": 2,
+        "enclosed": 1
+       },
+       "entries": 56673,
+       "distinctCells": 54608,
+       "cellsInTwoOrMore": 2053
+      },
+      {
+       "layer": "roads",
+       "kind": "lines",
+       "features": 641,
+       "statuses": {
+        "read": 640,
+        "under solids": 1
+       },
+       "entries": 52189,
+       "distinctCells": 50811,
+       "cellsInTwoOrMore": 1219,
+       "lengths": {
+        "readM": 44786.806566233274,
+        "underSolidsM": 315.10220700319775,
+        "outsideM": 0
+       }
+      },
+      {
+       "layer": "barriers",
+       "kind": "lines",
+       "features": 1,
+       "statuses": {
+        "read": 1
+       },
+       "entries": 17,
+       "distinctCells": 17,
+       "cellsInTwoOrMore": 0,
+       "lengths": {
+        "readM": 16.499999999999996,
+        "underSolidsM": 1.5,
+        "outsideM": 0
+       }
+      }
+     ]
+    },
+    {
+     "scenario": "street-barrier",
+     "version": 1,
+     "factor": 2,
+     "cellSize": 2,
+     "raisedCells": 9,
+     "buildMs": [
+      57.08349999999973,
+      56.503917,
+      57.183500000000095
+     ],
+     "medianBuildMs": 57.08349999999973,
+     "layers": [
+      {
+       "layer": "buildings",
+       "kind": "solids",
+       "features": 1638,
+       "statuses": {
+        "read": 1635,
+        "read in its outline": 2,
+        "enclosed": 1
+       },
+       "entries": 26336,
+       "distinctCells": 23340,
+       "cellsInTwoOrMore": 2834
+      },
+      {
+       "layer": "roads",
+       "kind": "lines",
+       "features": 641,
+       "statuses": {
+        "read": 640,
+        "under solids": 1
+       },
+       "entries": 25882,
+       "distinctCells": 24467,
+       "cellsInTwoOrMore": 1242,
+       "lengths": {
+        "readM": 43955.96244302936,
+        "underSolidsM": 1145.9463302048025,
+        "outsideM": 0
+       }
+      },
+      {
+       "layer": "barriers",
+       "kind": "lines",
+       "features": 1,
+       "statuses": {
+        "read": 1
+       },
+       "entries": 9,
+       "distinctCells": 9,
+       "cellsInTwoOrMore": 0,
+       "lengths": {
+        "readM": 16.5,
+        "underSolidsM": 1.5,
+        "outsideM": 0
+       }
+      }
+     ]
+    }
+   ],
+   "blockedCells": {
+    "cells": 1000000,
+    "blocked": 406558,
+    "differ": 0,
+    "coarseCells": 250000,
+    "coarseDiffer": 0
+   }
+  }
+ ]
+}

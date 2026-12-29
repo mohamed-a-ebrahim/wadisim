@@ -1,0 +1,86 @@
+{
+  "scenarioVersion": 1,
+  "scenario": "street-barriers",
+  "comment": "Three barriers, 1.2 m above the ground, that close the gaps between buildings through which the water of the run geul-50.json leaves the Geul into the streets south of it: a street, an alley and the open square. Placed from the largest depths of that run: a scenario to exercise the tool, not a design. This is the template; tools/demo.py writes the scenario the viewer reads, with the checksum of the package it was written against.",
+  "crs": "EPSG:28992",
+  "layers": [
+    {
+      "name": "barriers",
+      "geometry": "lines",
+      "count": 3,
+      "identity": {
+        "source": "the scenario",
+        "description": "Named in this file"
+      },
+      "columns": [
+        {
+          "name": "heightAboveGround",
+          "kind": "number",
+          "unit": "m"
+        }
+      ],
+      "features": [
+        {
+          "id": "barrier-square",
+          "values": {
+            "heightAboveGround": 1.2
+          },
+          "geometry": [
+            [
+              [
+                186443.5,
+                319424.5
+              ],
+              [
+                186519.5,
+                319388.5
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "barrier-alley",
+          "values": {
+            "heightAboveGround": 1.2
+          },
+          "geometry": [
+            [
+              [
+                186386.5,
+                319443.5
+              ],
+              [
+                186402.5,
+                319443.5
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "barrier-street",
+          "values": {
+            "heightAboveGround": 1.2
+          },
+          "geometry": [
+            [
+              [
+                186308.5,
+                319459.5
+              ],
+              [
+                186325.5,
+                319459.5
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "layer": "barriers",
+      "height": "heightAboveGround"
+    }
+  ]
+}

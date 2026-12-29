@@ -1,0 +1,41 @@
+{
+  "name": "wadisim",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Flood scenarios for a neighbourhood, in the browser: a research prototype",
+  "type": "module",
+  "engines": {
+    "node": ">=24.18.0 <25"
+  },
+  "scripts": {
+    "dev": "vite apps/viewer --port 5180 --strictPort",
+    "build": "vite build apps/viewer",
+    "dev:giro3d": "vite apps/viewer-giro3d --port 5181 --strictPort",
+    "build:giro3d": "vite build apps/viewer-giro3d",
+    "typecheck": "tsc -p kernel/tsconfig.json && tsc -p tsconfig.json && tsc -p tsconfig.node.json",
+    "test": "vitest run",
+    "depcheck": "depcruise kernel modules apps tools --config .dependency-cruiser.cjs",
+    "check": "node bench/provenance.mjs && npm run typecheck && npm run test && npm run depcheck"
+  },
+  "dependencies": {
+    "@giro3d/giro3d": "2.0.7",
+    "earcut": "3.2.4",
+    "ol": "10.8.0",
+    "proj4": "2.23.0",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "@types/three": "0.187.0",
+    "dependency-cruiser": "18.7.2",
+    "typescript": "6.0.3",
+    "vite": "8.3.8",
+    "vitest": "5.1.0"
+  },
+  "overrides": {
+    "@giro3d/giro3d": {
+      "three": "$three"
+    }
+  }
+}

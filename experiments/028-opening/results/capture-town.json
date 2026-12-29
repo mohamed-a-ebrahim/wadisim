@@ -1,0 +1,2131 @@
+{
+ "site": "valkenburg-pilot",
+ "run": "geul-50.json",
+ "scenario": "street-barriers.json",
+ "sun": "2026-06-21T13:30:00Z",
+ "views": {
+  "town": {
+   "target": {
+    "e": 186380,
+    "n": 319390,
+    "h": 69
+   },
+   "azimuthDeg": 150,
+   "elevationDeg": 35,
+   "distance": 430
+  },
+  "square": {
+   "target": {
+    "e": 186450,
+    "n": 319395,
+    "h": 69
+   },
+   "azimuthDeg": 245,
+   "elevationDeg": 42,
+   "distance": 300
+  }
+ },
+ "everySeconds": 45,
+ "lastSeconds": 2700,
+ "madeBy": {
+  "recordedAt": "2026-12-29T18:14:57.549Z",
+  "node": "24.18.0",
+  "nodePath": "/opt/homebrew/Cellar/node@24/24.18.0/bin/node",
+  "nodePinned": "24.18.0",
+  "v8": "13.6.233.17-node.50",
+  "platform": "darwin arm64",
+  "osRelease": "27.2.0",
+  "cpu": "Apple M4",
+  "commit": "ed28468787a64f591437eb65dd44ae9700d1b59a",
+  "treeClean": false,
+  "changed": [
+   " M .gitignore",
+   " M apps/viewer/src/flood.ts",
+   " M apps/viewer/src/main.ts",
+   "?? data/runs/valkenburg-pilot/",
+   "?? experiments/028-opening/",
+   "?? tools/demo.py",
+   "?? tools/sites/valkenburg-pilot/street-barriers.json"
+  ],
+  "changedCount": 7,
+  "options": {
+   "what": "clips"
+  }
+ },
+ "moments": [
+  {
+   "frame": 0,
+   "time": 0.0706746288284613,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 3000,
+      "moving": 0,
+      "arrived": 0,
+      "standingClosed": 0,
+      "standingNoWay": 0,
+      "vehicleRoads": 278,
+      "closedRoads": 0,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 3000,
+      "moving": 0,
+      "arrived": 0,
+      "standingClosed": 0,
+      "standingNoWay": 0,
+      "vehicleRoads": 278,
+      "closedRoads": 0,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 1,
+   "time": 45.01973856372997,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2955,
+      "moving": 39,
+      "arrived": 6,
+      "standingClosed": 0,
+      "standingNoWay": 0,
+      "vehicleRoads": 278,
+      "closedRoads": 0,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2955,
+      "moving": 39,
+      "arrived": 6,
+      "standingClosed": 0,
+      "standingNoWay": 0,
+      "vehicleRoads": 278,
+      "closedRoads": 0,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 2,
+   "time": 90.03947712745855,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2906,
+      "moving": 72,
+      "arrived": 22,
+      "standingClosed": 0,
+      "standingNoWay": 0,
+      "vehicleRoads": 278,
+      "closedRoads": 0,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2906,
+      "moving": 72,
+      "arrived": 22,
+      "standingClosed": 0,
+      "standingNoWay": 0,
+      "vehicleRoads": 278,
+      "closedRoads": 0,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 3,
+   "time": 135.05921569118664,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2868,
+      "moving": 77,
+      "arrived": 55,
+      "standingClosed": 0,
+      "standingNoWay": 0,
+      "vehicleRoads": 278,
+      "closedRoads": 0,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2868,
+      "moving": 77,
+      "arrived": 55,
+      "standingClosed": 0,
+      "standingNoWay": 0,
+      "vehicleRoads": 278,
+      "closedRoads": 0,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 4,
+   "time": 180.0082796260939,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2821,
+      "moving": 69,
+      "arrived": 110,
+      "standingClosed": 0,
+      "standingNoWay": 0,
+      "vehicleRoads": 278,
+      "closedRoads": 0,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2821,
+      "moving": 69,
+      "arrived": 110,
+      "standingClosed": 0,
+      "standingNoWay": 0,
+      "vehicleRoads": 278,
+      "closedRoads": 0,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 5,
+   "time": 225.02801818982962,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2779,
+      "moving": 69,
+      "arrived": 152,
+      "standingClosed": 0,
+      "standingNoWay": 0,
+      "vehicleRoads": 278,
+      "closedRoads": 0,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2779,
+      "moving": 69,
+      "arrived": 152,
+      "standingClosed": 0,
+      "standingNoWay": 0,
+      "vehicleRoads": 278,
+      "closedRoads": 0,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 6,
+   "time": 270.0477567535597,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2734,
+      "moving": 54,
+      "arrived": 190,
+      "standingClosed": 0,
+      "standingNoWay": 22,
+      "vehicleRoads": 278,
+      "closedRoads": 2,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2734,
+      "moving": 54,
+      "arrived": 190,
+      "standingClosed": 0,
+      "standingNoWay": 22,
+      "vehicleRoads": 278,
+      "closedRoads": 2,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 7,
+   "time": 315.06749531727735,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2678,
+      "moving": 51,
+      "arrived": 228,
+      "standingClosed": 0,
+      "standingNoWay": 43,
+      "vehicleRoads": 278,
+      "closedRoads": 3,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2678,
+      "moving": 51,
+      "arrived": 228,
+      "standingClosed": 0,
+      "standingNoWay": 43,
+      "vehicleRoads": 278,
+      "closedRoads": 3,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 8,
+   "time": 360.01655925216653,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2627,
+      "moving": 43,
+      "arrived": 265,
+      "standingClosed": 0,
+      "standingNoWay": 65,
+      "vehicleRoads": 278,
+      "closedRoads": 4,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2627,
+      "moving": 43,
+      "arrived": 265,
+      "standingClosed": 0,
+      "standingNoWay": 65,
+      "vehicleRoads": 278,
+      "closedRoads": 4,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 9,
+   "time": 405.03629781588415,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2581,
+      "moving": 46,
+      "arrived": 294,
+      "standingClosed": 0,
+      "standingNoWay": 79,
+      "vehicleRoads": 278,
+      "closedRoads": 4,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2581,
+      "moving": 46,
+      "arrived": 294,
+      "standingClosed": 0,
+      "standingNoWay": 79,
+      "vehicleRoads": 278,
+      "closedRoads": 4,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 10,
+   "time": 450.0560363796018,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2526,
+      "moving": 47,
+      "arrived": 331,
+      "standingClosed": 0,
+      "standingNoWay": 96,
+      "vehicleRoads": 278,
+      "closedRoads": 5,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2526,
+      "moving": 47,
+      "arrived": 331,
+      "standingClosed": 0,
+      "standingNoWay": 96,
+      "vehicleRoads": 278,
+      "closedRoads": 5,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 11,
+   "time": 495.00510031449096,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2463,
+      "moving": 49,
+      "arrived": 369,
+      "standingClosed": 0,
+      "standingNoWay": 119,
+      "vehicleRoads": 278,
+      "closedRoads": 6,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2463,
+      "moving": 49,
+      "arrived": 369,
+      "standingClosed": 0,
+      "standingNoWay": 119,
+      "vehicleRoads": 278,
+      "closedRoads": 6,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 12,
+   "time": 540.0248388782086,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2423,
+      "moving": 43,
+      "arrived": 404,
+      "standingClosed": 0,
+      "standingNoWay": 130,
+      "vehicleRoads": 278,
+      "closedRoads": 7,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2423,
+      "moving": 43,
+      "arrived": 404,
+      "standingClosed": 0,
+      "standingNoWay": 130,
+      "vehicleRoads": 278,
+      "closedRoads": 7,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 13,
+   "time": 585.0445774419262,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2383,
+      "moving": 40,
+      "arrived": 436,
+      "standingClosed": 0,
+      "standingNoWay": 141,
+      "vehicleRoads": 278,
+      "closedRoads": 7,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2383,
+      "moving": 40,
+      "arrived": 436,
+      "standingClosed": 0,
+      "standingNoWay": 141,
+      "vehicleRoads": 278,
+      "closedRoads": 7,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 14,
+   "time": 630.0643160056438,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2334,
+      "moving": 42,
+      "arrived": 464,
+      "standingClosed": 0,
+      "standingNoWay": 160,
+      "vehicleRoads": 278,
+      "closedRoads": 7,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2334,
+      "moving": 42,
+      "arrived": 464,
+      "standingClosed": 0,
+      "standingNoWay": 160,
+      "vehicleRoads": 278,
+      "closedRoads": 7,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 15,
+   "time": 675.013379940533,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2299,
+      "moving": 33,
+      "arrived": 495,
+      "standingClosed": 0,
+      "standingNoWay": 173,
+      "vehicleRoads": 278,
+      "closedRoads": 7,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2299,
+      "moving": 33,
+      "arrived": 495,
+      "standingClosed": 0,
+      "standingNoWay": 173,
+      "vehicleRoads": 278,
+      "closedRoads": 7,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 16,
+   "time": 720.0331185042506,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2257,
+      "moving": 33,
+      "arrived": 519,
+      "standingClosed": 0,
+      "standingNoWay": 191,
+      "vehicleRoads": 278,
+      "closedRoads": 7,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2257,
+      "moving": 33,
+      "arrived": 519,
+      "standingClosed": 0,
+      "standingNoWay": 191,
+      "vehicleRoads": 278,
+      "closedRoads": 7,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 17,
+   "time": 765.0528570679683,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2207,
+      "moving": 36,
+      "arrived": 550,
+      "standingClosed": 0,
+      "standingNoWay": 207,
+      "vehicleRoads": 278,
+      "closedRoads": 7,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2207,
+      "moving": 36,
+      "arrived": 550,
+      "standingClosed": 0,
+      "standingNoWay": 207,
+      "vehicleRoads": 278,
+      "closedRoads": 7,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 18,
+   "time": 810.0019210028574,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2168,
+      "moving": 38,
+      "arrived": 575,
+      "standingClosed": 0,
+      "standingNoWay": 219,
+      "vehicleRoads": 278,
+      "closedRoads": 7,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2168,
+      "moving": 38,
+      "arrived": 575,
+      "standingClosed": 0,
+      "standingNoWay": 219,
+      "vehicleRoads": 278,
+      "closedRoads": 7,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 19,
+   "time": 855.0216595665751,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2120,
+      "moving": 43,
+      "arrived": 600,
+      "standingClosed": 0,
+      "standingNoWay": 237,
+      "vehicleRoads": 278,
+      "closedRoads": 7,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2120,
+      "moving": 43,
+      "arrived": 600,
+      "standingClosed": 0,
+      "standingNoWay": 237,
+      "vehicleRoads": 278,
+      "closedRoads": 7,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 20,
+   "time": 900.0413981302927,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2087,
+      "moving": 33,
+      "arrived": 634,
+      "standingClosed": 0,
+      "standingNoWay": 246,
+      "vehicleRoads": 278,
+      "closedRoads": 7,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2087,
+      "moving": 33,
+      "arrived": 634,
+      "standingClosed": 0,
+      "standingNoWay": 246,
+      "vehicleRoads": 278,
+      "closedRoads": 7,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 21,
+   "time": 945.0611366940103,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2042,
+      "moving": 36,
+      "arrived": 657,
+      "standingClosed": 0,
+      "standingNoWay": 265,
+      "vehicleRoads": 278,
+      "closedRoads": 7,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 2042,
+      "moving": 36,
+      "arrived": 657,
+      "standingClosed": 0,
+      "standingNoWay": 265,
+      "vehicleRoads": 278,
+      "closedRoads": 7,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 22,
+   "time": 990.0102006288995,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1995,
+      "moving": 30,
+      "arrived": 690,
+      "standingClosed": 0,
+      "standingNoWay": 285,
+      "vehicleRoads": 278,
+      "closedRoads": 7,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1995,
+      "moving": 30,
+      "arrived": 690,
+      "standingClosed": 0,
+      "standingNoWay": 285,
+      "vehicleRoads": 278,
+      "closedRoads": 7,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 23,
+   "time": 1035.0299391926349,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1960,
+      "moving": 27,
+      "arrived": 717,
+      "standingClosed": 0,
+      "standingNoWay": 296,
+      "vehicleRoads": 278,
+      "closedRoads": 7,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1960,
+      "moving": 27,
+      "arrived": 717,
+      "standingClosed": 0,
+      "standingNoWay": 296,
+      "vehicleRoads": 278,
+      "closedRoads": 7,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 24,
+   "time": 1080.049677756425,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1922,
+      "moving": 34,
+      "arrived": 734,
+      "standingClosed": 0,
+      "standingNoWay": 310,
+      "vehicleRoads": 278,
+      "closedRoads": 9,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1922,
+      "moving": 36,
+      "arrived": 734,
+      "standingClosed": 0,
+      "standingNoWay": 308,
+      "vehicleRoads": 278,
+      "closedRoads": 7,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 25,
+   "time": 1125.069416320215,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1884,
+      "moving": 29,
+      "arrived": 759,
+      "standingClosed": 0,
+      "standingNoWay": 328,
+      "vehicleRoads": 278,
+      "closedRoads": 9,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1884,
+      "moving": 30,
+      "arrived": 760,
+      "standingClosed": 0,
+      "standingNoWay": 326,
+      "vehicleRoads": 278,
+      "closedRoads": 8,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 26,
+   "time": 1170.0184802551764,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1833,
+      "moving": 34,
+      "arrived": 784,
+      "standingClosed": 0,
+      "standingNoWay": 349,
+      "vehicleRoads": 278,
+      "closedRoads": 10,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1833,
+      "moving": 34,
+      "arrived": 786,
+      "standingClosed": 0,
+      "standingNoWay": 347,
+      "vehicleRoads": 278,
+      "closedRoads": 8,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 27,
+   "time": 1215.0382188189665,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1795,
+      "moving": 33,
+      "arrived": 809,
+      "standingClosed": 0,
+      "standingNoWay": 363,
+      "vehicleRoads": 278,
+      "closedRoads": 13,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1795,
+      "moving": 33,
+      "arrived": 811,
+      "standingClosed": 0,
+      "standingNoWay": 361,
+      "vehicleRoads": 278,
+      "closedRoads": 8,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 28,
+   "time": 1260.0579573827565,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1740,
+      "moving": 37,
+      "arrived": 839,
+      "standingClosed": 0,
+      "standingNoWay": 384,
+      "vehicleRoads": 278,
+      "closedRoads": 13,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1740,
+      "moving": 38,
+      "arrived": 842,
+      "standingClosed": 0,
+      "standingNoWay": 380,
+      "vehicleRoads": 278,
+      "closedRoads": 8,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 29,
+   "time": 1305.007021317718,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1703,
+      "moving": 34,
+      "arrived": 871,
+      "standingClosed": 0,
+      "standingNoWay": 392,
+      "vehicleRoads": 278,
+      "closedRoads": 13,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1703,
+      "moving": 35,
+      "arrived": 875,
+      "standingClosed": 0,
+      "standingNoWay": 387,
+      "vehicleRoads": 278,
+      "closedRoads": 8,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 30,
+   "time": 1350.026759881508,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1661,
+      "moving": 47,
+      "arrived": 886,
+      "standingClosed": 0,
+      "standingNoWay": 406,
+      "vehicleRoads": 278,
+      "closedRoads": 13,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1661,
+      "moving": 49,
+      "arrived": 890,
+      "standingClosed": 0,
+      "standingNoWay": 400,
+      "vehicleRoads": 278,
+      "closedRoads": 8,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 31,
+   "time": 1395.046498445298,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1619,
+      "moving": 42,
+      "arrived": 919,
+      "standingClosed": 0,
+      "standingNoWay": 420,
+      "vehicleRoads": 278,
+      "closedRoads": 15,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1619,
+      "moving": 43,
+      "arrived": 924,
+      "standingClosed": 0,
+      "standingNoWay": 414,
+      "vehicleRoads": 278,
+      "closedRoads": 8,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 32,
+   "time": 1440.0662370090881,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1571,
+      "moving": 40,
+      "arrived": 955,
+      "standingClosed": 0,
+      "standingNoWay": 434,
+      "vehicleRoads": 278,
+      "closedRoads": 15,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1571,
+      "moving": 41,
+      "arrived": 961,
+      "standingClosed": 0,
+      "standingNoWay": 427,
+      "vehicleRoads": 278,
+      "closedRoads": 8,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 33,
+   "time": 1485.0153009440496,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1529,
+      "moving": 35,
+      "arrived": 991,
+      "standingClosed": 0,
+      "standingNoWay": 445,
+      "vehicleRoads": 278,
+      "closedRoads": 17,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1529,
+      "moving": 36,
+      "arrived": 998,
+      "standingClosed": 0,
+      "standingNoWay": 437,
+      "vehicleRoads": 278,
+      "closedRoads": 8,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 34,
+   "time": 1530.0350395078397,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1479,
+      "moving": 42,
+      "arrived": 1017,
+      "standingClosed": 0,
+      "standingNoWay": 462,
+      "vehicleRoads": 278,
+      "closedRoads": 17,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1479,
+      "moving": 43,
+      "arrived": 1025,
+      "standingClosed": 0,
+      "standingNoWay": 453,
+      "vehicleRoads": 278,
+      "closedRoads": 8,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 35,
+   "time": 1575.0547780716297,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1432,
+      "moving": 47,
+      "arrived": 1041,
+      "standingClosed": 0,
+      "standingNoWay": 480,
+      "vehicleRoads": 278,
+      "closedRoads": 18,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1432,
+      "moving": 48,
+      "arrived": 1050,
+      "standingClosed": 0,
+      "standingNoWay": 470,
+      "vehicleRoads": 278,
+      "closedRoads": 8,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 36,
+   "time": 1620.0038420065912,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1386,
+      "moving": 40,
+      "arrived": 1077,
+      "standingClosed": 0,
+      "standingNoWay": 497,
+      "vehicleRoads": 278,
+      "closedRoads": 18,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1386,
+      "moving": 41,
+      "arrived": 1087,
+      "standingClosed": 0,
+      "standingNoWay": 486,
+      "vehicleRoads": 278,
+      "closedRoads": 8,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 37,
+   "time": 1665.0235805703812,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1346,
+      "moving": 36,
+      "arrived": 1105,
+      "standingClosed": 0,
+      "standingNoWay": 513,
+      "vehicleRoads": 278,
+      "closedRoads": 18,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1346,
+      "moving": 38,
+      "arrived": 1115,
+      "standingClosed": 0,
+      "standingNoWay": 501,
+      "vehicleRoads": 278,
+      "closedRoads": 8,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 38,
+   "time": 1710.0433191341713,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1299,
+      "moving": 38,
+      "arrived": 1136,
+      "standingClosed": 0,
+      "standingNoWay": 527,
+      "vehicleRoads": 278,
+      "closedRoads": 18,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1299,
+      "moving": 39,
+      "arrived": 1149,
+      "standingClosed": 0,
+      "standingNoWay": 513,
+      "vehicleRoads": 278,
+      "closedRoads": 8,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 39,
+   "time": 1755.0630576979613,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1240,
+      "moving": 41,
+      "arrived": 1170,
+      "standingClosed": 0,
+      "standingNoWay": 549,
+      "vehicleRoads": 278,
+      "closedRoads": 18,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1240,
+      "moving": 42,
+      "arrived": 1184,
+      "standingClosed": 0,
+      "standingNoWay": 534,
+      "vehicleRoads": 278,
+      "closedRoads": 8,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 40,
+   "time": 1800.0121216329228,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1195,
+      "moving": 45,
+      "arrived": 1197,
+      "standingClosed": 0,
+      "standingNoWay": 563,
+      "vehicleRoads": 278,
+      "closedRoads": 18,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1195,
+      "moving": 45,
+      "arrived": 1212,
+      "standingClosed": 0,
+      "standingNoWay": 548,
+      "vehicleRoads": 278,
+      "closedRoads": 8,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 41,
+   "time": 1845.0318601967128,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1163,
+      "moving": 35,
+      "arrived": 1228,
+      "standingClosed": 0,
+      "standingNoWay": 574,
+      "vehicleRoads": 278,
+      "closedRoads": 18,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1163,
+      "moving": 35,
+      "arrived": 1243,
+      "standingClosed": 0,
+      "standingNoWay": 559,
+      "vehicleRoads": 278,
+      "closedRoads": 8,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 42,
+   "time": 1890.0515987605029,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1114,
+      "moving": 41,
+      "arrived": 1255,
+      "standingClosed": 0,
+      "standingNoWay": 590,
+      "vehicleRoads": 278,
+      "closedRoads": 18,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1114,
+      "moving": 41,
+      "arrived": 1270,
+      "standingClosed": 0,
+      "standingNoWay": 575,
+      "vehicleRoads": 278,
+      "closedRoads": 9,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 43,
+   "time": 1935.0006626954644,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1075,
+      "moving": 33,
+      "arrived": 1287,
+      "standingClosed": 0,
+      "standingNoWay": 605,
+      "vehicleRoads": 278,
+      "closedRoads": 18,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1075,
+      "moving": 34,
+      "arrived": 1302,
+      "standingClosed": 0,
+      "standingNoWay": 589,
+      "vehicleRoads": 278,
+      "closedRoads": 9,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 44,
+   "time": 1980.0204012592544,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1015,
+      "moving": 41,
+      "arrived": 1316,
+      "standingClosed": 0,
+      "standingNoWay": 628,
+      "vehicleRoads": 278,
+      "closedRoads": 18,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 1015,
+      "moving": 41,
+      "arrived": 1333,
+      "standingClosed": 0,
+      "standingNoWay": 611,
+      "vehicleRoads": 278,
+      "closedRoads": 9,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 45,
+   "time": 2025.0401398230445,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 971,
+      "moving": 44,
+      "arrived": 1343,
+      "standingClosed": 0,
+      "standingNoWay": 642,
+      "vehicleRoads": 278,
+      "closedRoads": 18,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 971,
+      "moving": 45,
+      "arrived": 1360,
+      "standingClosed": 0,
+      "standingNoWay": 624,
+      "vehicleRoads": 278,
+      "closedRoads": 9,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 46,
+   "time": 2070.0598783867636,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 905,
+      "moving": 42,
+      "arrived": 1379,
+      "standingClosed": 0,
+      "standingNoWay": 674,
+      "vehicleRoads": 278,
+      "closedRoads": 18,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 905,
+      "moving": 43,
+      "arrived": 1398,
+      "standingClosed": 0,
+      "standingNoWay": 654,
+      "vehicleRoads": 278,
+      "closedRoads": 9,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 47,
+   "time": 2115.0089423215804,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 852,
+      "moving": 47,
+      "arrived": 1408,
+      "standingClosed": 0,
+      "standingNoWay": 693,
+      "vehicleRoads": 278,
+      "closedRoads": 18,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 852,
+      "moving": 47,
+      "arrived": 1428,
+      "standingClosed": 0,
+      "standingNoWay": 673,
+      "vehicleRoads": 278,
+      "closedRoads": 9,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 48,
+   "time": 2160.0286808852256,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 804,
+      "moving": 49,
+      "arrived": 1439,
+      "standingClosed": 0,
+      "standingNoWay": 708,
+      "vehicleRoads": 278,
+      "closedRoads": 18,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 804,
+      "moving": 49,
+      "arrived": 1460,
+      "standingClosed": 0,
+      "standingNoWay": 687,
+      "vehicleRoads": 278,
+      "closedRoads": 9,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 49,
+   "time": 2205.048419448871,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 767,
+      "moving": 36,
+      "arrived": 1479,
+      "standingClosed": 0,
+      "standingNoWay": 718,
+      "vehicleRoads": 278,
+      "closedRoads": 18,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 767,
+      "moving": 36,
+      "arrived": 1500,
+      "standingClosed": 0,
+      "standingNoWay": 697,
+      "vehicleRoads": 278,
+      "closedRoads": 9,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 50,
+   "time": 2250.068158012516,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 722,
+      "moving": 40,
+      "arrived": 1504,
+      "standingClosed": 0,
+      "standingNoWay": 734,
+      "vehicleRoads": 278,
+      "closedRoads": 18,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 722,
+      "moving": 40,
+      "arrived": 1525,
+      "standingClosed": 0,
+      "standingNoWay": 713,
+      "vehicleRoads": 278,
+      "closedRoads": 9,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 51,
+   "time": 2295.017221947333,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 684,
+      "moving": 40,
+      "arrived": 1534,
+      "standingClosed": 0,
+      "standingNoWay": 742,
+      "vehicleRoads": 278,
+      "closedRoads": 18,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 684,
+      "moving": 40,
+      "arrived": 1555,
+      "standingClosed": 0,
+      "standingNoWay": 721,
+      "vehicleRoads": 278,
+      "closedRoads": 9,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 52,
+   "time": 2340.036960510978,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 644,
+      "moving": 36,
+      "arrived": 1567,
+      "standingClosed": 0,
+      "standingNoWay": 753,
+      "vehicleRoads": 278,
+      "closedRoads": 19,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 644,
+      "moving": 37,
+      "arrived": 1589,
+      "standingClosed": 0,
+      "standingNoWay": 730,
+      "vehicleRoads": 278,
+      "closedRoads": 9,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 53,
+   "time": 2385.0566990746233,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 594,
+      "moving": 35,
+      "arrived": 1597,
+      "standingClosed": 0,
+      "standingNoWay": 774,
+      "vehicleRoads": 278,
+      "closedRoads": 19,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 594,
+      "moving": 35,
+      "arrived": 1621,
+      "standingClosed": 0,
+      "standingNoWay": 750,
+      "vehicleRoads": 278,
+      "closedRoads": 9,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 54,
+   "time": 2430.00576300944,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 548,
+      "moving": 34,
+      "arrived": 1621,
+      "standingClosed": 0,
+      "standingNoWay": 797,
+      "vehicleRoads": 278,
+      "closedRoads": 19,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 548,
+      "moving": 35,
+      "arrived": 1645,
+      "standingClosed": 0,
+      "standingNoWay": 772,
+      "vehicleRoads": 278,
+      "closedRoads": 9,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 55,
+   "time": 2475.0255015730854,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 506,
+      "moving": 34,
+      "arrived": 1649,
+      "standingClosed": 0,
+      "standingNoWay": 811,
+      "vehicleRoads": 278,
+      "closedRoads": 19,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 506,
+      "moving": 35,
+      "arrived": 1674,
+      "standingClosed": 0,
+      "standingNoWay": 785,
+      "vehicleRoads": 278,
+      "closedRoads": 9,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 56,
+   "time": 2520.0452401367306,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 464,
+      "moving": 30,
+      "arrived": 1680,
+      "standingClosed": 0,
+      "standingNoWay": 826,
+      "vehicleRoads": 278,
+      "closedRoads": 19,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 464,
+      "moving": 33,
+      "arrived": 1705,
+      "standingClosed": 0,
+      "standingNoWay": 798,
+      "vehicleRoads": 278,
+      "closedRoads": 11,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 57,
+   "time": 2565.064978700376,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 414,
+      "moving": 41,
+      "arrived": 1707,
+      "standingClosed": 0,
+      "standingNoWay": 838,
+      "vehicleRoads": 278,
+      "closedRoads": 19,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 414,
+      "moving": 45,
+      "arrived": 1732,
+      "standingClosed": 0,
+      "standingNoWay": 809,
+      "vehicleRoads": 278,
+      "closedRoads": 11,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 58,
+   "time": 2610.0140426351927,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 368,
+      "moving": 44,
+      "arrived": 1735,
+      "standingClosed": 0,
+      "standingNoWay": 853,
+      "vehicleRoads": 278,
+      "closedRoads": 19,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 368,
+      "moving": 45,
+      "arrived": 1764,
+      "standingClosed": 0,
+      "standingNoWay": 823,
+      "vehicleRoads": 278,
+      "closedRoads": 11,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 59,
+   "time": 2655.033781198838,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 327,
+      "moving": 40,
+      "arrived": 1767,
+      "standingClosed": 0,
+      "standingNoWay": 866,
+      "vehicleRoads": 278,
+      "closedRoads": 19,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 327,
+      "moving": 39,
+      "arrived": 1796,
+      "standingClosed": 0,
+      "standingNoWay": 838,
+      "vehicleRoads": 278,
+      "closedRoads": 13,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  },
+  {
+   "frame": 60,
+   "time": 2700.053519762483,
+   "traffic": [
+    {
+     "name": "base",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 297,
+      "moving": 31,
+      "arrived": 1797,
+      "standingClosed": 0,
+      "standingNoWay": 875,
+      "vehicleRoads": 278,
+      "closedRoads": 19,
+      "unknownClosures": 0
+     }
+    },
+    {
+     "name": "scenario",
+     "counts": {
+      "vehicles": 3000,
+      "waiting": 297,
+      "moving": 33,
+      "arrived": 1824,
+      "standingClosed": 0,
+      "standingNoWay": 846,
+      "vehicleRoads": 278,
+      "closedRoads": 13,
+      "unknownClosures": 0
+     }
+    }
+   ]
+  }
+ ]
+}

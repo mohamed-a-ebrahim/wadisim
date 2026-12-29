@@ -1,0 +1,80 @@
+{
+ "what": "experiment 019: the flood's reference on the second site, with the arrival depth, for the comparison beside the gate",
+ "options": {
+  "run": "scenario",
+  "until": 3000,
+  "limitMinutes": 30,
+  "factor": 1,
+  "runFile": "experiments/017-coupling-design/runs/paiporta-pilot-bed-inflow.json",
+  "scenario": "data/scenarios/paiporta-pilot/street-barrier.json",
+  "arrivalDepth": 0.1,
+  "underWaterDepth": 0.3,
+  "keep": "<repository>/.scratch/019",
+  "resultsDir": "<repository>/experiments/019-coupling/results",
+  "name": "reference-scenario-f1"
+ },
+ "madeBy": {
+  "recordedAt": "2026-11-22T07:52:19.733Z",
+  "node": "24.18.0",
+  "nodePath": "/opt/homebrew/Cellar/node@24/24.18.0/bin/node",
+  "nodePinned": "24.18.0",
+  "v8": "13.6.233.17-node.50",
+  "platform": "darwin arm64",
+  "osRelease": "27.2.0",
+  "cpu": "Apple M4",
+  "commit": "6305db1d584cbbf5af374e356b1b2870af0a86e8",
+  "treeClean": false,
+  "changed": [
+   " M <a file not published>",
+   " M README.md",
+   " M apps/viewer/index.html",
+   " M apps/viewer/src/flood.ts",
+   " M apps/viewer/src/main.ts",
+   " M apps/viewer/src/selftest.ts",
+   " M apps/viewer/vite.config.ts",
+   " M docs/ARCHITECTURE.md",
+   " M docs/COVERAGE.md",
+   " M docs/PLAN.md",
+   " M kernel/README.md",
+   " M modules/README.md",
+   "?? apps/viewer/src/coupling.ts",
+   "?? data/scenarios/",
+   "?? experiments/019-coupling/"
+  ],
+  "changedCount": 15,
+  "options": {
+   "run": "scenario",
+   "until": 3000,
+   "limitMinutes": 30,
+   "factor": 1,
+   "runFile": "experiments/017-coupling-design/runs/paiporta-pilot-bed-inflow.json",
+   "scenario": "data/scenarios/paiporta-pilot/street-barrier.json",
+   "arrivalDepth": 0.1,
+   "underWaterDepth": 0.3,
+   "keep": "<repository>/.scratch/019",
+   "resultsDir": "<repository>/experiments/019-coupling/results",
+   "name": "reference-scenario-f1"
+  }
+ },
+ "stamp": {
+  "runId": "flood-reference-1-0",
+  "steps": 42449,
+  "time": 3000.0673191387373
+ },
+ "stopped": null,
+ "stoppedAtLimit": false,
+ "wallMinutes": 13.4762,
+ "blockedCells": 406558,
+ "raisedCells": 17,
+ "cellsThatReachedTheArrivalDepth": 133119,
+ "largestDepthM": 9.115796089172363,
+ "kept": {
+  "largest": "reference-scenario-f1-largest.f32",
+  "arrival": "reference-scenario-f1-arrival.f32",
+  "table": "reference-scenario-f1-table.json"
+ },
+ "sha256": {
+  "largest": "a930522b1906afd874f9c4c341a556bb3561985030e5ab00b45f9a1131bf297e",
+  "arrival": "4fc590e30fb191c7b80e1fddd0f50274e263f99415b6efd21e7d815bf492138e"
+ }
+}

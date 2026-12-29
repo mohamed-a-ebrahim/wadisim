@@ -1,0 +1,152 @@
+{
+ "what": "experiment 026: block \"person\", hidden page; times indicative",
+ "startedAt": "2026-11-25T10:15:23.228Z",
+ "madeBy": {
+  "recordedAt": "2026-11-25T10:15:23.229Z",
+  "node": "24.18.0",
+  "nodePath": "/opt/homebrew/Cellar/node@24/24.18.0/bin/node",
+  "nodePinned": "24.18.0",
+  "v8": "13.6.233.17-node.50",
+  "platform": "darwin arm64",
+  "osRelease": "27.2.0",
+  "cpu": "Apple M4",
+  "commit": "425045550b23e92d29ffd4df4f0a958f1c6b7924",
+  "treeClean": false,
+  "changed": [
+   " M <a file not published>",
+   " M .dependency-cruiser.cjs",
+   " M package-lock.json",
+   " M package.json",
+   " M tools/check_site.py",
+   " M tools/package.py",
+   "?? apps/viewer-giro3d/",
+   "?? data/runs/paiporta-domain/",
+   "?? docs/adr/015-the-turn.md",
+   "?? experiments/026-on-an-existing-engine/",
+   "?? modules/giro3d/",
+   "?? tools/cog.py"
+  ],
+  "changedCount": 12,
+  "options": {
+   "site": "paiporta-pilot",
+   "limit": "6",
+   "name": "path1",
+   "steps": "25",
+   "results": "experiments/026-on-an-existing-engine/results",
+   "shots-folder": ".scratch/qa/026",
+   "block": "person"
+  }
+ },
+ "options": {
+  "site": "paiporta-pilot",
+  "limit": "6",
+  "name": "path1",
+  "steps": "25",
+  "results": "experiments/026-on-an-existing-engine/results",
+  "shots-folder": ".scratch/qa/026",
+  "block": "person"
+ },
+ "loadAtStart": {
+  "loadAverage1m5m15m": [
+   3.431640625,
+   3.87646484375,
+   3.7978515625
+  ],
+  "logicalCpus": 10,
+  "at": "2026-11-25T10:15:23.267Z"
+ },
+ "stoppedAtLimit": false,
+ "browser": {
+  "version": "Chrome/157.0.8103.38",
+  "launchedAs": "open",
+  "flags": [
+   "--user-data-dir=<repo>/.scratch/browser-profile-9335",
+   "--remote-debugging-port=9335",
+   "--no-first-run",
+   "--no-default-browser-check",
+   "--window-size=1440,900",
+   "--use-mock-keychain",
+   "--disable-background-timer-throttling",
+   "--disable-renderer-backgrounding"
+  ]
+ },
+ "opened": {
+  "seconds": 1.714,
+  "url": "http://localhost:5181/",
+  "sites": [
+   "paiporta-domain (with a flood)",
+   "paiporta-pilot (with a flood)",
+   "valkenburg-pilot"
+  ],
+  "chosen": "paiporta-pilot",
+  "floodTitle": "The ravine overflows: 3,200 m³/s entering from the north edge",
+  "scenario": " Compare with the scenario street-barrier",
+  "sun": "2026-11-25, 14:00 local solar time (14:01 UTC). The sun is 22° high, in the south-south-west (214° from true north). Today at 14:00 is the default."
+ },
+ "picturePilot": {
+  "file": ".scratch/qa/026/person-pilot-path1.png",
+  "bytes": 1624289,
+  "sha256": "3dde1de9cc960b7492088056ee8043b6b62da711ad787ea8c68904ffa83c8a20"
+ },
+ "running": {
+  "state": "3 min 53 s of the flood so far, running, 60 times faster than real time.",
+  "pace": "The clock runs at 60 times real time: a minute of the flood every second. Now 60 times real time."
+ },
+ "fastest": {
+  "state": "12 min 19 s of the flood so far, running, 130 times faster than real time.",
+  "pace": "The clock runs as fast as it goes: 30 steps of the flood every frame, 0.14 s each. Now 130 times real time.",
+  "shown": "On the screen: the water as the place is, without street-barrier. Only this case runs."
+ },
+ "scenario": {
+  "asked": [
+   "The flood is at 12 min 31 s. To compare the place with and without street-barrier, both cases must run from the same moment, so turning the scenario on starts the flood again from the beginning, in both cases. Start again with the scenario?"
+  ],
+  "checked": true,
+  "shown": "On the screen: the water with street-barrier. The barrier is drawn in red. Both cases run, side by side.",
+  "state": "7 min 55 s of the flood so far, running, 122 times faster than real time."
+ },
+ "clicks": [
+  {
+   "x": 720,
+   "y": 346.5,
+   "panel": "2176507YJ2627N\n\na building (layer buildings)\n\nTHE FLOOD\n\tAs it is\tWith street-barrier\nResults at\t30 min 11 s of the flood\t30 min 11 s of the flood\nHighest water beside it\t0.90 m\t0.52 m\nWater first 10 cm deep\tafter 5 min 14 s\tafter 15 min 23 s\nHow it is measured\tmeasured in the open ground along it\tmeasured in the open ground along it\n\nstreet-barrier changes its highest water by -0.38 m.\n\nThe water reaches 10 cm 10 min 9 s later.\n\nHighest water beside a building: the deepest water in the flood grid's cells along its walls during the flood. It is not the depth at its door or inside it.\n\nWhat the data says about it\nWHERE YOU CLICKED\nClicked point E\t722100.000\nClicked point N\t4367384.051\nClicked point height\t33.876 (vertical datum unknown)\nCoordinates\tEPSG:25830, vertical datum unknown"
+  }
+ ],
+ "picturePanel": {
+  "file": ".scratch/qa/026/person-panel-path1.png",
+  "bytes": 1774302,
+  "sha256": "17ca883cd86c58991367acc1cb28186973cbd5c3bcf51dcf09995a21a66c0045"
+ },
+ "domain": {
+  "asked": [
+   "The flood on paiporta-pilot is at 33 min 9 s. Opening paiporta-domain ends it. Open paiporta-domain?"
+  ],
+  "seconds": 2.776,
+  "url": "http://localhost:5181/?site=paiporta-domain",
+  "floodTitle": "The ravine at the domain's west edge: 3,200 m³/s, cap 16 m",
+  "scenarioHidden": true,
+  "state": "7 min 52 s of the flood so far, paused.",
+  "panel": "Ground\n\nthe terrain, where you clicked\n\nTHE GROUND HERE\nHeight comes from\tas published\nWHERE YOU CLICKED\nClicked point E\t720000.000\nClicked point N\t4367523.576\nClicked point height\t34.032 (vertical datum unknown)\nCoordinates\tEPSG:25830, vertical datum unknown"
+ },
+ "pictureDomain": {
+  "file": ".scratch/qa/026/person-domain-path1.png",
+  "bytes": 1603739,
+  "sha256": "9a2964a6826c526ab2ecfee016e22d9f9ef89b1b15343365edab0c0fcbcb5801"
+ },
+ "errors": [
+  "warn: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.",
+  "warn: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.",
+  "warn: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.",
+  "warn: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+ ],
+ "loadAtEnd": {
+  "loadAverage1m5m15m": [
+   3.12451171875,
+   3.73583984375,
+   3.7509765625
+  ],
+  "logicalCpus": 10,
+  "at": "2026-11-25T10:16:20.765Z"
+ },
+ "blockSeconds": 57.497
+}

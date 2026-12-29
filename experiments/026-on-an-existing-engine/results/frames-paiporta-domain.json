@@ -1,0 +1,368 @@
+{
+ "what": "experiment 026: block \"frames\", hidden page; times indicative",
+ "startedAt": "2026-11-25T10:18:25.858Z",
+ "madeBy": {
+  "recordedAt": "2026-11-25T10:18:25.858Z",
+  "node": "24.18.0",
+  "nodePath": "/opt/homebrew/Cellar/node@24/24.18.0/bin/node",
+  "nodePinned": "24.18.0",
+  "v8": "13.6.233.17-node.50",
+  "platform": "darwin arm64",
+  "osRelease": "27.2.0",
+  "cpu": "Apple M4",
+  "commit": "425045550b23e92d29ffd4df4f0a958f1c6b7924",
+  "treeClean": false,
+  "changed": [
+   " M <a file not published>",
+   " M .dependency-cruiser.cjs",
+   " M package-lock.json",
+   " M package.json",
+   " M tools/check_site.py",
+   " M tools/package.py",
+   "?? apps/viewer-giro3d/",
+   "?? data/runs/paiporta-domain/",
+   "?? docs/adr/015-the-turn.md",
+   "?? experiments/026-on-an-existing-engine/",
+   "?? modules/giro3d/",
+   "?? tools/cog.py"
+  ],
+  "changedCount": 12,
+  "options": {
+   "site": "paiporta-domain",
+   "limit": "6",
+   "name": "paiporta-domain",
+   "steps": "25",
+   "results": "experiments/026-on-an-existing-engine/results",
+   "shots-folder": ".scratch/qa/026",
+   "block": "frames"
+  }
+ },
+ "options": {
+  "site": "paiporta-domain",
+  "limit": "6",
+  "name": "paiporta-domain",
+  "steps": "25",
+  "results": "experiments/026-on-an-existing-engine/results",
+  "shots-folder": ".scratch/qa/026",
+  "block": "frames"
+ },
+ "loadAtStart": {
+  "loadAverage1m5m15m": [
+   2.27294921875,
+   3.27197265625,
+   3.5673828125
+  ],
+  "logicalCpus": 10,
+  "at": "2026-11-25T10:18:25.884Z"
+ },
+ "stoppedAtLimit": false,
+ "browser": {
+  "version": "Chrome/157.0.8103.38",
+  "launchedAs": "open",
+  "flags": [
+   "--user-data-dir=<repo>/.scratch/browser-profile-9335",
+   "--remote-debugging-port=9335",
+   "--no-first-run",
+   "--no-default-browser-check",
+   "--window-size=1440,900",
+   "--use-mock-keychain",
+   "--disable-background-timer-throttling",
+   "--disable-renderer-backgrounding",
+   "--disable-frame-rate-limit",
+   "--disable-gpu-vsync"
+  ]
+ },
+ "open": {
+  "readySeconds": 3.582,
+  "idleAfterReadySeconds": 0.427,
+  "loadSeconds": 4.009,
+  "timings": {
+   "package": 420.69999998807907,
+   "scene": 385,
+   "flood": 225.69999998807907,
+   "coupling": 351.09999999403954
+  },
+  "loadTimings": {
+   "fetchMs": 212.89999997615814,
+   "parseMs": 192.9000000357628,
+   "buildMs": 14.699999988079071,
+   "totalMs": 420.5,
+   "longestBlockMs": 206.90000000596046
+  }
+ },
+ "loadBeforeFirst": {
+  "loadAverage1m5m15m": [
+   2.4111328125,
+   3.28369140625,
+   3.56982421875
+  ],
+  "logicalCpus": 10,
+  "at": "2026-11-25T10:18:32.018Z"
+ },
+ "first30s": {
+  "frames": 1366,
+  "medianMs": 10.300000011920929,
+  "meanMs": 21.906222547588552,
+  "p90Ms": 77.39999997615814,
+  "maxMs": 732.6999999880791,
+  "steps": 0,
+  "simulatedSeconds": 0
+ },
+ "pace": {
+  "meanStepSeconds": 0.279365999856168,
+  "stepsAFrame": 4,
+  "timesRealAt60Hz": 67.04783996548032
+ },
+ "cases": [
+  {
+   "round": 1,
+   "view": "overview",
+   "flood": "still",
+   "steps": 0,
+   "loadBefore": {
+    "loadAverage1m5m15m": [
+     3.3671875,
+     3.43017578125,
+     3.6123046875
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-25T10:19:04.063Z"
+   },
+   "frames": 547,
+   "medianMs": 11.099999994039536,
+   "meanMs": 10.94680073121784,
+   "p90Ms": 12,
+   "maxMs": 40.099999994039536,
+   "simulatedSeconds": 0
+  },
+  {
+   "round": 1,
+   "view": "overview",
+   "flood": "stepping",
+   "steps": 3008,
+   "loadBefore": {
+    "loadAverage1m5m15m": [
+     3.14990234375,
+     3.38232421875,
+     3.5927734375
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-25T10:19:13.076Z"
+   },
+   "frames": 506,
+   "medianMs": 11.800000011920929,
+   "meanMs": 11.826679841920793,
+   "p90Ms": 12.300000011920929,
+   "maxMs": 13.199999988079071,
+   "simulatedSeconds": 840.3329275675286
+  },
+  {
+   "round": 1,
+   "view": "street",
+   "flood": "still",
+   "steps": 0,
+   "loadBefore": {
+    "loadAverage1m5m15m": [
+     4.12890625,
+     3.58349609375,
+     3.6611328125
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-25T10:19:23.607Z"
+   },
+   "frames": 571,
+   "medianMs": 10.299999982118607,
+   "meanMs": 10.481786339744378,
+   "p90Ms": 10.800000011920929,
+   "maxMs": 59.89999997615814,
+   "simulatedSeconds": 0
+  },
+  {
+   "round": 1,
+   "view": "street",
+   "flood": "stepping",
+   "steps": 3396,
+   "loadBefore": {
+    "loadAverage1m5m15m": [
+     6.46923828125,
+     4.1064453125,
+     3.845703125
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-25T10:19:32.618Z"
+   },
+   "frames": 579,
+   "medianMs": 10.300000011920929,
+   "meanMs": 10.36873920552677,
+   "p90Ms": 10.800000011920929,
+   "maxMs": 11.5,
+   "simulatedSeconds": 948.7269355116428
+  },
+  {
+   "round": 2,
+   "view": "overview",
+   "flood": "still",
+   "steps": 0,
+   "loadBefore": {
+    "loadAverage1m5m15m": [
+     10.3076171875,
+     5.0078125,
+     4.16796875
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-25T10:19:42.650Z"
+   },
+   "frames": 469,
+   "medianMs": 12.700000017881393,
+   "meanMs": 12.755437100175094,
+   "p90Ms": 13.100000023841858,
+   "maxMs": 20.099999994039536,
+   "simulatedSeconds": 0
+  },
+  {
+   "round": 2,
+   "view": "overview",
+   "flood": "stepping",
+   "steps": 2760,
+   "loadBefore": {
+    "loadAverage1m5m15m": [
+     14.85595703125,
+     6.1455078125,
+     4.58056640625
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-25T10:19:51.662Z"
+   },
+   "frames": 459,
+   "medianMs": 13,
+   "meanMs": 13.050762527259087,
+   "p90Ms": 13.5,
+   "maxMs": 14.799999982118607,
+   "simulatedSeconds": 771.0501596027098
+  },
+  {
+   "round": 2,
+   "view": "street",
+   "flood": "still",
+   "steps": 0,
+   "loadBefore": {
+    "loadAverage1m5m15m": [
+     20.4189453125,
+     7.62255859375,
+     5.12255859375
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-25T10:20:02.184Z"
+   },
+   "frames": 592,
+   "medianMs": 10,
+   "meanMs": 10.095101351321146,
+   "p90Ms": 10.300000011920929,
+   "maxMs": 51.10000002384186,
+   "simulatedSeconds": 0
+  },
+  {
+   "round": 2,
+   "view": "street",
+   "flood": "stepping",
+   "steps": 3572,
+   "loadBefore": {
+    "loadAverage1m5m15m": [
+     22.70849609375,
+     8.53857421875,
+     5.47705078125
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-25T10:20:11.193Z"
+   },
+   "frames": 599,
+   "medianMs": 10.199999988079071,
+   "meanMs": 9.999332220357328,
+   "p90Ms": 10.599999994039536,
+   "maxMs": 11.400000005960464,
+   "simulatedSeconds": 997.8953514858263
+  }
+ ],
+ "memoryAtEnd": {
+  "giro3d": {
+   "gpuMemory": 55941576,
+   "cpuMemory": 55941576
+  },
+  "renderer": {
+   "geometries": 35859,
+   "textures": 90
+  }
+ },
+ "errors": [
+  "warn: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.",
+  "warn: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707",
+  "warn: Invalid near plane distance: -2753.8384424934707"
+ ],
+ "loadAtEnd": {
+  "loadAverage1m5m15m": [
+   23.0517578125,
+   8.8447265625,
+   5.60302734375
+  ],
+  "logicalCpus": 10,
+  "at": "2026-11-25T10:20:20.221Z"
+ },
+ "blockSeconds": 114.337
+}

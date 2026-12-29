@@ -1,0 +1,33 @@
+{
+ "what": "experiment 009, task D: the engine reference of modules/flood against scheme64.ts with the relaxed edge, small inflow case of experiment 008",
+ "rows": [
+  {
+   "steps": 500,
+   "largestDepthDifferenceM": 0.045681491761070836,
+   "largestRingDifferenceM": 1.3129713391288576,
+   "engineVolumes": {
+    "inflow": 282.6985092163086,
+    "rain": 0,
+    "stored": 153.4036833468953,
+    "out": 129.29482586941316,
+    "clamped": 0,
+    "balance": -1.1368683772161603e-13
+   },
+   "toolVolumeInM3": 282.69851531384387
+  },
+  {
+   "steps": 3000,
+   "largestDepthDifferenceM": 0.16421167317901797,
+   "largestRingDifferenceM": 11.540162281037851,
+   "engineVolumes": {
+    "inflow": 1696.1910858154297,
+    "rain": 0,
+    "stored": 271.54739576556057,
+    "out": 1424.6436900498686,
+    "clamped": 0,
+    "balance": -4.547473508864641e-13
+   },
+   "toolVolumeInM3": 1696.1910918831284
+  }
+ ]
+}

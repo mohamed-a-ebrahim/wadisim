@@ -1,0 +1,13 @@
+{
+  // What runs in Node and may use Node types: the tests of modules (which read
+  // test data and the real site package from disk) and the two tool config files.
+  // This is the only config that names "node" in `types`. Kernel tests are not
+  // here: they stay under kernel/tsconfig.json, with no Node types.
+  // See docs/adr/006-tooling.md, amendment 1.
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "types": ["node"]
+  },
+  "include": ["modules/**/*.test.ts", "vitest.config.ts", "apps/*/vite.config.ts"]
+}

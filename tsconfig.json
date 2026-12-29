@@ -1,0 +1,16 @@
+{
+  // Browser-side code: apps and modules, without their tests. No Node types are
+  // visible here: `process`, `Buffer` and `node:*` imports are compile errors.
+  // The kernel has its own stricter config in kernel/tsconfig.json, and what runs
+  // in Node (module tests, tool config files) is in tsconfig.node.json.
+  // `npm run typecheck` runs all three. See docs/adr/006-tooling.md, amendment 1.
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "types": []
+  },
+  "include": ["apps/**/*.ts", "modules/**/*.ts"],
+  // The two excluded kinds of file pull in Node types: a test through its imports
+  // of Node built-ins, a Vite config through the types of `vite` itself.
+  "exclude": ["modules/**/*.test.ts", "apps/**/*.test.ts", "apps/*/vite.config.ts"]
+}

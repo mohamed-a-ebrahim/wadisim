@@ -1,0 +1,551 @@
+{
+ "filesSearched": {
+  "code": 46,
+  "testsAndTestData": 21
+ },
+ "sites": {
+  "valkenburg-pilot": {
+   "site id": {
+    "terms": [
+     "valkenburg-pilot",
+     "valkenburg"
+    ],
+    "inCode": [
+     {
+      "term": "valkenburg-pilot",
+      "searchedAs": "anywhere",
+      "where": "apps/viewer/src/main.ts:34",
+      "line": "const DEFAULT_SITE = 'valkenburg-pilot';"
+     },
+     {
+      "term": "valkenburg",
+      "searchedAs": "anywhere",
+      "where": "apps/viewer/src/main.ts:34",
+      "line": "const DEFAULT_SITE = 'valkenburg-pilot';"
+     }
+    ],
+    "inTestsAndTestData": 12
+   },
+   "layer names": {
+    "terms": [
+     "buildings",
+     "building_parts",
+     "roads"
+    ],
+    "inCode": [
+     {
+      "term": "buildings",
+      "searchedAs": "quoted",
+      "where": "modules/README.md:16",
+      "line": "| solids | 2 | Extruded solids of any layer a site package declares, from a footprint, a base and a top. Named `buildings` until step 2b session 2 |"
+     },
+     {
+      "term": "buildings",
+      "searchedAs": "quoted",
+      "where": "modules/README.md:26",
+      "line": "`buildings`). In step 3, session 2, `flood` and `water` are written, with the"
+     },
+     {
+      "term": "buildings",
+      "searchedAs": "quoted",
+      "where": "modules/solids/index.ts:3",
+      "line": "// modules/render-three only. (Named `buildings` until step 2b session 2.)"
+     }
+    ],
+    "inTestsAndTestData": 55
+   },
+   "column and relation names": {
+    "terms": [
+     "area",
+     "building",
+     "closedRing",
+     "constructionYear",
+     "crossesBoxEdge",
+     "cut",
+     "hBase",
+     "hGround",
+     "hRoof70p",
+     "hRoofMax",
+     "hRoofMin",
+     "hTop",
+     "highway",
+     "name",
+     "pointCloudSource",
+     "pointCloudYear",
+     "status"
+    ],
+    "inCode": [
+     {
+      "term": "hBase",
+      "searchedAs": "anywhere",
+      "where": "modules/solids/geometry.ts:134",
+      "line": "const hBase = base[solid] as number;"
+     },
+     {
+      "term": "hBase",
+      "searchedAs": "anywhere",
+      "where": "modules/solids/geometry.ts:137",
+      "line": "if (!(hTop > hBase) || !Number.isInteger(featureRow) || featureRow < 0) {"
+     },
+     {
+      "term": "hBase",
+      "searchedAs": "anywhere",
+      "where": "modules/solids/geometry.ts:165",
+      "line": "plans.push({ solid, triangulation, edges, base: hBase, top: hTop, featureRow });"
+     },
+     {
+      "term": "hTop",
+      "searchedAs": "anywhere",
+      "where": "modules/solids/geometry.ts:135",
+      "line": "const hTop = top[solid] as number;"
+     },
+     {
+      "term": "hTop",
+      "searchedAs": "anywhere",
+      "where": "modules/solids/geometry.ts:137",
+      "line": "if (!(hTop > hBase) || !Number.isInteger(featureRow) || featureRow < 0) {"
+     },
+     {
+      "term": "hTop",
+      "searchedAs": "anywhere",
+      "where": "modules/solids/geometry.ts:165",
+      "line": "plans.push({ solid, triangulation, edges, base: hBase, top: hTop, featureRow });"
+     },
+     {
+      "term": "name",
+      "searchedAs": "quoted",
+      "where": "kernel/store/layer.ts:115",
+      "line": "/** The column called `name`, of any kind. The caller narrows by `kind`. */"
+     },
+     {
+      "term": "name",
+      "searchedAs": "quoted",
+      "where": "kernel/store/layer.ts:444",
+      "line": "/** The number column `name` of the layer. Throws when it is of another kind. */"
+     },
+     {
+      "term": "name",
+      "searchedAs": "quoted",
+      "where": "kernel/store/layer.ts:449",
+      "line": "/** The boolean column `name` of the layer. Throws when it is of another kind. */"
+     },
+     {
+      "term": "name",
+      "searchedAs": "quoted",
+      "where": "kernel/store/layer.ts:454",
+      "line": "/** The category column `name` of the layer. Throws when it is of another kind. */"
+     },
+     {
+      "term": "name",
+      "searchedAs": "quoted",
+      "where": "kernel/store/store.ts:12",
+      "line": "/** The layer called `name`. Throws when there is none. */"
+     },
+     {
+      "term": "name",
+      "searchedAs": "quoted",
+      "where": "modules/io-site/manifest.ts:219",
+      "line": "const name = asName(layer['name'], `${where}.name`);"
+     },
+     {
+      "term": "name",
+      "searchedAs": "quoted",
+      "where": "modules/io-site/manifest.ts:240",
+      "line": "use(asName(column['name'], `${where}.columns[${c}].name`), `${where}.columns[${c}].name`);"
+     },
+     {
+      "term": "name",
+      "searchedAs": "quoted",
+      "where": "modules/io-site/manifest.ts:246",
+      "line": "use(asName(relation['name'], `${where}.relations[${r}].name`), `${where}.relations[${r}].name`);"
+     },
+     {
+      "term": "status",
+      "searchedAs": "quoted",
+      "where": "apps/viewer/index.html:109",
+      "line": "<pre id=\"status\">starting</pre>"
+     },
+     {
+      "term": "status",
+      "searchedAs": "quoted",
+      "where": "apps/viewer/src/main.ts:43",
+      "line": "const statusElement = document.getElementById('status') as HTMLElement;"
+     }
+    ],
+    "inTestsAndTestData": 162
+   },
+   "mask class labels": {
+    "terms": [
+     "measured",
+     "filled, cell centre under a building part footprint",
+     "filled, elsewhere"
+    ],
+    "inCode": [],
+    "inTestsAndTestData": 3
+   },
+   "source field names and identities": {
+    "terms": [
+     "identificatie",
+     "osmWayId",
+     "partId",
+     "idField",
+     "NL.IMBAG",
+     "b3_h",
+     "oorspronkelijkbouwjaar",
+     "maaiveld",
+     "3DBAG",
+     "AHN",
+     "OpenStreetMap",
+     "OSM",
+     "buildingIndex"
+    ],
+    "inCode": [],
+    "inTestsAndTestData": 14
+   },
+   "CRS and datum codes": {
+    "terms": [
+     "28992",
+     "5709",
+     "EPSG",
+     "NAP"
+    ],
+    "inCode": [
+     {
+      "term": "EPSG",
+      "searchedAs": "anywhere",
+      "where": "kernel/frame/frame.ts:42",
+      "line": "readonly horizontalCrs: string; // an identifier such as an EPSG code"
+     }
+    ],
+    "inTestsAndTestData": 33
+   },
+   "coordinates and box": {
+    "terms": [
+     "185800",
+     "186800",
+     "319000",
+     "320000",
+     "186300",
+     "319500"
+    ],
+    "inCode": [],
+    "inTestsAndTestData": 116
+   },
+   "feature counts and grid": {
+    "terms": [
+     "1488",
+     "1492",
+     "625",
+     "2000",
+     "4000000"
+    ],
+    "inCode": [
+     {
+      "term": "2000",
+      "searchedAs": "anywhere",
+      "where": "modules/render-three/host.ts:298",
+      "line": "const near = diagonal / 2000;"
+     }
+    ],
+    "inTestsAndTestData": 42
+   },
+   "mask and terrain constants": {
+    "terms": [
+     "MASK_MEASURED",
+     "MASK_FILLED",
+     "filled under",
+     "filled elsewhere",
+     "DEFAULT_TERRAIN_FACTOR",
+     "TERRAIN_FACTOR"
+    ],
+    "inCode": [],
+    "inTestsAndTestData": 2
+   }
+  },
+  "paiporta-pilot": {
+   "site id": {
+    "terms": [
+     "paiporta-pilot",
+     "paiporta"
+    ],
+    "inCode": [],
+    "inTestsAndTestData": 0
+   },
+   "layer names": {
+    "terms": [
+     "buildings",
+     "building_parts",
+     "parcels",
+     "roads"
+    ],
+    "inCode": [
+     {
+      "term": "buildings",
+      "searchedAs": "quoted",
+      "where": "modules/README.md:16",
+      "line": "| solids | 2 | Extruded solids of any layer a site package declares, from a footprint, a base and a top. Named `buildings` until step 2b session 2 |"
+     },
+     {
+      "term": "buildings",
+      "searchedAs": "quoted",
+      "where": "modules/README.md:26",
+      "line": "`buildings`). In step 3, session 2, `flood` and `water` are written, with the"
+     },
+     {
+      "term": "buildings",
+      "searchedAs": "quoted",
+      "where": "modules/solids/index.ts:3",
+      "line": "// modules/render-three only. (Named `buildings` until step 2b session 2.)"
+     }
+    ],
+    "inTestsAndTestData": 55
+   },
+   "column and relation names": {
+    "terms": [
+     "area",
+     "building",
+     "buildingUnits",
+     "closedRing",
+     "condition",
+     "constructionYear",
+     "crossesBoxEdge",
+     "currentUse",
+     "cut",
+     "dwellings",
+     "floorsAboveGround",
+     "floorsBelowGround",
+     "grossFloorArea",
+     "hBase",
+     "hBaseAssumed",
+     "hGround",
+     "hGroundFromCells",
+     "hGroundFromInteriorPoint",
+     "hTop",
+     "hTopAssumed",
+     "heightBelowGround",
+     "highway",
+     "name",
+     "parcel",
+     "pieces",
+     "polygons"
+    ],
+    "inCode": [
+     {
+      "term": "hBase",
+      "searchedAs": "anywhere",
+      "where": "modules/solids/geometry.ts:134",
+      "line": "const hBase = base[solid] as number;"
+     },
+     {
+      "term": "hBase",
+      "searchedAs": "anywhere",
+      "where": "modules/solids/geometry.ts:137",
+      "line": "if (!(hTop > hBase) || !Number.isInteger(featureRow) || featureRow < 0) {"
+     },
+     {
+      "term": "hBase",
+      "searchedAs": "anywhere",
+      "where": "modules/solids/geometry.ts:165",
+      "line": "plans.push({ solid, triangulation, edges, base: hBase, top: hTop, featureRow });"
+     },
+     {
+      "term": "hTop",
+      "searchedAs": "anywhere",
+      "where": "modules/solids/geometry.ts:135",
+      "line": "const hTop = top[solid] as number;"
+     },
+     {
+      "term": "hTop",
+      "searchedAs": "anywhere",
+      "where": "modules/solids/geometry.ts:137",
+      "line": "if (!(hTop > hBase) || !Number.isInteger(featureRow) || featureRow < 0) {"
+     },
+     {
+      "term": "hTop",
+      "searchedAs": "anywhere",
+      "where": "modules/solids/geometry.ts:165",
+      "line": "plans.push({ solid, triangulation, edges, base: hBase, top: hTop, featureRow });"
+     },
+     {
+      "term": "name",
+      "searchedAs": "quoted",
+      "where": "kernel/store/layer.ts:115",
+      "line": "/** The column called `name`, of any kind. The caller narrows by `kind`. */"
+     },
+     {
+      "term": "name",
+      "searchedAs": "quoted",
+      "where": "kernel/store/layer.ts:444",
+      "line": "/** The number column `name` of the layer. Throws when it is of another kind. */"
+     },
+     {
+      "term": "name",
+      "searchedAs": "quoted",
+      "where": "kernel/store/layer.ts:449",
+      "line": "/** The boolean column `name` of the layer. Throws when it is of another kind. */"
+     },
+     {
+      "term": "name",
+      "searchedAs": "quoted",
+      "where": "kernel/store/layer.ts:454",
+      "line": "/** The category column `name` of the layer. Throws when it is of another kind. */"
+     },
+     {
+      "term": "name",
+      "searchedAs": "quoted",
+      "where": "kernel/store/store.ts:12",
+      "line": "/** The layer called `name`. Throws when there is none. */"
+     },
+     {
+      "term": "name",
+      "searchedAs": "quoted",
+      "where": "modules/io-site/manifest.ts:219",
+      "line": "const name = asName(layer['name'], `${where}.name`);"
+     },
+     {
+      "term": "name",
+      "searchedAs": "quoted",
+      "where": "modules/io-site/manifest.ts:240",
+      "line": "use(asName(column['name'], `${where}.columns[${c}].name`), `${where}.columns[${c}].name`);"
+     },
+     {
+      "term": "name",
+      "searchedAs": "quoted",
+      "where": "modules/io-site/manifest.ts:246",
+      "line": "use(asName(relation['name'], `${where}.relations[${r}].name`), `${where}.relations[${r}].name`);"
+     }
+    ],
+    "inTestsAndTestData": 125
+   },
+   "mask class labels": {
+    "terms": [
+     "as published",
+     "as published, cell centre under a building part footprint: interpolated by the publisher (reasoned, not known)"
+    ],
+    "inCode": [],
+    "inTestsAndTestData": 4
+   },
+   "source field names and identities": {
+    "terms": [
+     "localId",
+     "inspireId",
+     "numberOfFloorsAboveGround",
+     "numberOfFloorsBelowGround",
+     "conditionOfConstruction",
+     "currentUse",
+     "areaValue",
+     "nationalCadastralReference",
+     "_part",
+     "Catastro",
+     "Cadastre",
+     "cadastral",
+     "INSPIRE",
+     "ICV",
+     "storeyHeight",
+     "floors"
+    ],
+    "inCode": [],
+    "inTestsAndTestData": 10
+   },
+   "CRS and datum codes": {
+    "terms": [
+     "25830",
+     "UTM",
+     "ETRS89",
+     "EGM08"
+    ],
+    "inCode": [],
+    "inTestsAndTestData": 0
+   },
+   "coordinates and box": {
+    "terms": [
+     "721600",
+     "722600",
+     "4366900",
+     "4367900",
+     "722100",
+     "4367400"
+    ],
+    "inCode": [],
+    "inTestsAndTestData": 0
+   },
+   "feature counts and grid": {
+    "terms": [
+     "1638",
+     "7137",
+     "1745",
+     "641",
+     "1000",
+     "1000000"
+    ],
+    "inCode": [
+     {
+      "term": "1000",
+      "searchedAs": "anywhere",
+      "where": "apps/viewer/src/flood.ts:118",
+      "line": "rain: rainText === null ? null : constantTable(numberOf(rainText, 'rain') / 1000 / 3600),"
+     },
+     {
+      "term": "1000",
+      "searchedAs": "anywhere",
+      "where": "apps/viewer/src/flood.ts:222",
+      "line": "const frameSeconds = previousMs === null ? 0 : (timeMs - previousMs) / 1000;"
+     },
+     {
+      "term": "1000",
+      "searchedAs": "anywhere",
+      "where": "apps/viewer/src/flood.ts:245",
+      "line": "while (recent.length > 2 && timeMs - (recent[0] as { ms: number }).ms > 1000) recent.shift();"
+     },
+     {
+      "term": "1000",
+      "searchedAs": "anywhere",
+      "where": "apps/viewer/src/flood.ts:252",
+      "line": "return (last.time - first.time) / ((last.ms - first.ms) / 1000);"
+     },
+     {
+      "term": "1000",
+      "searchedAs": "anywhere",
+      "where": "apps/viewer/src/selftest.ts:74",
+      "line": "const ceiling = (): number => (terrain.bounds()?.maxH ?? 0) + 1000;"
+     },
+     {
+      "term": "1000",
+      "searchedAs": "anywhere",
+      "where": "apps/viewer/src/selftest.ts:282",
+      "line": "const recording = timeMs - first >= warmupSeconds * 1000;"
+     },
+     {
+      "term": "1000",
+      "searchedAs": "anywhere",
+      "where": "apps/viewer/src/selftest.ts:285",
+      "line": "host.setView({ ...base, distance, azimuthDeg: 180 + (360 * elapsed) / (seconds * 1000) });"
+     },
+     {
+      "term": "1000",
+      "searchedAs": "anywhere",
+      "where": "apps/viewer/src/selftest.ts:292",
+      "line": "if (info.timeMs - recordingFrom >= seconds * 1000) {"
+     },
+     {
+      "term": "1000",
+      "searchedAs": "anywhere",
+      "where": "apps/viewer/src/selftest.ts:302",
+      "line": "framesPerSecond: (1000 * intervals.length) / (info.timeMs - recordingFrom),"
+     }
+    ],
+    "inTestsAndTestData": 25
+   },
+   "mask and terrain constants": {
+    "terms": [
+     "MASK_AS_PUBLISHED",
+     "MASK_UNDER_PART",
+     "as published",
+     "interpolated by the publisher"
+    ],
+    "inCode": [],
+    "inTestsAndTestData": 4
+   }
+  }
+ }
+}

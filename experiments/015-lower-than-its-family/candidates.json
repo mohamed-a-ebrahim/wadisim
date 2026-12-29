@@ -1,0 +1,292 @@
+{
+  "what": "experiment 015, task B.2: the candidates, stated before any of them is run. Each is one change from the unchanged engine (run t4-equal, every switch of lib/switched.ts at its default, closed edges). A candidate is a diagnostic and judges nothing. This file is committed before the first candidate runs.",
+  "reportedForEach": "depth at the six points at 3.0 h and at the peak, first water, F at 1, 2 and 3 h, against both published solvers, beside the unchanged run",
+  "unchanged": {
+    "name": "t4-equal",
+    "switches": {},
+    "edges": "closed"
+  },
+  "candidates": [
+    {
+      "letter": "a",
+      "name": "t4-a-free-edges",
+      "change": "Zenodo's edges: free outflow on the whole of the north, east and south edges (ea4.bci), with the engine's own outflow rule (the relaxed overfall)",
+      "switches": {},
+      "edges": "free"
+    },
+    {
+      "letter": "b",
+      "name": "t4-b-following-step",
+      "change": "the time step follows the depth: alpha dx / sqrt(g h_max) before every step, alpha = 0.7, 5 s at most (the published initial step of ea4.par) and while the grid is dry; theta = 0.9 flat (direction's ruling 3)",
+      "switches": {
+        "timeStep": "following",
+        "maxStepS": 5
+      },
+      "edges": "closed"
+    },
+    {
+      "letter": "c",
+      "name": "t4-c-theta-1",
+      "change": "theta_0 = 1, no stabiliser: the published runs had none (lisflood.cpp line 180 of LISFLOOD-FP 8.0; the user manual, page 20; ea4.par gives no theta). A run that is not finite is reported as that",
+      "switches": {
+        "theta0": 1
+      },
+      "edges": "closed"
+    },
+    {
+      "letter": "d",
+      "name": "t4-d-planar-friction",
+      "change": "the friction term with the discharge taken in two dimensions at a face",
+      "form": "q' = (q* - g h_f dt dEta/dx) / (1 + g dt n^2 |Q| / h_f^(7/3)), with |Q| = sqrt(q^2 + p^2), where q is the face's own old discharge and p is the mean of the old discharge of the other component on the four faces that touch the two cells of this face and are normal to it. The engine has |Q| = |q|",
+      "source": "LISFLOOD-FP 8.0's source, fp_acc.cpp lines 41 to 48 and 76 (x) and 124 to 131 and 158 (y), on by default (lisflood.cpp line 181), GPL-2.0, Zenodo record 4073011; its user manual, page 19, keyword 1Dfriction ('option off as default (uses 2D friction treatment)'); its version history, release 5.5 of 27 June 2012; LISFLOOD-FP's own note on test 4 in Neelz and Pender (2013), printed page 50. Not found as an equation in a paper I could read: Shaw et al. (2021), equation 19, writes the friction with the face's own discharge; de Almeida et al. (2012), de Almeida and Bates (2013) and Neal et al. (2012b) return 403",
+      "switches": {
+        "friction": "planar"
+      },
+      "edges": "closed"
+    },
+    {
+      "letter": "e",
+      "name": "t4-e-inflow-as-published",
+      "change": "the inflow put in as the published runs put it in, as far as it differs: its table read at the start of the step and not at its middle, and the amount of the step added as it is and not in whole Float32 units. The cells are the same four and the water is the same",
+      "switches": {
+        "inflowRead": "start",
+        "inflowRelease": "exact"
+      },
+      "edges": "closed"
+    },
+    {
+      "letter": "f",
+      "name": "t4-equal",
+      "change": "the mean of the four cells round each output point, in place of the one cell. No new run: the unchanged run kept the four cells",
+      "switches": {},
+      "edges": "closed",
+      "read": "fourCells"
+    },
+    {
+      "letter": "g1",
+      "name": "t4-g1-gravity",
+      "change": "g = 9.80655 m/s^2 (lisflood.cpp line 162), where the engine has 9.81",
+      "switches": {
+        "gravity": 9.80655
+      },
+      "edges": "closed"
+    },
+    {
+      "letter": "g2",
+      "name": "t4-g2-free-edges-by-slope",
+      "change": "free edges as in a, with the published program's free edge in place of the engine's: the local inertial update with the size of the surface slope between the edge cell and its inner neighbour, always outward, friction by the face's own old discharge (boundary.cpp lines 90 to 107)",
+      "switches": {
+        "edgeRule": "slope"
+      },
+      "edges": "free"
+    },
+    {
+      "letter": "g3",
+      "name": "t4-g3-limits-as-published",
+      "change": "no donor limit on a face; in place of the engine's cell limit, the published program's dry check: a cell over the dry depth whose net change would take it under zero has its outgoing faces scaled, cell after cell (util.cpp lines 17 to 50), the inflow counted in the net change as the edge face it is there",
+      "switches": {
+        "limits": "published",
+        "inflowInDryCheck": true
+      },
+      "edges": "closed"
+    },
+    {
+      "letter": "g4",
+      "name": "t4-g4-wet-face",
+      "change": "a face is computed only when one of its two cells holds more than the dry depth of 1 mm (fp_flow.cpp), where the engine computes it when either holds any water",
+      "switches": {
+        "wetFace": "published"
+      },
+      "edges": "closed"
+    },
+    {
+      "letter": "g5",
+      "name": "t4-equal",
+      "change": "the cell the published program samples for a point on a corner: the one to the north-east (input.cpp lines 72 and 73), where the lab takes the one to the south-east. No new run",
+      "switches": {},
+      "edges": "closed",
+      "read": "publishedCell"
+    },
+    {
+      "letter": "all",
+      "name": "t4-all-as-published",
+      "change": "direction's addition at the go-ahead: every row of task A's table marked different that a switch can express, at once: a (free edges) with g2 (their form), b, c, d, e, g1, g3, g4; read at the published program's cell (g5)",
+      "switches": {
+        "theta0": 1,
+        "timeStep": "following",
+        "maxStepS": 5,
+        "friction": "planar",
+        "gravity": 9.80655,
+        "edgeRule": "slope",
+        "inflowRead": "start",
+        "inflowRelease": "exact",
+        "limits": "published",
+        "inflowInDryCheck": true,
+        "wetFace": "published"
+      },
+      "edges": "free",
+      "read": "publishedCell"
+    }
+  ],
+  "notASwitch": [
+    "the flow depth of a face capped at 10 m in the published program: no depth of tests 4 and 5 reaches it",
+    "the arithmetic: double precision in both (Shaw et al. 2021, page 3584; the lab's reference is Float64)",
+    "test 5 only, and run in task B.3: the bed, the step of 3.0 s"
+  ],
+  "test5Stated": "experiment 015, task B.3: stated after the single candidates of test 4 a to d and f were seen and before any run of test 5 with a switch changed. The brief asks for each candidate that moved a depth of test 4 by more than 1 %, and the bed. Of test 4's candidates so far that is d (the friction: every axis depth by 5 to 6 %) and f (the four cells: point 1 by 1.2 %); f has no meaning in test 5, whose points lie inside their cells and not on corners. Three more single runs are added because task A's table marks their rows different for test 5 itself, where test 4 could not show them: the source's cells, the step of 3.0 s, and theta = 1. And direction's addition: all at once.",
+  "test5": [
+    {
+      "letter": "d",
+      "name": "t5-d-planar-friction",
+      "change": "the friction term with the discharge taken in two dimensions at a face, as candidate d of test 4",
+      "switches": {
+        "friction": "planar"
+      }
+    },
+    {
+      "letter": "bed",
+      "name": "t5-bed",
+      "change": "Zenodo's bed where experiment 014 recovered it (3,427 cells) and the lab's elsewhere",
+      "switches": {},
+      "bed": "zenodo"
+    },
+    {
+      "letter": "d+bed",
+      "name": "t5-d-and-bed",
+      "change": "d on Zenodo's bed",
+      "switches": {
+        "friction": "planar"
+      },
+      "bed": "zenodo"
+    },
+    {
+      "letter": "source",
+      "name": "t5-source-four-cells",
+      "change": "the source in the four cells first wet in the published acc run (rows 214 to 217, columns 5 to 8; task A, row 11) in place of the lab's nine",
+      "switches": {},
+      "source": "zenodo"
+    },
+    {
+      "letter": "step",
+      "name": "t5-step-3s",
+      "change": "the published step: following the depth with 3.0 s at most, which is 3.0 s at every step since the limit by depth never binds (task A, row 4); the engine's is 3.534 s. theta = 0.9 flat",
+      "switches": {
+        "timeStep": "following",
+        "maxStepS": 3
+      }
+    },
+    {
+      "letter": "theta",
+      "name": "t5-theta-1",
+      "change": "theta_0 = 1, no stabiliser (task A, row 2). It did not move a depth of test 4 by 1 %; it is run here because the all-at-once run has it and the account needs it apart. A run that is not finite is reported as that",
+      "switches": {
+        "theta0": 1
+      }
+    },
+    {
+      "letter": "all",
+      "name": "t5-all-as-published",
+      "change": "direction's addition: every row marked different that a switch can express, at once: theta = 1, the step of 3.0 s, the planar friction, g = 9.80655, the inflow read at the step's start and added as it is, the published limits (a point source is not in the dry check), the published rule for which faces are computed, Zenodo's bed, Zenodo's four source cells",
+      "switches": {
+        "theta0": 1,
+        "timeStep": "following",
+        "maxStepS": 3,
+        "friction": "planar",
+        "gravity": 9.80655,
+        "inflowRead": "start",
+        "inflowRelease": "exact",
+        "limits": "published",
+        "inflowInDryCheck": false,
+        "wetFace": "published"
+      },
+      "bed": "zenodo",
+      "source": "zenodo"
+    }
+  ],
+  "test5WalledStated": "experiment 015, task B.4: stated after the seven runs of test 5 above were seen, and before these three run. Seen: set up as published, the run still ends 0.35 m under acc at point 5 with the same volume, and 817,000 m3 of its 9,450,000 m3 lie at the end in 244 cells the published run never wetted; 304 cells that border acc's wet area have a lab bed under the largest level acc reached beside them, by 2.3 m at the mean. Zenodo's bed is known only where acc was wet, and outside it the runs above use the lab's. The diagnostic: every cell acc never wetted is closed. That is the least that acc's own result says of its bed there: its water did not enter. It says nothing new of the scheme; it asks whether what is left in test 5 is the bed that cannot be recovered.",
+  "test5Walled": [
+    {
+      "letter": "L0",
+      "name": "t5-walled-engine",
+      "change": "the engine unchanged, on Zenodo's bed with every cell the published acc run never wetted closed, the source in Zenodo's four cells",
+      "switches": {},
+      "bed": "zenodo-walled",
+      "source": "zenodo"
+    },
+    {
+      "letter": "L0+d",
+      "name": "t5-walled-d",
+      "change": "L0 with d, the planar friction",
+      "switches": {
+        "friction": "planar"
+      },
+      "bed": "zenodo-walled",
+      "source": "zenodo"
+    },
+    {
+      "letter": "L0+theta",
+      "name": "t5-walled-theta-1",
+      "change": "L0 with theta_0 = 1",
+      "switches": {
+        "theta0": 1
+      },
+      "bed": "zenodo-walled",
+      "source": "zenodo"
+    },
+    {
+      "letter": "L0+step",
+      "name": "t5-walled-step-3s",
+      "change": "L0 with the published step of 3.0 s",
+      "switches": {
+        "timeStep": "following",
+        "maxStepS": 3
+      },
+      "bed": "zenodo-walled",
+      "source": "zenodo"
+    },
+    {
+      "letter": "L0+d+theta",
+      "name": "t5-walled-d-theta-1",
+      "change": "L0 with d and theta_0 = 1",
+      "switches": {
+        "friction": "planar",
+        "theta0": 1
+      },
+      "bed": "zenodo-walled",
+      "source": "zenodo"
+    },
+    {
+      "letter": "L0+d+theta+step",
+      "name": "t5-walled-d-theta-1-step-3s",
+      "change": "L0 with d, theta_0 = 1 and the step of 3.0 s",
+      "switches": {
+        "friction": "planar",
+        "theta0": 1,
+        "timeStep": "following",
+        "maxStepS": 3
+      },
+      "bed": "zenodo-walled",
+      "source": "zenodo"
+    },
+    {
+      "letter": "all+walled",
+      "name": "t5-all-walled",
+      "change": "all as published, on the same",
+      "switches": {
+        "theta0": 1,
+        "timeStep": "following",
+        "maxStepS": 3,
+        "friction": "planar",
+        "gravity": 9.80655,
+        "inflowRead": "start",
+        "inflowRelease": "exact",
+        "limits": "published",
+        "inflowInDryCheck": false,
+        "wetFace": "published"
+      },
+      "bed": "zenodo-walled",
+      "source": "zenodo"
+    }
+  ],
+  "test5WalledCorrection": "Two of the three runs stated above, t5-walled and t5-d-walled, were refused by the layout and made no step: the lab's nine source cells include cells the published run never wetted (the first is row 215, column 5), which are closed here. The third, t5-all-walled, ran. Stated after it was seen (it gives acc's peak levels to the millimetre) and before the runs below: on this bed the source is Zenodo's four cells in every run, and the single changes are run from the engine one at a time, so that the account can say which of them carries the difference on a bed that is like for like."
+}

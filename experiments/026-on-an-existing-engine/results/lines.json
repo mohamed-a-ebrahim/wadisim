@@ -1,0 +1,148 @@
+{
+ "rule": "The rule is experiment 024's (count_lines.py): TypeScript and the page's HTML, tests apart; a line is blank, a comment (it starts with `//`, `/*`, `*` or `<!--`, or lies inside a `/* */` block) or code. A code line of a new file is \"copied\" when it lies in a run of lines equal, after their indentation, to a run of the file it was copied from (difflib's matching blocks); every other code line is \"new\". The adapter is set beside experiment 025's page, which it was made from, the same way. The driver's hooks in the viewer's main.ts (`installTool`) are counted apart as checks. Writes results/lines.json.",
+ "files": {
+  "apps/viewer-giro3d/src/main.ts": {
+   "lines": 866,
+   "blank": 47,
+   "comment": 70,
+   "code": 749,
+   "checks": 162,
+   "from": "apps/viewer/src/main.ts",
+   "codeCopied": 375,
+   "codeNew": 374,
+   "sourceCode": 889
+  },
+  "apps/viewer-giro3d/src/flood.ts": {
+   "lines": 414,
+   "blank": 27,
+   "comment": 53,
+   "code": 334,
+   "from": "apps/viewer/src/flood.ts",
+   "codeCopied": 197,
+   "codeNew": 137,
+   "sourceCode": 369
+  },
+  "apps/viewer-giro3d/src/coupling.ts": {
+   "lines": 326,
+   "blank": 22,
+   "comment": 40,
+   "code": 264,
+   "from": "apps/viewer/src/coupling.ts",
+   "codeCopied": 199,
+   "codeNew": 65,
+   "sourceCode": 282
+  },
+  "apps/viewer-giro3d/src/pace.ts": {
+   "lines": 83,
+   "blank": 9,
+   "comment": 35,
+   "code": 39,
+   "from": "apps/viewer/src/pace.ts",
+   "codeCopied": 39,
+   "codeNew": 0,
+   "sourceCode": 39
+  },
+  "apps/viewer-giro3d/vite.config.ts": {
+   "lines": 110,
+   "blank": 7,
+   "comment": 22,
+   "code": 81,
+   "from": "apps/viewer/vite.config.ts",
+   "codeCopied": 79,
+   "codeNew": 2,
+   "sourceCode": 87
+  },
+  "apps/viewer-giro3d/index.html": {
+   "lines": 294,
+   "blank": 0,
+   "comment": 9,
+   "code": 285,
+   "from": "apps/viewer/index.html",
+   "codeCopied": 279,
+   "codeNew": 6,
+   "sourceCode": 301
+  },
+  "modules/giro3d/scene.ts": {
+   "lines": 469,
+   "blank": 19,
+   "comment": 49,
+   "code": 401,
+   "from": "experiments/025-extent/page/site.ts",
+   "codeCopied": 35,
+   "codeNew": 366,
+   "sourceCode": 138
+  },
+  "modules/giro3d/gpu.ts": {
+   "lines": 219,
+   "blank": 12,
+   "comment": 34,
+   "code": 173,
+   "from": "experiments/025-extent/page/flood.ts",
+   "codeCopied": 51,
+   "codeNew": 122,
+   "sourceCode": 310
+  },
+  "modules/giro3d/site.ts": {
+   "lines": 219,
+   "blank": 10,
+   "comment": 45,
+   "code": 164,
+   "from": null,
+   "codeCopied": 0,
+   "codeNew": 164
+  },
+  "modules/giro3d/pins.ts": {
+   "lines": 12,
+   "blank": 1,
+   "comment": 5,
+   "code": 6,
+   "from": null,
+   "codeCopied": 0,
+   "codeNew": 6
+  },
+  "modules/giro3d/index.ts": {
+   "lines": 13,
+   "blank": 1,
+   "comment": 5,
+   "code": 7,
+   "from": null,
+   "codeCopied": 0,
+   "codeNew": 7
+  }
+ },
+ "tests": {
+  "modules/giro3d/one-three.test.ts": {
+   "lines": 94,
+   "blank": 8,
+   "comment": 11,
+   "code": 75
+  },
+  "modules/giro3d/site.test.ts": {
+   "lines": 94,
+   "blank": 7,
+   "comment": 6,
+   "code": 81
+  }
+ },
+ "viewer": {
+  "lines": 2093,
+  "blank": 112,
+  "comment": 229,
+  "code": 1752,
+  "codeCopied": 1168,
+  "codeNew": 584,
+  "checks": 162
+ },
+ "adapter": {
+  "lines": 932,
+  "blank": 43,
+  "comment": 138,
+  "code": 751,
+  "codeCopied": 86,
+  "codeNew": 665,
+  "checks": 0
+ },
+ "frozenViewer": {
+  "code": 2793
+ }
+}

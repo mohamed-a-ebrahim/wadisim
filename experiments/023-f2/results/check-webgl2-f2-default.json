@@ -1,0 +1,390 @@
+{
+ "what": "experiment 022: block \"check\" on webgl2, hidden page",
+ "startedAt": "2026-11-24T16:21:41.344Z",
+ "madeBy": {
+  "recordedAt": "2026-11-24T16:21:41.345Z",
+  "node": "24.18.0",
+  "nodePath": "/opt/homebrew/Cellar/node@24/24.18.0/bin/node",
+  "nodePinned": "24.18.0",
+  "v8": "13.6.233.17-node.50",
+  "platform": "darwin arm64",
+  "osRelease": "27.2.0",
+  "cpu": "Apple M4",
+  "commit": "9102f54a50118976b184fa70b8e00a249e7325b3",
+  "treeClean": false,
+  "changed": [
+   " M apps/viewer/src/looks.ts",
+   " M apps/viewer/src/main.ts",
+   " M apps/viewer/src/selftest.ts",
+   " M experiments/022-water-and-clock/measure.mjs",
+   "?? experiments/023-f2/"
+  ],
+  "changedCount": 5,
+  "options": {
+   "backend": "webgl2",
+   "limit": "10",
+   "name": "f2-default",
+   "results": "experiments/023-f2/results",
+   "shots-folder": ".scratch/qa/022",
+   "block": "check"
+  },
+  "browser": "Chrome/157.0.8103.38"
+ },
+ "options": {
+  "backend": "webgl2",
+  "limit": "10",
+  "name": "f2-default",
+  "results": "experiments/023-f2/results",
+  "shots-folder": ".scratch/qa/022",
+  "block": "check"
+ },
+ "loadAtStart": {
+  "loadAverage1m5m15m": [
+   2.56884765625,
+   3.6025390625,
+   3.63037109375
+  ],
+  "logicalCpus": 10,
+  "at": "2026-11-24T16:21:41.366Z"
+ },
+ "stoppedAtLimit": false,
+ "browser": "Chrome/157.0.8103.38",
+ "sizes": {
+  "rays": 328,
+  "terrainPoints": 200,
+  "roadPoints": 65
+ },
+ "pageHidden": "hidden",
+ "waterChoices": [
+  {
+   "value": "second",
+   "label": "Clear, with the sky (the default)"
+  },
+  {
+   "value": "first",
+   "label": "As before, opaque"
+  }
+ ],
+ "openedIn": {
+  "water": "second",
+  "leftOut": [
+   "marks"
+  ]
+ },
+ "combos": [
+  {
+   "look": "L0",
+   "water": "first",
+   "setMs": 139,
+   "host": {
+    "name": "L0",
+    "level": 0,
+    "upscale": false,
+    "water": null
+   },
+   "waterChosen": "first",
+   "waterLeftOut": [
+    "marks"
+   ],
+   "raysRight": 328,
+   "rayPicksSha256": "00bdecb2b0641e73f3e2412cc7cca5ae803c8bcc39db846720cec4a916f34592",
+   "terrainPicksSha256": "64f35286ccafdc98b795ac3a26594b25230b87c4c67166ee3a00ee189e904fd3",
+   "roadPicks": 65,
+   "roadPicksSha256": "815f56aaaccbc0a7d3865ca2fb97aea0b8f4c9297eabd93832f8b9f37bdea2a1",
+   "drawFramesMs": 10.9160000000149,
+   "fields": {
+    "stamp": {
+     "runId": "flood-gpu-1-1",
+     "steps": 3000,
+     "time": 424.0477729707821
+    },
+    "depth": "f0392dfebe47b0b1504367d9d6694f9ecd77d990777c0097f86b6e0ccf64c7db",
+    "largest": "2e6243f5d3c8ec112379a6cf828bc4856aebe3c5ccce85ecd0999ae78738e297",
+    "arrival": "5a287dac114e0fcb02da155e5966717fcb3f147f8f5d67b3406467ff52a865fc"
+   }
+  },
+  {
+   "look": "L4",
+   "water": "first",
+   "setMs": 139,
+   "host": {
+    "name": "L4",
+    "level": 4,
+    "upscale": false,
+    "water": "first"
+   },
+   "waterChosen": "first",
+   "waterLeftOut": [
+    "marks"
+   ],
+   "raysRight": 328,
+   "rayPicksSha256": "00bdecb2b0641e73f3e2412cc7cca5ae803c8bcc39db846720cec4a916f34592",
+   "terrainPicksSha256": "64f35286ccafdc98b795ac3a26594b25230b87c4c67166ee3a00ee189e904fd3",
+   "roadPicks": 65,
+   "roadPicksSha256": "815f56aaaccbc0a7d3865ca2fb97aea0b8f4c9297eabd93832f8b9f37bdea2a1",
+   "drawFramesMs": 7.413999999985099,
+   "fields": {
+    "stamp": {
+     "runId": "flood-gpu-1-2",
+     "steps": 3000,
+     "time": 424.0477729707821
+    },
+    "depth": "f0392dfebe47b0b1504367d9d6694f9ecd77d990777c0097f86b6e0ccf64c7db",
+    "largest": "2e6243f5d3c8ec112379a6cf828bc4856aebe3c5ccce85ecd0999ae78738e297",
+    "arrival": "5a287dac114e0fcb02da155e5966717fcb3f147f8f5d67b3406467ff52a865fc"
+   }
+  },
+  {
+   "look": "R",
+   "water": "first",
+   "setMs": 197,
+   "host": {
+    "name": "R",
+    "level": 4,
+    "upscale": true,
+    "water": "first"
+   },
+   "waterChosen": "first",
+   "waterLeftOut": [
+    "marks"
+   ],
+   "raysRight": 328,
+   "rayPicksSha256": "00bdecb2b0641e73f3e2412cc7cca5ae803c8bcc39db846720cec4a916f34592",
+   "terrainPicksSha256": "64f35286ccafdc98b795ac3a26594b25230b87c4c67166ee3a00ee189e904fd3",
+   "roadPicks": 65,
+   "roadPicksSha256": "815f56aaaccbc0a7d3865ca2fb97aea0b8f4c9297eabd93832f8b9f37bdea2a1",
+   "drawFramesMs": 6.239500000029802,
+   "fields": {
+    "stamp": {
+     "runId": "flood-gpu-1-3",
+     "steps": 3000,
+     "time": 424.0477729707821
+    },
+    "depth": "f0392dfebe47b0b1504367d9d6694f9ecd77d990777c0097f86b6e0ccf64c7db",
+    "largest": "2e6243f5d3c8ec112379a6cf828bc4856aebe3c5ccce85ecd0999ae78738e297",
+    "arrival": "5a287dac114e0fcb02da155e5966717fcb3f147f8f5d67b3406467ff52a865fc"
+   }
+  },
+  {
+   "look": "RW2",
+   "water": "first",
+   "setMs": 368,
+   "host": {
+    "name": "R with W2",
+    "level": 4,
+    "upscale": true,
+    "water": "first"
+   },
+   "waterChosen": "first",
+   "waterLeftOut": [
+    "marks"
+   ],
+   "raysRight": 328,
+   "rayPicksSha256": "00bdecb2b0641e73f3e2412cc7cca5ae803c8bcc39db846720cec4a916f34592",
+   "terrainPicksSha256": "64f35286ccafdc98b795ac3a26594b25230b87c4c67166ee3a00ee189e904fd3",
+   "roadPicks": 65,
+   "roadPicksSha256": "815f56aaaccbc0a7d3865ca2fb97aea0b8f4c9297eabd93832f8b9f37bdea2a1",
+   "drawFramesMs": 7.7775,
+   "fields": {
+    "stamp": {
+     "runId": "flood-gpu-1-4",
+     "steps": 3000,
+     "time": 424.0477729707821
+    },
+    "depth": "f0392dfebe47b0b1504367d9d6694f9ecd77d990777c0097f86b6e0ccf64c7db",
+    "largest": "2e6243f5d3c8ec112379a6cf828bc4856aebe3c5ccce85ecd0999ae78738e297",
+    "arrival": "5a287dac114e0fcb02da155e5966717fcb3f147f8f5d67b3406467ff52a865fc"
+   }
+  },
+  {
+   "look": "L4",
+   "water": "second",
+   "setMs": 436,
+   "host": {
+    "name": "L4",
+    "level": 4,
+    "upscale": false,
+    "water": "second"
+   },
+   "waterChosen": "second",
+   "waterLeftOut": [
+    "marks"
+   ],
+   "raysRight": 328,
+   "rayPicksSha256": "00bdecb2b0641e73f3e2412cc7cca5ae803c8bcc39db846720cec4a916f34592",
+   "terrainPicksSha256": "64f35286ccafdc98b795ac3a26594b25230b87c4c67166ee3a00ee189e904fd3",
+   "roadPicks": 65,
+   "roadPicksSha256": "815f56aaaccbc0a7d3865ca2fb97aea0b8f4c9297eabd93832f8b9f37bdea2a1",
+   "drawFramesMs": 10.804499999955297,
+   "fields": {
+    "stamp": {
+     "runId": "flood-gpu-1-5",
+     "steps": 3000,
+     "time": 424.0477729707821
+    },
+    "depth": "f0392dfebe47b0b1504367d9d6694f9ecd77d990777c0097f86b6e0ccf64c7db",
+    "largest": "2e6243f5d3c8ec112379a6cf828bc4856aebe3c5ccce85ecd0999ae78738e297",
+    "arrival": "5a287dac114e0fcb02da155e5966717fcb3f147f8f5d67b3406467ff52a865fc"
+   }
+  },
+  {
+   "look": "R",
+   "water": "second",
+   "setMs": 219,
+   "host": {
+    "name": "R",
+    "level": 4,
+    "upscale": true,
+    "water": "second"
+   },
+   "waterChosen": "second",
+   "waterLeftOut": [
+    "marks"
+   ],
+   "raysRight": 328,
+   "rayPicksSha256": "00bdecb2b0641e73f3e2412cc7cca5ae803c8bcc39db846720cec4a916f34592",
+   "terrainPicksSha256": "64f35286ccafdc98b795ac3a26594b25230b87c4c67166ee3a00ee189e904fd3",
+   "roadPicks": 65,
+   "roadPicksSha256": "815f56aaaccbc0a7d3865ca2fb97aea0b8f4c9297eabd93832f8b9f37bdea2a1",
+   "drawFramesMs": 10.794499999955297,
+   "fields": {
+    "stamp": {
+     "runId": "flood-gpu-1-6",
+     "steps": 3000,
+     "time": 424.0477729707821
+    },
+    "depth": "f0392dfebe47b0b1504367d9d6694f9ecd77d990777c0097f86b6e0ccf64c7db",
+    "largest": "2e6243f5d3c8ec112379a6cf828bc4856aebe3c5ccce85ecd0999ae78738e297",
+    "arrival": "5a287dac114e0fcb02da155e5966717fcb3f147f8f5d67b3406467ff52a865fc"
+   }
+  },
+  {
+   "look": "RW2",
+   "water": "second",
+   "setMs": 238,
+   "host": {
+    "name": "R with W2",
+    "level": 4,
+    "upscale": true,
+    "water": "second"
+   },
+   "waterChosen": "second",
+   "waterLeftOut": [
+    "marks"
+   ],
+   "raysRight": 328,
+   "rayPicksSha256": "00bdecb2b0641e73f3e2412cc7cca5ae803c8bcc39db846720cec4a916f34592",
+   "terrainPicksSha256": "64f35286ccafdc98b795ac3a26594b25230b87c4c67166ee3a00ee189e904fd3",
+   "roadPicks": 65,
+   "roadPicksSha256": "815f56aaaccbc0a7d3865ca2fb97aea0b8f4c9297eabd93832f8b9f37bdea2a1",
+   "drawFramesMs": 11.698500000014901,
+   "fields": {
+    "stamp": {
+     "runId": "flood-gpu-1-7",
+     "steps": 3000,
+     "time": 424.0477729707821
+    },
+    "depth": "f0392dfebe47b0b1504367d9d6694f9ecd77d990777c0097f86b6e0ccf64c7db",
+    "largest": "2e6243f5d3c8ec112379a6cf828bc4856aebe3c5ccce85ecd0999ae78738e297",
+    "arrival": "5a287dac114e0fcb02da155e5966717fcb3f147f8f5d67b3406467ff52a865fc"
+   }
+  }
+ ],
+ "sameAsL0": [
+  {
+   "look": "L0",
+   "water": "first",
+   "rays": true,
+   "terrain": true,
+   "roads": true,
+   "step": true,
+   "depth": true,
+   "largest": true,
+   "arrival": true,
+   "formDrawn": true
+  },
+  {
+   "look": "L4",
+   "water": "first",
+   "rays": true,
+   "terrain": true,
+   "roads": true,
+   "step": true,
+   "depth": true,
+   "largest": true,
+   "arrival": true,
+   "formDrawn": true
+  },
+  {
+   "look": "R",
+   "water": "first",
+   "rays": true,
+   "terrain": true,
+   "roads": true,
+   "step": true,
+   "depth": true,
+   "largest": true,
+   "arrival": true,
+   "formDrawn": true
+  },
+  {
+   "look": "RW2",
+   "water": "first",
+   "rays": true,
+   "terrain": true,
+   "roads": true,
+   "step": true,
+   "depth": true,
+   "largest": true,
+   "arrival": true,
+   "formDrawn": true
+  },
+  {
+   "look": "L4",
+   "water": "second",
+   "rays": true,
+   "terrain": true,
+   "roads": true,
+   "step": true,
+   "depth": true,
+   "largest": true,
+   "arrival": true,
+   "formDrawn": true
+  },
+  {
+   "look": "R",
+   "water": "second",
+   "rays": true,
+   "terrain": true,
+   "roads": true,
+   "step": true,
+   "depth": true,
+   "largest": true,
+   "arrival": true,
+   "formDrawn": true
+  },
+  {
+   "look": "RW2",
+   "water": "second",
+   "rays": true,
+   "terrain": true,
+   "roads": true,
+   "step": true,
+   "depth": true,
+   "largest": true,
+   "arrival": true,
+   "formDrawn": true
+  }
+ ],
+ "allSame": true,
+ "loadAtEnd": {
+  "loadAverage1m5m15m": [
+   3.41650390625,
+   3.5908203125,
+   3.619140625
+  ],
+  "logicalCpus": 10,
+  "at": "2026-11-24T16:22:31.787Z"
+ },
+ "elapsedSeconds": 50.421
+}

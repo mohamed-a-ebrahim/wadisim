@@ -1,0 +1,12 @@
+{
+  "name": "wadisim-025-extent",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Experiment 025, a throwaway: the lab's slice on Giro3D at extent. Its own dependencies, apart from the lab's; no three of its own, so Giro3D takes the lab's three (one version, item 5).",
+  "type": "module",
+  "dependencies": {
+    "@giro3d/giro3d": "2.0.7",
+    "ol": "10.8.0",
+    "proj4": "2.23.0"
+  }
+}

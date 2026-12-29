@@ -1,0 +1,11 @@
+{
+"layer":"building_parts",
+"packageVersion":1,
+"crs":"LOCAL:synthetic",
+"count":3,
+"features":[
+{"id":"T.001-0","values":{"hBase":10.499,"hTop":13.75},"refs":{"building":"T.001"},"geometry":[[[992,1992],[996,1992],[996,1996],[992,1996],[992,1992]]]},
+{"id":"T.002-0","values":{"hBase":11.25,"hTop":18},"refs":{"building":"T.002"},"geometry":[[[1000,2000],[1004,2000],[1004,2008],[1000,2008],[1000,2000]]]},
+{"id":"T.002-1","values":{"hBase":11.25,"hTop":14.5},"refs":{"building":"T.002"},"geometry":[[[1006,2000],[1012,2000],[1012,2008],[1006,2008],[1006,2000]]]}
+]
+}

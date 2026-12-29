@@ -1,0 +1,568 @@
+{
+ "what": "experiment 025: block \"frames\", hidden page; times indicative",
+ "startedAt": "2026-11-25T08:51:27.925Z",
+ "madeBy": {
+  "recordedAt": "2026-11-25T08:51:27.926Z",
+  "node": "24.18.0",
+  "nodePath": "/opt/homebrew/Cellar/node@24/24.18.0/bin/node",
+  "nodePinned": "24.18.0",
+  "v8": "13.6.233.17-node.50",
+  "platform": "darwin arm64",
+  "osRelease": "27.2.0",
+  "cpu": "Apple M4",
+  "commit": "be194cd36af643e75e4c5d0781d56c3bce81ce94",
+  "treeClean": false,
+  "changed": [
+   " M <a file not published>",
+   " M data/LICENSES.md",
+   "?? experiments/025-extent/",
+   "?? tools/sites/paiporta-domain/"
+  ],
+  "changedCount": 4,
+  "options": {
+   "limit": "10",
+   "name": "frames1",
+   "factor": "5",
+   "run": "cap16",
+   "water": "lab",
+   "level": "0",
+   "steps": "25",
+   "until": "3000",
+   "results": "experiments/025-extent/results",
+   "shots-folder": ".scratch/qa/025",
+   "block": "frames"
+  }
+ },
+ "options": {
+  "limit": "10",
+  "name": "frames1",
+  "factor": "5",
+  "run": "cap16",
+  "water": "lab",
+  "level": "0",
+  "steps": "25",
+  "until": "3000",
+  "results": "experiments/025-extent/results",
+  "shots-folder": ".scratch/qa/025",
+  "block": "frames"
+ },
+ "loadAtStart": {
+  "loadAverage1m5m15m": [
+   3.35302734375,
+   3.77490234375,
+   6.59375
+  ],
+  "logicalCpus": 10,
+  "at": "2026-11-25T08:51:27.946Z"
+ },
+ "stoppedAtLimit": false,
+ "console": [
+  "warn: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.",
+  "warn: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212",
+  "warn: Invalid near plane distance: -2750.7164756914212"
+ ],
+ "browser": {
+  "version": "Chrome/157.0.8103.38",
+  "launchedAs": "open",
+  "flags": [
+   "--user-data-dir=<repo>/.scratch/browser-profile-9335",
+   "--remote-debugging-port=9335",
+   "--no-first-run",
+   "--no-default-browser-check",
+   "--window-size=1400,1000",
+   "--use-mock-keychain",
+   "--disable-background-timer-throttling",
+   "--disable-renderer-backgrounding",
+   "--disable-frame-rate-limit",
+   "--disable-gpu-vsync"
+  ]
+ },
+ "readySeconds": 2.875,
+ "mapIdleAfterReadySeconds": 2.807,
+ "loadSeconds": 5.682,
+ "page": {
+  "status": "ready: paiporta-domain in EPSG:25830; 36029 parts, 5816 roads; flood 1200 x 800 cells of 5 m on WebGL 2; three r187; water lab",
+  "three": "187",
+  "site": {
+   "id": "paiporta-domain",
+   "crs": "EPSG:25830",
+   "parts": 36029,
+   "roads": 5816,
+   "heights": {
+    "minTerrain": 10.765201568603516,
+    "maxTop": 119.946
+   },
+   "terrainUrl": "/raw/icv/030201_MDT_2015PVAL0100_hoja_0722_window_717000_4365500_723000_4369500.tif",
+   "level": 0,
+   "packageCells": 24000000
+  },
+  "flood": {
+   "factor": 5,
+   "way": "lab",
+   "grid": {
+    "westE": 717000,
+    "northN": 4369500,
+    "cellSize": 5,
+    "nx": 1200,
+    "ny": 800
+   },
+   "cells": 960000,
+   "blockedCells": 108919,
+   "blockedSha256": "1b2e5535975738b76483d578f35bfb2c8fa7eb09c770f1a8332d8d1bf17368bb",
+   "inputsSha256": "77bf2049ecb8c04cadcc865c3f2668f97f0e40de574ace178b31e0905780c2f4",
+   "packageInputsSha256": "b8e06cf2b3d3ede333cf43cdc8570aec8e10fd4948717f2452ca69467c6ece2f",
+   "identity": "fa40fb8e10715817d2f8cb673a20dcc8bf1229714d79e50863c7f43afdc89127",
+   "timeStep": 0.27936599985616917,
+   "inflow": {
+    "edge": "west",
+    "from": 4368547,
+    "to": 4368577,
+    "discharge": 3200,
+    "rampSeconds": 120
+   },
+   "run": "cap16",
+   "depthCap": 16
+  },
+  "linkCounts": {
+   "buildings": {
+    "read": 8890,
+    "read in its outline": 67,
+    "no cell": 2,
+    "enclosed": 13
+   },
+   "roads": {
+    "read": 5805,
+    "under solids": 11
+   }
+  },
+  "timings": {
+   "loadSite": 363.19999998807907,
+   "item1": 725.9000000059605,
+   "item3": 212.90000000596046,
+   "item4": 309.30000001192093,
+   "pageToReady": 1833
+  },
+  "floodTimings": {
+   "blockMean": 27.599999994039536,
+   "solids": 5.700000017881393,
+   "blockedCells": 65.09999999403954,
+   "coarsenBlocked": 29.599999994039536,
+   "createGpuFlood": 60.5,
+   "waterGeometry": 21.599999994039536
+  },
+  "heap": {
+   "afterPackage": {
+    "usedJSHeapSize": 394261143,
+    "totalJSHeapSize": 452683043,
+    "jsHeapSizeLimit": 4395630592
+   },
+   "atReady": {
+    "usedJSHeapSize": 1030336950,
+    "totalJSHeapSize": 1098496326,
+    "jsHeapSizeLimit": 4395630592
+   }
+  }
+ },
+ "memoryAtLoad": {
+  "heap": {
+   "usedJSHeapSize": 1761926360,
+   "totalJSHeapSize": 1810712116,
+   "jsHeapSizeLimit": 4395630592
+  },
+  "giro3d": {
+   "gpuMemory": 52924872,
+   "cpuMemory": 52924872
+  },
+  "giroRenderer": {
+   "geometries": 33610,
+   "textures": 41
+  },
+  "labRenderer": {
+   "attributes": 2,
+   "attributesSize": 15360000,
+   "geometries": 2,
+   "indexAttributes": 1,
+   "indexAttributesSize": 22992024,
+   "indirectStorageAttributes": 0,
+   "indirectStorageAttributesSize": 0,
+   "programs": 10,
+   "programsSize": 44688,
+   "readbackBuffers": 0,
+   "readbackBuffersSize": 0,
+   "renderTargets": 7,
+   "storageAttributes": 0,
+   "storageAttributesSize": 0,
+   "textures": 8,
+   "texturesSize": 42476176,
+   "uniformBuffers": 16,
+   "uniformBuffersSize": 912,
+   "total": 80873800
+  }
+ },
+ "heapUsageAtLoad": {
+  "usedSize": 408449692,
+  "totalSize": 454524928,
+  "embedderHeapUsedSize": 136738960,
+  "backingStorageSize": 1358775860
+ },
+ "canvas": {
+  "devicePixelRatio": 2,
+  "width": 1280,
+  "height": 720
+ },
+ "performanceMetricsAtLoad": {
+  "Documents": 1,
+  "Frames": 1,
+  "Nodes": 39,
+  "LayoutCount": 4,
+  "ScriptDuration": 1.486958,
+  "TaskDuration": 4.310938,
+  "JSHeapUsedSize": 408451352,
+  "JSHeapTotalSize": 454524928
+ },
+ "warm": {
+  "runId": "flood-gpu-1-0",
+  "steps": 2150,
+  "time": 600.6368996907612,
+  "frames": 96,
+  "stopped": null,
+  "ms": 7399.800000011921
+ },
+ "pace": {
+  "meanStepSeconds": 0.279365999856168,
+  "stepsAFrame": 4,
+  "timesRealAt60Hz": 67.04783996548032
+ },
+ "cases": [
+  {
+   "round": 1,
+   "view": "overview",
+   "flood": "still",
+   "steps": 0,
+   "loadBefore": {
+    "loadAverage1m5m15m": [
+     4.099609375,
+     3.916015625,
+     6.59423828125
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-25T08:51:44.202Z"
+   },
+   "frames": 163,
+   "medianMs": 13.300000011920929,
+   "meanMs": 39.1760736197416,
+   "p90Ms": 69.59999999403954,
+   "maxMs": 548.3000000119209,
+   "simulatedSeconds": 0,
+   "stopped": null
+  },
+  {
+   "round": 1,
+   "view": "overview",
+   "flood": "stepping",
+   "steps": 460,
+   "loadBefore": {
+    "loadAverage1m5m15m": [
+     3.6962890625,
+     3.83544921875,
+     6.5341796875
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-25T08:51:53.723Z"
+   },
+   "frames": 82,
+   "medianMs": 68.79999999701977,
+   "meanMs": 75.03780487797609,
+   "p90Ms": 71.90000000596046,
+   "maxMs": 324,
+   "simulatedSeconds": 128.50835993383726,
+   "stopped": null
+  },
+  {
+   "round": 1,
+   "view": "street",
+   "flood": "still",
+   "steps": 0,
+   "loadBefore": {
+    "loadAverage1m5m15m": [
+     3.8291015625,
+     3.857421875,
+     6.509765625
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-25T08:52:04.635Z"
+   },
+   "frames": 598,
+   "medianMs": 10,
+   "meanMs": 10.009866220745753,
+   "p90Ms": 11.900000005960464,
+   "maxMs": 16,
+   "simulatedSeconds": 0,
+   "stopped": null
+  },
+  {
+   "round": 1,
+   "view": "street",
+   "flood": "stepping",
+   "steps": 3472,
+   "loadBefore": {
+    "loadAverage1m5m15m": [
+     3.3876953125,
+     3.76220703125,
+     6.44482421875
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-25T08:52:13.651Z"
+   },
+   "frames": 567,
+   "medianMs": 10.700000017881393,
+   "meanMs": 10.558553791866101,
+   "p90Ms": 12.400000005960464,
+   "maxMs": 16.30000001192093,
+   "simulatedSeconds": 969.9587515008899,
+   "stopped": null
+  },
+  {
+   "round": 2,
+   "view": "overview",
+   "flood": "still",
+   "steps": 0,
+   "loadBefore": {
+    "loadAverage1m5m15m": [
+     3.31494140625,
+     3.736328125,
+     6.40380859375
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-25T08:52:24.175Z"
+   },
+   "frames": 546,
+   "medianMs": 10.599999994039536,
+   "meanMs": 10.945421245453995,
+   "p90Ms": 12.800000011920929,
+   "maxMs": 19.299999982118607,
+   "simulatedSeconds": 0,
+   "stopped": null
+  },
+  {
+   "round": 2,
+   "view": "overview",
+   "flood": "stepping",
+   "steps": 3216,
+   "loadBefore": {
+    "loadAverage1m5m15m": [
+     3.259765625,
+     3.7109375,
+     6.36376953125
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-25T08:52:33.189Z"
+   },
+   "frames": 534,
+   "medianMs": 10.849999994039536,
+   "meanMs": 11.226591760299625,
+   "p90Ms": 13,
+   "maxMs": 18.099999994039536,
+   "simulatedSeconds": 898.4410555373543,
+   "stopped": null
+  },
+  {
+   "round": 2,
+   "view": "street",
+   "flood": "still",
+   "steps": 0,
+   "loadBefore": {
+    "loadAverage1m5m15m": [
+     3.29296875,
+     3.703125,
+     6.32958984375
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-25T08:52:43.206Z"
+   },
+   "frames": 588,
+   "medianMs": 10.400000005960464,
+   "meanMs": 10.180102040775779,
+   "p90Ms": 12,
+   "maxMs": 14.900000005960464,
+   "simulatedSeconds": 0,
+   "stopped": null
+  },
+  {
+   "round": 2,
+   "view": "street",
+   "flood": "stepping",
+   "steps": 3572,
+   "loadBefore": {
+    "loadAverage1m5m15m": [
+     3.013671875,
+     3.63037109375,
+     6.27294921875
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-25T08:52:52.219Z"
+   },
+   "frames": 599,
+   "medianMs": 10,
+   "meanMs": 10.01085141903172,
+   "p90Ms": 12.100000023841858,
+   "maxMs": 14.900000005960464,
+   "simulatedSeconds": 997.8953514858258,
+   "stopped": null
+  }
+ ],
+ "memoryAtEnd": {
+  "heap": {
+   "usedJSHeapSize": 1511015445,
+   "totalJSHeapSize": 1529996717,
+   "jsHeapSizeLimit": 4395630592
+  },
+  "giro3d": {
+   "gpuMemory": 55941576,
+   "cpuMemory": 55941576
+  },
+  "giroRenderer": {
+   "geometries": 33606,
+   "textures": 94
+  },
+  "labRenderer": {
+   "attributes": 2,
+   "attributesSize": 15360000,
+   "geometries": 2,
+   "indexAttributes": 1,
+   "indexAttributesSize": 22992024,
+   "indirectStorageAttributes": 0,
+   "indirectStorageAttributesSize": 0,
+   "programs": 16,
+   "programsSize": 77074,
+   "readbackBuffers": 0,
+   "readbackBuffersSize": 0,
+   "renderTargets": 8,
+   "storageAttributes": 0,
+   "storageAttributesSize": 0,
+   "textures": 10,
+   "texturesSize": 57900240,
+   "uniformBuffers": 28,
+   "uniformBuffersSize": 1456,
+   "total": 96330794
+  }
+ },
+ "heapUsageAtEnd": {
+  "usedSize": 414137864,
+  "totalSize": 429998080,
+  "embedderHeapUsedSize": 42067832,
+  "backingStorageSize": 1101653421
+ },
+ "performanceMetricsAtEnd": {
+  "JSHeapUsedSize": 414137864,
+  "JSHeapTotalSize": 429998080
+ },
+ "status": "ready: paiporta-domain in EPSG:25830; 36029 parts, 5816 roads; flood 1200 x 800 cells of 5 m on WebGL 2; three r187; water lab",
+ "loadAtEnd": {
+  "loadAverage1m5m15m": [
+   2.62353515625,
+   3.52685546875,
+   6.205078125
+  ],
+  "logicalCpus": 10,
+  "at": "2026-11-25T08:53:01.255Z"
+ },
+ "blockSeconds": 93.309
+}

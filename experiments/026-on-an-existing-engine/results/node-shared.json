@@ -1,0 +1,154 @@
+{
+ "what": "experiment 026, D-088's measure in Node",
+ "madeBy": {
+  "recordedAt": "2026-11-25T10:21:38.631Z",
+  "node": "24.18.0",
+  "nodePath": "/opt/homebrew/Cellar/node@24/24.18.0/bin/node",
+  "nodePinned": "24.18.0",
+  "v8": "13.6.233.17-node.50",
+  "platform": "darwin arm64",
+  "osRelease": "27.2.0",
+  "cpu": "Apple M4",
+  "commit": "425045550b23e92d29ffd4df4f0a958f1c6b7924",
+  "treeClean": false,
+  "changed": [
+   " M <a file not published>",
+   " M .dependency-cruiser.cjs",
+   " M package-lock.json",
+   " M package.json",
+   " M tools/check_site.py",
+   " M tools/package.py",
+   "?? apps/viewer-giro3d/",
+   "?? data/runs/paiporta-domain/",
+   "?? docs/adr/015-the-turn.md",
+   "?? experiments/026-on-an-existing-engine/",
+   "?? modules/giro3d/",
+   "?? tools/cog.py"
+  ],
+  "changedCount": 12,
+  "options": {}
+ },
+ "results": [
+  {
+   "site": "paiporta-domain",
+   "factor": 5,
+   "cellSize": 5,
+   "cells": 960000,
+   "buildings": {
+    "layer": "buildings",
+    "features": 8972,
+    "statuses": {
+     "read": 8890,
+     "read in its outline": 67,
+     "no cell": 2,
+     "enclosed": 13
+    },
+    "read": 8890,
+    "withASharedCell": {
+     "count": 8238,
+     "percentOfRead": 92.67
+    },
+    "withHalfOrMoreCellsShared": {
+     "count": 6302,
+     "percentOfRead": 70.89
+    },
+    "withEveryCellShared": {
+     "count": 3390,
+     "percentOfRead": 38.13
+    },
+    "meanShareOfCellsShared": 0.6706,
+    "readCells": 55964,
+    "cellsReadByTwoOrMore": 14561,
+    "mostBuildingsReadingOneCell": 7
+   }
+  },
+  {
+   "site": "paiporta-pilot",
+   "factor": 2,
+   "cellSize": 2,
+   "cells": 250000,
+   "buildings": {
+    "layer": "buildings",
+    "features": 1638,
+    "statuses": {
+     "read": 1635,
+     "read in its outline": 2,
+     "enclosed": 1
+    },
+    "read": 1635,
+    "withASharedCell": {
+     "count": 1550,
+     "percentOfRead": 94.8
+    },
+    "withHalfOrMoreCellsShared": {
+     "count": 528,
+     "percentOfRead": 32.29
+    },
+    "withEveryCellShared": {
+     "count": 23,
+     "percentOfRead": 1.41
+    },
+    "meanShareOfCellsShared": 0.3395,
+    "readCells": 23284,
+    "cellsReadByTwoOrMore": 2833,
+    "mostBuildingsReadingOneCell": 4,
+    "largestDepthIn019": {
+     "run": "gpu-webgl2-f2-base",
+     "buildingsWet": 1251,
+     "largestAtACellAnotherBuildingReads": {
+      "count": 416,
+      "percentOfWet": 33.25
+     },
+     "largestOnlyAtSuchCells": {
+      "count": 416,
+      "percentOfWet": 33.25
+     }
+    }
+   }
+  },
+  {
+   "site": "paiporta-pilot",
+   "factor": 1,
+   "cellSize": 1,
+   "cells": 1000000,
+   "buildings": {
+    "layer": "buildings",
+    "features": 1638,
+    "statuses": {
+     "read": 1635,
+     "read in its outline": 2,
+     "enclosed": 1
+    },
+    "read": 1635,
+    "withASharedCell": {
+     "count": 1299,
+     "percentOfRead": 79.45
+    },
+    "withHalfOrMoreCellsShared": {
+     "count": 14,
+     "percentOfRead": 0.86
+    },
+    "withEveryCellShared": {
+     "count": 1,
+     "percentOfRead": 0.06
+    },
+    "meanShareOfCellsShared": 0.1155,
+    "readCells": 54496,
+    "cellsReadByTwoOrMore": 2052,
+    "mostBuildingsReadingOneCell": 3
+   }
+  }
+ ],
+ "areaCheck": {
+  "paiporta-domain/building_parts": {
+   "skipped": 202,
+   "failedTheAreaCheck": 0,
+   "drawnByTheAdapter": 36029
+  },
+  "paiporta-pilot/building_parts": {
+   "skipped": 38,
+   "failedTheAreaCheck": 0,
+   "drawnByTheAdapter": 7099
+  }
+ }
+}

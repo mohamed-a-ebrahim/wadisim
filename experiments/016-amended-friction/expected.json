@@ -1,0 +1,344 @@
+{
+ "what": "experiment 016: the expected values of rung 5 for its second run, with ADR-004 amendment 4 built. Written before the run, from experiment 014's and 015's files and direction's ruling 3; no run of the lab is read",
+ "yardstick": "D-061, with D-063's correction (test 5's peak and end as water levels: the engine's depth plus the engine's bed at the point, against the pair's depth plus Zenodo's bed, the pair's range widened by 0.20 m) and D-064's (the end of a point that is dry in all)",
+ "ruling3": {
+  "rule": "a point that ends with under 1 cm in the engine and in both published runs passes its end as dry in all, and its end is not judged by a level. Every other end is judged by level",
+  "dryUnderM": 0.01,
+  "pointsWhereBothPublishedRunsEndUnder1cm": [
+   6
+  ],
+  "howItIsApplied": "at such a point: the engine's end under 1 cm passes as dry in all; an engine's end of 1 cm or more is judged by its level against the range. At every other point the end is judged by its level, whatever the engine's depth"
+ },
+ "settings": {
+  "theta0": 0.9,
+  "sensitivity": "each test once more with theta0 = 0.95, on the reference; it judges nothing",
+  "test5Bed": "the engine's own: the mean of the 10 m file's cells (D-064, ruling 2)",
+  "test5Source": "the specification's line: the nine cells (ruling 4)",
+  "D": "by the depth rule: the smallest of 1, 2, 5, 10 or 20 m that is at least 1.25 times the largest depth known before the lab runs the test; the cap is D. Test 2: none known, 1 m. Test 4: 0.54 m in Zenodo's `acc`, 1 m. Test 5: 6.14 m in Zenodo's `acc`, 10 m."
+ },
+ "beside": "test 5 once more as the published run was set up, on Zenodo's bed where its results give it with every cell it never wetted closed (experiment 015's all-at-once run). It judges nothing (ruling 2)",
+ "test5": {
+  "points": [
+   {
+    "id": 1,
+    "zenodoBedM": 171.343,
+    "labBedM": 171.32156372070312,
+    "peakLevelM": {
+     "acc": 174.7823,
+     "fv1": 174.8792
+    },
+    "peakLevelPassesInM": [
+     174.5823,
+     175.0792
+    ],
+    "firstWaterSeconds": {
+     "acc": 1602.0,
+     "fv1": 1601.104
+    },
+    "firstWaterPassesInSeconds": [
+     1401.104,
+     1802.0
+    ],
+    "depthAtTheEndM": {
+     "acc": 0.9216,
+     "fv1": 0.8909
+    },
+    "levelAtTheEndM": {
+     "acc": 172.2646,
+     "fv1": 172.23389999999998
+    },
+    "levelAtTheEndPassesInM": [
+     172.0339,
+     172.4646
+    ],
+    "bothPublishedRunsEndUnder1cm": false,
+    "depthsReportedBeside": {
+     "peakDepthM": {
+      "acc": 3.4393,
+      "fv1": 3.5362
+     },
+     "depthAtTheEndM": {
+      "acc": 0.9216,
+      "fv1": 0.8909
+     }
+    }
+   },
+   {
+    "id": 2,
+    "zenodoBedM": 162.658,
+    "labBedM": 162.65611267089844,
+    "peakLevelM": {
+     "acc": 166.08929999999998,
+     "fv1": 166.30339999999998
+    },
+    "peakLevelPassesInM": [
+     165.8893,
+     166.50339999999997
+    ],
+    "firstWaterSeconds": {
+     "acc": 2502.0,
+     "fv1": 2500.692
+    },
+    "firstWaterPassesInSeconds": [
+     2250.6228,
+     2752.2
+    ],
+    "depthAtTheEndM": {
+     "acc": 0.0176,
+     "fv1": 0.0019
+    },
+    "levelAtTheEndM": {
+     "acc": 162.67559999999997,
+     "fv1": 162.6599
+    },
+    "levelAtTheEndPassesInM": [
+     162.4599,
+     162.87559999999996
+    ],
+    "bothPublishedRunsEndUnder1cm": false,
+    "depthsReportedBeside": {
+     "peakDepthM": {
+      "acc": 3.4313,
+      "fv1": 3.6454
+     },
+     "depthAtTheEndM": {
+      "acc": 0.0176,
+      "fv1": 0.0019
+     }
+    }
+   },
+   {
+    "id": 3,
+    "zenodoBedM": 150.378,
+    "labBedM": 150.81167602539062,
+    "peakLevelM": {
+     "acc": 155.91039999999998,
+     "fv1": 156.1112
+    },
+    "peakLevelPassesInM": [
+     155.7104,
+     156.31119999999999
+    ],
+    "firstWaterSeconds": {
+     "acc": 3201.0,
+     "fv1": 3301.418
+    },
+    "firstWaterPassesInSeconds": [
+     2880.9,
+     3631.5598
+    ],
+    "depthAtTheEndM": {
+     "acc": 2.2895,
+     "fv1": 2.2312
+    },
+    "levelAtTheEndM": {
+     "acc": 152.6675,
+     "fv1": 152.6092
+    },
+    "levelAtTheEndPassesInM": [
+     152.4092,
+     152.86749999999998
+    ],
+    "bothPublishedRunsEndUnder1cm": false,
+    "depthsReportedBeside": {
+     "peakDepthM": {
+      "acc": 5.5324,
+      "fv1": 5.7332
+     },
+     "depthAtTheEndM": {
+      "acc": 2.2895,
+      "fv1": 2.2312
+     }
+    }
+   },
+   {
+    "id": 4,
+    "zenodoBedM": 146.45,
+    "labBedM": 146.5947265625,
+    "peakLevelM": {
+     "acc": 152.44719999999998,
+     "fv1": 152.57989999999998
+    },
+    "peakLevelPassesInM": [
+     152.2472,
+     152.77989999999997
+    ],
+    "firstWaterSeconds": {
+     "acc": 5100.0,
+     "fv1": 5301.376
+    },
+    "firstWaterPassesInSeconds": [
+     4590.0,
+     5831.5136
+    ],
+    "depthAtTheEndM": {
+     "acc": 3.8591,
+     "fv1": 3.8102
+    },
+    "levelAtTheEndM": {
+     "acc": 150.3091,
+     "fv1": 150.2602
+    },
+    "levelAtTheEndPassesInM": [
+     150.0602,
+     150.5091
+    ],
+    "bothPublishedRunsEndUnder1cm": false,
+    "depthsReportedBeside": {
+     "peakDepthM": {
+      "acc": 5.9972,
+      "fv1": 6.1299
+     },
+     "depthAtTheEndM": {
+      "acc": 3.8591,
+      "fv1": 3.8102
+     }
+    }
+   },
+   {
+    "id": 5,
+    "zenodoBedM": 144.518,
+    "labBedM": 144.47232055664062,
+    "peakLevelM": {
+     "acc": 148.9022,
+     "fv1": 148.9459
+    },
+    "peakLevelPassesInM": [
+     148.7022,
+     149.14589999999998
+    ],
+    "firstWaterSeconds": {
+     "acc": 10902.0,
+     "fv1": 11402.408
+    },
+    "firstWaterPassesInSeconds": [
+     9811.8,
+     12542.648799999999
+    ],
+    "depthAtTheEndM": {
+     "acc": 4.3842,
+     "fv1": 4.4279
+    },
+    "levelAtTheEndM": {
+     "acc": 148.9022,
+     "fv1": 148.9459
+    },
+    "levelAtTheEndPassesInM": [
+     148.7022,
+     149.14589999999998
+    ],
+    "bothPublishedRunsEndUnder1cm": false,
+    "depthsReportedBeside": {
+     "peakDepthM": {
+      "acc": 4.3842,
+      "fv1": 4.4279
+     },
+     "depthAtTheEndM": {
+      "acc": 4.3842,
+      "fv1": 4.4279
+     }
+    }
+   },
+   {
+    "id": 6,
+    "zenodoBedM": 172.324,
+    "labBedM": 172.2616729736328,
+    "peakLevelM": {
+     "acc": 173.76790000000003,
+     "fv1": 173.7811
+    },
+    "peakLevelPassesInM": [
+     173.56790000000004,
+     173.9811
+    ],
+    "firstWaterSeconds": {
+     "acc": 1800.0,
+     "fv1": 1802.122
+    },
+    "firstWaterPassesInSeconds": [
+     1600.0,
+     2002.122
+    ],
+    "depthAtTheEndM": {
+     "acc": 0.001,
+     "fv1": 0.0
+    },
+    "levelAtTheEndM": {
+     "acc": 172.32500000000002,
+     "fv1": 172.324
+    },
+    "levelAtTheEndPassesInM": [
+     172.12400000000002,
+     172.525
+    ],
+    "bothPublishedRunsEndUnder1cm": true,
+    "depthsReportedBeside": {
+     "peakDepthM": {
+      "acc": 1.4439,
+      "fv1": 1.4571
+     },
+     "depthAtTheEndM": {
+      "acc": 0.001,
+      "fv1": 0.0
+     }
+    }
+   },
+   {
+    "id": 7,
+    "zenodoBedM": 152.648,
+    "labBedM": 152.94088745117188,
+    "peakLevelM": {
+     "acc": 155.7831,
+     "fv1": 155.8699
+    },
+    "peakLevelPassesInM": [
+     155.5831,
+     156.0699
+    ],
+    "firstWaterSeconds": {
+     "acc": 3402.0,
+     "fv1": 3600.485
+    },
+    "firstWaterPassesInSeconds": [
+     3061.8,
+     3960.5335
+    ],
+    "depthAtTheEndM": {
+     "acc": 0.0194,
+     "fv1": 0.0
+    },
+    "levelAtTheEndM": {
+     "acc": 152.6674,
+     "fv1": 152.648
+    },
+    "levelAtTheEndPassesInM": [
+     152.448,
+     152.86739999999998
+    ],
+    "bothPublishedRunsEndUnder1cm": false,
+    "depthsReportedBeside": {
+     "peakDepthM": {
+      "acc": 3.1351,
+      "fv1": 3.2219
+     },
+     "depthAtTheEndM": {
+      "acc": 0.0194,
+      "fv1": 0.0
+     }
+    }
+   }
+  ],
+  "theRunItself": "reaches 30 h, finite and under its cap; if the guard stops it, it is run again at the next D, both are reported and the second is judged"
+ },
+ "carried": {
+  "experiment014": {
+   "file": "experiments/014-benchmark/expected.json",
+   "sha256": "e9b2b9485d0f7a50204f27f6e7d58a0b0fb48fa679d7c261fdd0405a869b1381",
+   "use": "tests 2 and 4, the backends' tolerances and every rule not named above are read from that file as it is"
+  },
+  "experiment015": {
+   "file": "experiments/015-lower-than-its-family/expected-levels.json",
+   "sha256": "a6488dabf2daca4724298857435bbaf2eaf61435e84792080aa6e95dde019c12"
+  }
+ }
+}

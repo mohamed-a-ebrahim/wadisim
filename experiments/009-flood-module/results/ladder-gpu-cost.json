@@ -1,0 +1,98 @@
+{
+ "what": "experiment 009, task E: rungs 1 to 4 on the GPU solver of modules/flood, hidden page; tolerances fixed by direction on 2026-11-14",
+ "startedAt": "2026-11-14T07:41:21.235Z",
+ "options": {
+  "backends": "webgpu,webgl2",
+  "only": "cost",
+  "cost-cells": "1000",
+  "limit": "3",
+  "name": "cost"
+ },
+ "stoppedAtLimit": false,
+ "backends": {
+  "webgpu": {
+   "complete": true,
+   "host": {
+    "renderer": "WebGPURenderer",
+    "backend": "webgpu",
+    "threeRevision": "187",
+    "canvas": {
+     "cssWidth": 64,
+     "cssHeight": 64,
+     "width": 64,
+     "height": 64
+    },
+    "pixelRatio": 1,
+    "antialias": true,
+    "samples": 4,
+    "gpu": "vendor \"apple\", architecture \"metal-3\"",
+    "cameraNear": 0.04525483399593905,
+    "cameraFar": 905.0966799187809
+   },
+   "pageHidden": "hidden",
+   "cost": {
+    "cells": 1000000,
+    "rounds": 4,
+    "stepMs": [
+     0.5155665025335228,
+     0.5192570870456341,
+     0.519648093864948,
+     0.5158357771727113
+    ],
+    "intervalStepMs": [
+     121.29999995231628,
+     1.399999976158142,
+     1.2999999523162842,
+     1.1999999284744263
+    ],
+    "intervalReads": 4,
+    "memoryBytes": 36206644,
+    "hidden": true,
+    "wallSecondsOfCall": 2.521
+   }
+  },
+  "webgl2": {
+   "complete": true,
+   "host": {
+    "renderer": "WebGPURenderer",
+    "backend": "webgl2",
+    "threeRevision": "187",
+    "canvas": {
+     "cssWidth": 64,
+     "cssHeight": 64,
+     "width": 64,
+     "height": 64
+    },
+    "pixelRatio": 1,
+    "antialias": true,
+    "samples": 4,
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)",
+    "cameraNear": 0.04525483399593905,
+    "cameraFar": 905.0966799187809
+   },
+   "pageHidden": "hidden",
+   "cost": {
+    "cells": 1000000,
+    "rounds": 4,
+    "stepMs": [
+     0.6068965517241379,
+     0.564907135851572,
+     0.5470185728483302,
+     0.552297165200391
+    ],
+    "intervalStepMs": [
+     207.10000002384186,
+     5.5,
+     5.399999976158142,
+     5.5
+    ],
+    "intervalReads": 4,
+    "memoryBytes": 36206644,
+    "hidden": true,
+    "wallSecondsOfCall": 2.795
+   }
+  }
+ },
+ "browser": "Chrome/157.0.8103.38",
+ "elapsedSeconds": 7.086
+}

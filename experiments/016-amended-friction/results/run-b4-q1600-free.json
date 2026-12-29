@@ -1,0 +1,163 @@
+{
+ "what": "experiment 011, task B: one run of the flood on the engine's domain of a site, in Node, Float64",
+ "madeBy": {
+  "recordedAt": "2026-11-19T05:08:05.483Z",
+  "node": "24.18.0",
+  "nodePath": "/opt/homebrew/Cellar/node@24/24.18.0/bin/node",
+  "nodePinned": "24.18.0",
+  "v8": "13.6.233.17-node.50",
+  "platform": "darwin arm64",
+  "osRelease": "27.0.0",
+  "cpu": "Apple M4",
+  "commit": "0b8b372c576c61b2f9ac3fda9802ace581343ee5",
+  "treeClean": false,
+  "changed": [
+   " M experiments/014-benchmark/gpu.mjs",
+   "?? experiments/016-amended-friction/node/",
+   "?? experiments/016-amended-friction/results/",
+   "?? experiments/016-amended-friction/vitest.run.config.ts"
+  ],
+  "changedCount": 4,
+  "options": {
+   "name": "b4-q1600-free",
+   "solver": "engine",
+   "site": "paiporta-pilot",
+   "dischargeM3S": 1600,
+   "rampSeconds": 120,
+   "untilSeconds": 1800,
+   "step": "full",
+   "outflow": "critical flow, relaxed",
+   "edgeRelaxPerStep": 0.2,
+   "theta": 0.9,
+   "manning": 0.035,
+   "depthCap": 10,
+   "stabiliserDepth": 10,
+   "inflowColumns": [
+    459,
+    539
+   ]
+  }
+ },
+ "options": {
+  "name": "b4-q1600-free",
+  "solver": "engine",
+  "site": "paiporta-pilot",
+  "dischargeM3S": 1600,
+  "rampSeconds": 120,
+  "untilSeconds": 1800,
+  "step": "full",
+  "outflow": "critical flow, relaxed",
+  "edgeRelaxPerStep": 0.2,
+  "theta": 0.9,
+  "manning": 0.035,
+  "depthCap": 10,
+  "stabiliserDepth": 10,
+  "inflowColumns": [
+   459,
+   539
+  ]
+ },
+ "grid": {
+  "nx": 1000,
+  "ny": 1000,
+  "cellSize": 1
+ },
+ "blockedCells": 406558,
+ "dryDepthM": 0.001,
+ "timeStep": 0.0706746288284613,
+ "steps": 25469,
+ "reachedSeconds": 1800.0121216329228,
+ "limitMinutes": 30,
+ "stoppedAtLimit": false,
+ "failure": null,
+ "wallSeconds": 377.024,
+ "atTheEnd": {
+  "wetCells1cm": 51531,
+  "wetCells10cm": 50141,
+  "wetCellsAgainstABuilding10cm": 141,
+  "deepestM": 6.593389827631826,
+  "deepestAtColRow": [
+   491,
+   49
+  ],
+  "largestChangeOfDepthOverTheLast100SecondsM": 0.017878397602087343
+ },
+ "overTheRun": {
+  "largestDepthM": 6.798682689666748,
+  "cellsThatReached10cm": 50873
+ },
+ "limits": {
+  "facesTheDonorLimitCut": 1765488,
+  "cellsWhoseOutgoingFacesWereScaled": 1849232,
+  "perSimulatedSecond": {
+   "donor": 980.8200615884723,
+   "scaled": 1027.3441927282279
+  },
+  "byTenthsOfTheRun": [
+   {
+    "steps": 2546,
+    "donor": 49192,
+    "scaled": 136474
+   },
+   {
+    "steps": 2547,
+    "donor": 145066,
+    "scaled": 182347
+   },
+   {
+    "steps": 2547,
+    "donor": 180660,
+    "scaled": 189994
+   },
+   {
+    "steps": 2547,
+    "donor": 195598,
+    "scaled": 193573
+   },
+   {
+    "steps": 2547,
+    "donor": 198768,
+    "scaled": 191719
+   },
+   {
+    "steps": 2547,
+    "donor": 198818,
+    "scaled": 191025
+   },
+   {
+    "steps": 2547,
+    "donor": 198666,
+    "scaled": 191025
+   },
+   {
+    "steps": 2547,
+    "donor": 200269,
+    "scaled": 191025
+   },
+   {
+    "steps": 2546,
+    "donor": 199707,
+    "scaled": 190950
+   },
+   {
+    "steps": 2548,
+    "donor": 198744,
+    "scaled": 191100
+   }
+  ]
+ },
+ "volumes": {
+  "inM3": 2784019.39475441,
+  "storedM3": 233769.95875655432,
+  "outM3": 2550249.435997858,
+  "clampedM3": 2.0483384834888959e-16,
+  "balanceLessClampM3": 2.793967519012587e-9
+ },
+ "kept": ".scratch/016/b4-q1600-free-largest.f32, -end-h.f32, -end-qx-ring.f32, -end-qy-ring.f32, and in Float64 with the ring -largest.f64, -end-h.f64, -end-qx.f64, -end-qy.f64 (not committed)",
+ "sha256OfTheFloat64Files": {
+  "largest.f64": "d0450da4838a653602ea0d8a162d6781d5053df47cf28a232185d044957bcf6e",
+  "end-h.f64": "66834bd8ca20d430eb661718a2d168ade5f1fec08280efe394df68254e08656b",
+  "end-qx.f64": "20935506e2838e309d9cec431ac15a8dde45e4c19ac704652124f4a0e916f204",
+  "end-qy.f64": "ab16212f0c615cb21e6b5a479787e5af044b3c533434e4be348a8f4e3fff1107"
+ }
+}

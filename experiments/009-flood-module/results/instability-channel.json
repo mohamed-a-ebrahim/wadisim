@@ -1,0 +1,1995 @@
+{
+ "what": "experiment 009, task B.1: a made-up channel with a chosen depth at its outflow edge",
+ "widthCells": 40,
+ "lengthCells": 80,
+ "rampSeconds": 120,
+ "untilSeconds": 900,
+ "failure": "a depth over twice the cap the time step was computed from",
+ "depthCap": 10,
+ "variants": {
+  "experiment 008: critical, alpha 0.7": {},
+  "critical, alpha 0.6": {
+   "alpha": 0.6
+  },
+  "critical, alpha 0.55": {
+   "alpha": 0.55
+  },
+  "critical-relaxed 0.5, alpha 0.7": {
+   "edgeRule": "critical-relaxed",
+   "edgeRelax": 0.5
+  },
+  "critical-relaxed 0.2, alpha 0.7": {
+   "edgeRule": "critical-relaxed",
+   "edgeRelax": 0.2
+  },
+  "critical-relaxed 0.1, alpha 0.7": {
+   "edgeRule": "critical-relaxed",
+   "edgeRelax": 0.1
+  },
+  "critical-implicit, alpha 0.7": {
+   "edgeRule": "critical-implicit"
+  },
+  "slope 0.005, alpha 0.7": {
+   "edgeRule": "slope",
+   "edgeSlope": 0.005
+  }
+ },
+ "results": {
+  "flat": {
+   "experiment 008: critical, alpha 0.7": [
+    {
+     "targetDepth": 5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 4.99999999648796,
+     "edgeCourant": 0.49497474665674607,
+     "largestDepth": 6.098810875152905,
+     "sawtooth": 0.0007455541928687026
+    },
+    {
+     "targetDepth": 6,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 5.999999997061002,
+     "edgeCourant": 0.5422176683362403,
+     "largestDepth": 7.163788594072717,
+     "sawtooth": 0.000747281731419136
+    },
+    {
+     "targetDepth": 7,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 6.999999997473061,
+     "edgeCourant": 0.5856620184681434,
+     "largestDepth": 8.222748724299947,
+     "sawtooth": 0.0007485391303010402
+    },
+    {
+     "targetDepth": 7.25,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.249999997558606,
+     "edgeCourant": 0.5960285227070695,
+     "largestDepth": 8.486724737833711,
+     "sawtooth": 0.000748802088199163
+    },
+    {
+     "targetDepth": 7.5,
+     "failed": true,
+     "failedAtSeconds": 359.451162221539,
+     "failedRowsFromEdge": 0,
+     "edgeDepth": 7.499810014938096,
+     "edgeCourant": 0.6062101044456176,
+     "largestDepth": 20.17709253480372,
+     "sawtooth": 0.24381542834792125
+    },
+    {
+     "targetDepth": 7.75,
+     "failed": true,
+     "failedAtSeconds": 143.5401711506031,
+     "failedRowsFromEdge": 0,
+     "edgeDepth": 7.766938408041756,
+     "edgeCourant": 0.6169116484506075,
+     "largestDepth": 20.294955238891255,
+     "sawtooth": 0.049761054681069616
+    },
+    {
+     "targetDepth": 8,
+     "failed": true,
+     "failedAtSeconds": 132.0202066515624,
+     "failedRowsFromEdge": 0,
+     "edgeDepth": 8.110324642973534,
+     "edgeCourant": 0.6304013860277459,
+     "largestDepth": 34.513224506601,
+     "sawtooth": 0.06784365464734066
+    },
+    {
+     "targetDepth": 8.5,
+     "failed": true,
+     "failedAtSeconds": 121.27766306963625,
+     "failedRowsFromEdge": 0,
+     "edgeDepth": 8.233137517601024,
+     "edgeCourant": 0.6351564676223097,
+     "largestDepth": 23.704373456351554,
+     "sawtooth": 0.057676984286796795
+    },
+    {
+     "targetDepth": 9,
+     "failed": true,
+     "failedAtSeconds": 112.86738223904995,
+     "failedRowsFromEdge": 0,
+     "edgeDepth": 8.169154032824203,
+     "edgeCourant": 0.6326836078233621,
+     "largestDepth": 34.78061352535893,
+     "sawtooth": 0.0007634368391418178
+    },
+    {
+     "targetDepth": 9.25,
+     "failed": true,
+     "failedAtSeconds": 108.69757913817102,
+     "failedRowsFromEdge": 0,
+     "edgeDepth": 8.205097281906577,
+     "edgeCourant": 0.6340739442789162,
+     "largestDepth": 36.645895355316256,
+     "sawtooth": 0.0008625651626044117
+    },
+    {
+     "targetDepth": 9.5,
+     "failed": true,
+     "failedAtSeconds": 105.0224984390913,
+     "failedRowsFromEdge": 0,
+     "edgeDepth": 8.228531337734397,
+     "edgeCourant": 0.6349787677938415,
+     "largestDepth": 35.69190200354087,
+     "sawtooth": 0.0009087820755837583
+    },
+    {
+     "targetDepth": 9.75,
+     "failed": true,
+     "failedAtSeconds": 101.84214014181076,
+     "failedRowsFromEdge": 0,
+     "edgeDepth": 8.238897104339975,
+     "edgeCourant": 0.6353785943141763,
+     "largestDepth": 21.404211587001818,
+     "sawtooth": 0.0007704297080408651
+    }
+   ],
+   "critical, alpha 0.6": [
+    {
+     "targetDepth": 5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 4.999999996497453,
+     "edgeCourant": 0.424264068563328,
+     "largestDepth": 6.162634118602295,
+     "sawtooth": 0.0007446130762378544
+    },
+    {
+     "targetDepth": 6,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 5.999999997067766,
+     "edgeCourant": 0.46475800143132506,
+     "largestDepth": 7.235375212322973,
+     "sawtooth": 0.0007464756822521679
+    },
+    {
+     "targetDepth": 7,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 6.999999997478135,
+     "edgeCourant": 0.5019960158300192,
+     "largestDepth": 8.301554766541798,
+     "sawtooth": 0.000747832624711009
+    },
+    {
+     "targetDepth": 7.25,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.249999997563359,
+     "edgeCourant": 0.5108815908919413,
+     "largestDepth": 8.56726829080959,
+     "sawtooth": 0.0007481165370366583
+    },
+    {
+     "targetDepth": 7.5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.4999999976430045,
+     "edgeCourant": 0.5196152421890144,
+     "largestDepth": 8.832691852076593,
+     "sawtooth": 0.0007483825774441399
+    },
+    {
+     "targetDepth": 7.75,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.749999997717597,
+     "edgeCourant": 0.5282045057719912,
+     "largestDepth": 9.097845382297479,
+     "sawtooth": 0.0007486324200867145
+    },
+    {
+     "targetDepth": 8,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.9999999977876115,
+     "edgeCourant": 0.5366563145257437,
+     "largestDepth": 9.362746126121955,
+     "sawtooth": 0.0007488675224376351
+    },
+    {
+     "targetDepth": 8.5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 8.499999997915479,
+     "edgeCourant": 0.5531726673697438,
+     "largestDepth": 9.891768410721596,
+     "sawtooth": 0.0007492985227077753
+    },
+    {
+     "targetDepth": 9,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 8.999999998029356,
+     "edgeCourant": 0.569209978767991,
+     "largestDepth": 10.419881167754067,
+     "sawtooth": 0.0007496842485732458
+    },
+    {
+     "targetDepth": 9.25,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 9.249999998081744,
+     "edgeCourant": 0.5770615217903051,
+     "largestDepth": 10.683664564110991,
+     "sawtooth": 0.0007498623474067045
+    },
+    {
+     "targetDepth": 9.5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 9.499999998131422,
+     "edgeCourant": 0.5848076606310242,
+     "largestDepth": 10.94727381334803,
+     "sawtooth": 0.0007500315935367041
+    },
+    {
+     "targetDepth": 9.75,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 9.749999998178584,
+     "edgeCourant": 0.5924525296886064,
+     "largestDepth": 11.210716567325594,
+     "sawtooth": 0.0007501926523456603
+    }
+   ],
+   "critical, alpha 0.55": [
+    {
+     "targetDepth": 5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 4.99999999650314,
+     "edgeCourant": 0.3889087295166052,
+     "largestDepth": 6.202625700441839,
+     "sawtooth": 0.000744046975563073
+    },
+    {
+     "targetDepth": 6,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 5.99999999707182,
+     "edgeCourant": 0.4260281679788586,
+     "largestDepth": 7.280373288959483,
+     "sawtooth": 0.0007459907867435334
+    },
+    {
+     "targetDepth": 7,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 6.999999997481176,
+     "edgeCourant": 0.4601630145109508,
+     "largestDepth": 8.351074458553956,
+     "sawtooth": 0.000747407616500162
+    },
+    {
+     "targetDepth": 7.25,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.249999997566205,
+     "edgeCourant": 0.4683081249843715,
+     "largestDepth": 8.617856782618805,
+     "sawtooth": 0.0007477041383578964
+    },
+    {
+     "targetDepth": 7.5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.499999997645678,
+     "edgeCourant": 0.4763139720066815,
+     "largestDepth": 8.884330430293534,
+     "sawtooth": 0.0007479820216271804
+    },
+    {
+     "targetDepth": 7.75,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.749999997720113,
+     "edgeCourant": 0.48418746362440385,
+     "largestDepth": 9.150516340844938,
+     "sawtooth": 0.0007482430077594415
+    },
+    {
+     "targetDepth": 8,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.999999997789982,
+     "edgeCourant": 0.4919349549820047,
+     "largestDepth": 9.41643194230231,
+     "sawtooth": 0.0007484886167752336
+    },
+    {
+     "targetDepth": 8.5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 8.499999997917595,
+     "edgeCourant": 0.5070749450889949,
+     "largestDepth": 9.94746494597603,
+     "sawtooth": 0.000748938928508025
+    },
+    {
+     "targetDepth": 9,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 8.999999998031253,
+     "edgeCourant": 0.5217758138707135,
+     "largestDepth": 10.477566681360527,
+     "sawtooth": 0.0007493419924511358
+    },
+    {
+     "targetDepth": 9.25,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 9.249999998083549,
+     "edgeCourant": 0.5289730616411646,
+     "largestDepth": 10.742326113686019,
+     "sawtooth": 0.0007495281133547138
+    },
+    {
+     "targetDepth": 9.5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 9.499999998133134,
+     "edgeCourant": 0.5360736889118205,
+     "largestDepth": 11.006899014387699,
+     "sawtooth": 0.0007497049943125944
+    },
+    {
+     "targetDepth": 9.75,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 9.749999998180218,
+     "edgeCourant": 0.5430814855479347,
+     "largestDepth": 11.271293283602596,
+     "sawtooth": 0.0007498733268604951
+    }
+   ],
+   "critical-relaxed 0.5, alpha 0.7": [
+    {
+     "targetDepth": 5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 4.9999999964879605,
+     "edgeCourant": 0.4949747466567461,
+     "largestDepth": 6.100178527688864,
+     "sawtooth": 0.0007455541924201725
+    },
+    {
+     "targetDepth": 6,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 5.9999999970610025,
+     "edgeCourant": 0.5422176683362403,
+     "largestDepth": 7.165458231789488,
+     "sawtooth": 0.0007472817311509061
+    },
+    {
+     "targetDepth": 7,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 6.999999997473061,
+     "edgeCourant": 0.5856620184681434,
+     "largestDepth": 8.22480879438065,
+     "sawtooth": 0.0007485391301038646
+    },
+    {
+     "targetDepth": 7.25,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.249999997558605,
+     "edgeCourant": 0.5960285227070695,
+     "largestDepth": 8.488880520361196,
+     "sawtooth": 0.0007488020885402236
+    },
+    {
+     "targetDepth": 7.5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.499999997638545,
+     "edgeCourant": 0.60621778255367,
+     "largestDepth": 8.75269072456459,
+     "sawtooth": 0.0007490484484327098
+    },
+    {
+     "targetDepth": 7.75,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.749999997713404,
+     "edgeCourant": 0.6162385900671563,
+     "largestDepth": 9.016257723841179,
+     "sawtooth": 0.0007492797748991364
+    },
+    {
+     "targetDepth": 8,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.999999997783658,
+     "edgeCourant": 0.626099033613213,
+     "largestDepth": 9.27959891556933,
+     "sawtooth": 0.0007494974180968228
+    },
+    {
+     "targetDepth": 8.5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 8.499999997911951,
+     "edgeCourant": 0.6453681119312338,
+     "largestDepth": 9.805617738086747,
+     "sawtooth": 0.0007498963292977834
+    },
+    {
+     "targetDepth": 9,
+     "failed": true,
+     "failedAtSeconds": 121.8430601002639,
+     "failedRowsFromEdge": 73,
+     "edgeDepth": 8.729384741835451,
+     "edgeCourant": 0.654018235487312,
+     "largestDepth": 32.59964890888,
+     "sawtooth": 0.0007490220913322077
+    },
+    {
+     "targetDepth": 9.25,
+     "failed": true,
+     "failedAtSeconds": 117.3198838552427,
+     "failedRowsFromEdge": 74,
+     "edgeDepth": 8.78760306887791,
+     "edgeCourant": 0.6561955123094165,
+     "largestDepth": 26.491597643001075,
+     "sawtooth": 0.0007490282363846745
+    },
+    {
+     "targetDepth": 9.5,
+     "failed": true,
+     "failedAtSeconds": 112.79670761022149,
+     "failedRowsFromEdge": 73,
+     "edgeDepth": 8.635708485187404,
+     "edgeCourant": 0.650499589372801,
+     "largestDepth": 30.060770137275792,
+     "sawtooth": 0.000748846020757199
+    },
+    {
+     "targetDepth": 9.75,
+     "failed": true,
+     "failedAtSeconds": 108.4148806228572,
+     "failedRowsFromEdge": 73,
+     "edgeDepth": 8.661427975074776,
+     "edgeCourant": 0.6514675515930659,
+     "largestDepth": 31.05395926660975,
+     "sawtooth": 0.000748825087299565
+    }
+   ],
+   "critical-relaxed 0.2, alpha 0.7": [
+    {
+     "targetDepth": 5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 4.9999999964879605,
+     "edgeCourant": 0.4949747466567461,
+     "largestDepth": 6.104291391683027,
+     "sawtooth": 0.0007455541911012276
+    },
+    {
+     "targetDepth": 6,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 5.999999997061003,
+     "edgeCourant": 0.5422176683362403,
+     "largestDepth": 7.170441120335042,
+     "sawtooth": 0.0007472817300406831
+    },
+    {
+     "targetDepth": 7,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 6.999999997473063,
+     "edgeCourant": 0.5856620184681435,
+     "largestDepth": 8.230982416761304,
+     "sawtooth": 0.0007485391297930022
+    },
+    {
+     "targetDepth": 7.25,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.249999997558606,
+     "edgeCourant": 0.5960285227070695,
+     "largestDepth": 8.495341988309235,
+     "sawtooth": 0.0007488020893999803
+    },
+    {
+     "targetDepth": 7.5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.499999997638547,
+     "edgeCourant": 0.60621778255367,
+     "largestDepth": 8.759439861945335,
+     "sawtooth": 0.0007490484469583336
+    },
+    {
+     "targetDepth": 7.75,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.749999997713402,
+     "edgeCourant": 0.6162385900671563,
+     "largestDepth": 9.023293996035058,
+     "sawtooth": 0.0007492797762020942
+    },
+    {
+     "targetDepth": 8,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.999999997783659,
+     "edgeCourant": 0.626099033613213,
+     "largestDepth": 9.286922584936523,
+     "sawtooth": 0.0007494974165460633
+    },
+    {
+     "targetDepth": 8.5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 8.499999997911953,
+     "edgeCourant": 0.6453681119312339,
+     "largestDepth": 9.813546452828971,
+     "sawtooth": 0.0007498963278145254
+    },
+    {
+     "targetDepth": 9,
+     "failed": true,
+     "failedAtSeconds": 121.63103621377853,
+     "failedRowsFromEdge": 73,
+     "edgeDepth": 8.740416421782346,
+     "edgeCourant": 0.65443135978293,
+     "largestDepth": 21.034878385006042,
+     "sawtooth": 0.0007490393607181289
+    },
+    {
+     "targetDepth": 9.25,
+     "failed": true,
+     "failedAtSeconds": 116.96651071110041,
+     "failedRowsFromEdge": 73,
+     "edgeDepth": 8.799053962785322,
+     "edgeCourant": 0.6566229086595142,
+     "largestDepth": 34.0669047579686,
+     "sawtooth": 0.0007490445872999629
+    },
+    {
+     "targetDepth": 9.5,
+     "failed": true,
+     "failedAtSeconds": 112.16063595076538,
+     "failedRowsFromEdge": 74,
+     "edgeDepth": 8.64765679068347,
+     "edgeCourant": 0.6509494471489241,
+     "largestDepth": 47.9980695364614,
+     "sawtooth": 0.000748865782631114
+    },
+    {
+     "targetDepth": 9.75,
+     "failed": true,
+     "failedAtSeconds": 108.34420599402874,
+     "failedRowsFromEdge": 74,
+     "edgeDepth": 8.673877330863965,
+     "edgeCourant": 0.6519355713660164,
+     "largestDepth": 21.528928970187,
+     "sawtooth": 0.00074884145692522
+    }
+   ],
+   "critical-relaxed 0.1, alpha 0.7": [
+    {
+     "targetDepth": 5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 4.9999999964879605,
+     "edgeCourant": 0.4949747466567461,
+     "largestDepth": 6.111175419897753,
+     "sawtooth": 0.0007455541892387174
+    },
+    {
+     "targetDepth": 6,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 5.9999999970610025,
+     "edgeCourant": 0.5422176683362403,
+     "largestDepth": 7.178471556707192,
+     "sawtooth": 0.0007472817271985122
+    },
+    {
+     "targetDepth": 7,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 6.999999997473061,
+     "edgeCourant": 0.5856620184681434,
+     "largestDepth": 8.241249072395139,
+     "sawtooth": 0.00074853913060835
+    },
+    {
+     "targetDepth": 7.25,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.249999997558608,
+     "edgeCourant": 0.5960285227070696,
+     "largestDepth": 8.506091753453386,
+     "sawtooth": 0.0007488020898458458
+    },
+    {
+     "targetDepth": 7.5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.499999997638544,
+     "edgeCourant": 0.6062177825536699,
+     "largestDepth": 8.770671118670663,
+     "sawtooth": 0.0007490484447139067
+    },
+    {
+     "targetDepth": 7.75,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.749999997713401,
+     "edgeCourant": 0.6162385900671561,
+     "largestDepth": 9.035005331789563,
+     "sawtooth": 0.0007492797782262528
+    },
+    {
+     "targetDepth": 8,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.999999997783659,
+     "edgeCourant": 0.626099033613213,
+     "largestDepth": 9.299114604120346,
+     "sawtooth": 0.0007494974136390553
+    },
+    {
+     "targetDepth": 8.5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 8.499999997911951,
+     "edgeCourant": 0.6453681119312338,
+     "largestDepth": 9.826878736274958,
+     "sawtooth": 0.0007498963253826929
+    },
+    {
+     "targetDepth": 9,
+     "failed": true,
+     "failedAtSeconds": 121.70171084260699,
+     "failedRowsFromEdge": 73,
+     "edgeDepth": 8.758773678252004,
+     "edgeCourant": 0.655118241414745,
+     "largestDepth": 27.2165453794612,
+     "sawtooth": 0.0007490728634582666
+    },
+    {
+     "targetDepth": 9.25,
+     "failed": true,
+     "failedAtSeconds": 116.54246293812967,
+     "failedRowsFromEdge": 73,
+     "edgeDepth": 8.627908032495952,
+     "edgeCourant": 0.6502057317436548,
+     "largestDepth": 24.78299933881227,
+     "sawtooth": 0.0007489103396913777
+    },
+    {
+     "targetDepth": 9.5,
+     "failed": true,
+     "failedAtSeconds": 112.16063595076538,
+     "failedRowsFromEdge": 74,
+     "edgeDepth": 8.667102971130767,
+     "edgeCourant": 0.6516809384855502,
+     "largestDepth": 28.010953690589393,
+     "sawtooth": 0.000748902920394201
+    },
+    {
+     "targetDepth": 9.75,
+     "failed": true,
+     "failedAtSeconds": 107.84948359222955,
+     "failedRowsFromEdge": 74,
+     "edgeDepth": 8.695797121188503,
+     "edgeCourant": 0.6527588060978087,
+     "largestDepth": 21.421688011134478,
+     "sawtooth": 0.0007488612743085099
+    }
+   ],
+   "critical-implicit, alpha 0.7": [
+    {
+     "targetDepth": 5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.732856547574333,
+     "edgeCourant": 0.6155566349501419,
+     "largestDepth": 8.16861437645156,
+     "sawtooth": 0.000754615082508181
+    },
+    {
+     "targetDepth": 6,
+     "failed": true,
+     "failedAtSeconds": 132.93897682633252,
+     "failedRowsFromEdge": 67,
+     "edgeDepth": 9.330221815940524,
+     "edgeCourant": 0.6761515133319496,
+     "largestDepth": 28.908634899355654,
+     "sawtooth": 0.0007548447596796848
+    },
+    {
+     "targetDepth": 7,
+     "failed": true,
+     "failedAtSeconds": 106.86003878863116,
+     "failedRowsFromEdge": 72,
+     "edgeDepth": 9.410282062459883,
+     "edgeCourant": 0.6790462584099364,
+     "largestDepth": 26.03799483845676,
+     "sawtooth": 0.0007546943916523219
+    },
+    {
+     "targetDepth": 7.25,
+     "failed": true,
+     "failedAtSeconds": 102.19551328595304,
+     "failedRowsFromEdge": 72,
+     "edgeDepth": 9.207137672856385,
+     "edgeCourant": 0.6716768166089722,
+     "largestDepth": 37.27571813592765,
+     "sawtooth": 0.000754589687442575
+    },
+    {
+     "targetDepth": 7.5,
+     "failed": true,
+     "failedAtSeconds": 97.74301166976029,
+     "failedRowsFromEdge": 72,
+     "edgeDepth": 9.273121106743279,
+     "edgeCourant": 0.6740793233963052,
+     "largestDepth": 43.81195755583016,
+     "sawtooth": 0.0007545969773303796
+    },
+    {
+     "targetDepth": 7.75,
+     "failed": true,
+     "failedAtSeconds": 93.8559070841952,
+     "failedRowsFromEdge": 72,
+     "edgeDepth": 9.312621110007878,
+     "edgeCourant": 0.675513459814374,
+     "largestDepth": 25.21760333225369,
+     "sawtooth": 0.0007545941927205035
+    },
+    {
+     "targetDepth": 8,
+     "failed": true,
+     "failedAtSeconds": 89.89812786980164,
+     "failedRowsFromEdge": 72,
+     "edgeDepth": 9.32319226897138,
+     "edgeCourant": 0.6758967533429922,
+     "largestDepth": 20.468207104241348,
+     "sawtooth": 0.0007545807206774668
+    },
+    {
+     "targetDepth": 8.5,
+     "failed": true,
+     "failedAtSeconds": 83.3253873887552,
+     "failedRowsFromEdge": 72,
+     "edgeDepth": 9.263894016581315,
+     "edgeCourant": 0.6737438733023732,
+     "largestDepth": 26.93360964757654,
+     "sawtooth": 0.0007545131324757648
+    },
+    {
+     "targetDepth": 9,
+     "failed": true,
+     "failedAtSeconds": 77.53006782482178,
+     "failedRowsFromEdge": 73,
+     "edgeDepth": 9.083659620184338,
+     "edgeCourant": 0.6671576435813595,
+     "largestDepth": 46.425677831009246,
+     "sawtooth": 0.0007544487809205691
+    },
+    {
+     "targetDepth": 9.25,
+     "failed": true,
+     "failedAtSeconds": 75.05645581582581,
+     "failedRowsFromEdge": 73,
+     "edgeDepth": 9.397412419815591,
+     "edgeCourant": 0.6785817626277352,
+     "largestDepth": 30.591900149820262,
+     "sawtooth": 0.0007544629633056132
+    },
+    {
+     "targetDepth": 9.5,
+     "failed": true,
+     "failedAtSeconds": 72.6535184356583,
+     "failedRowsFromEdge": 73,
+     "edgeDepth": 9.2461047467706,
+     "edgeCourant": 0.6730966740311226,
+     "largestDepth": 25.031008775110983,
+     "sawtooth": 0.000754373699276556
+    },
+    {
+     "targetDepth": 9.75,
+     "failed": true,
+     "failedAtSeconds": 70.3919303131477,
+     "failedRowsFromEdge": 73,
+     "edgeDepth": 9.047940329587036,
+     "edgeCourant": 0.6658446336419366,
+     "largestDepth": 49.531917174537405,
+     "sawtooth": 0.0007543716374343035
+    }
+   ],
+   "slope 0.005, alpha 0.7": [
+    {
+     "targetDepth": 5,
+     "failed": true,
+     "failedAtSeconds": 86.7177695725211,
+     "failedRowsFromEdge": 13,
+     "edgeDepth": 9.787465666671583,
+     "edgeCourant": 0.6925213481669049,
+     "largestDepth": 23.885899634449203,
+     "sawtooth": 0.0007560380327440441
+    },
+    {
+     "targetDepth": 6,
+     "failed": true,
+     "failedAtSeconds": 70.81597808611843,
+     "failedRowsFromEdge": 73,
+     "edgeDepth": 9.356340973674376,
+     "edgeCourant": 0.6770972660630409,
+     "largestDepth": 29.222925825469197,
+     "sawtooth": 0.0007556584364802887
+    },
+    {
+     "targetDepth": 7,
+     "failed": true,
+     "failedAtSeconds": 63.04176891498815,
+     "failedRowsFromEdge": 32,
+     "edgeDepth": 9.712791608594642,
+     "edgeCourant": 0.6898744732349048,
+     "largestDepth": 48.49567733201195,
+     "sawtooth": 0.000756156246378481
+    },
+    {
+     "targetDepth": 7.25,
+     "failed": true,
+     "failedAtSeconds": 60.78018079247732,
+     "failedRowsFromEdge": 21,
+     "edgeDepth": 10.148158547431846,
+     "edgeCourant": 0.705166483055002,
+     "largestDepth": 21.34575285600937,
+     "sawtooth": 0.0009831297418241292
+    },
+    {
+     "targetDepth": 7.5,
+     "failed": true,
+     "failedAtSeconds": 58.80129118528034,
+     "failedRowsFromEdge": 15,
+     "edgeDepth": 9.874745626350228,
+     "edgeCourant": 0.695602282695479,
+     "largestDepth": 25.711075052043856,
+     "sawtooth": 0.000756023579519649
+    },
+    {
+     "targetDepth": 7.75,
+     "failed": true,
+     "failedAtSeconds": 57.10510009339722,
+     "failedRowsFromEdge": 11,
+     "edgeDepth": 10.306984657963103,
+     "edgeCourant": 0.7106632453139756,
+     "largestDepth": 27.96119233507413,
+     "sawtooth": 0.005020954144381307
+    },
+    {
+     "targetDepth": 8,
+     "failed": true,
+     "failedAtSeconds": 55.762282145656414,
+     "failedRowsFromEdge": 9,
+     "edgeDepth": 9.817396115878783,
+     "edgeCourant": 0.693579418436029,
+     "largestDepth": 27.40476065427134,
+     "sawtooth": 0.0007561978756616128
+    },
+    {
+     "targetDepth": 8.5,
+     "failed": true,
+     "failedAtSeconds": 53.500694023145584,
+     "failedRowsFromEdge": 6,
+     "edgeDepth": 10.693611392430293,
+     "edgeCourant": 0.7238694345177756,
+     "largestDepth": 30.33746194484126,
+     "sawtooth": 0.011769772767323161
+    },
+    {
+     "targetDepth": 9,
+     "failed": true,
+     "failedAtSeconds": 50.603034241178584,
+     "failedRowsFromEdge": 72,
+     "edgeDepth": 10.299391823672174,
+     "edgeCourant": 0.7104014353588655,
+     "largestDepth": 38.40519530913507,
+     "sawtooth": 0.000756484862238338
+    },
+    {
+     "targetDepth": 9.25,
+     "failed": true,
+     "failedAtSeconds": 49.189541664609315,
+     "failedRowsFromEdge": 73,
+     "edgeDepth": 8.006720554302696,
+     "edgeCourant": 0.6263619617767606,
+     "largestDepth": 35.398733814576815,
+     "sawtooth": 0.0007572592025191227
+    },
+    {
+     "targetDepth": 9.5,
+     "failed": true,
+     "failedAtSeconds": 47.70537445921158,
+     "failedRowsFromEdge": 72,
+     "edgeDepth": 8.253346109329282,
+     "edgeCourant": 0.6359354993685561,
+     "largestDepth": 26.990437065342746,
+     "sawtooth": 0.000756407385287261
+    },
+    {
+     "targetDepth": 9.75,
+     "failed": true,
+     "failedAtSeconds": 46.503905769127705,
+     "failedRowsFromEdge": 73,
+     "edgeDepth": 8.500267551661665,
+     "edgeCourant": 0.6453782689488556,
+     "largestDepth": 44.29445699383564,
+     "sawtooth": 0.0007563648886925733
+    }
+   ]
+  },
+  "sloped": {
+   "experiment 008: critical, alpha 0.7": [
+    {
+     "targetDepth": 5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 4.999999996498316,
+     "edgeCourant": 0.4949747466572587,
+     "largestDepth": 5.668663950446392,
+     "sawtooth": 0.0007458122108454646
+    },
+    {
+     "targetDepth": 6,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 5.99999999706788,
+     "edgeCourant": 0.542217668336551,
+     "largestDepth": 6.745343592141826,
+     "sawtooth": 0.0007474849141262396
+    },
+    {
+     "targetDepth": 7,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 6.999999997477924,
+     "edgeCourant": 0.5856620184683469,
+     "largestDepth": 7.815254209791394,
+     "sawtooth": 0.0007487040427154312
+    },
+    {
+     "targetDepth": 7.25,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.249999997563094,
+     "edgeCourant": 0.5960285227072539,
+     "largestDepth": 8.081849597999078,
+     "sawtooth": 0.0007489592515517174
+    },
+    {
+     "targetDepth": 7.5,
+     "failed": true,
+     "failedAtSeconds": 378.957359778189,
+     "failedRowsFromEdge": 0,
+     "edgeDepth": 7.49726767892562,
+     "edgeCourant": 0.6061073471484695,
+     "largestDepth": 33.82528283455411,
+     "sawtooth": 1.016630718645632
+    },
+    {
+     "targetDepth": 7.75,
+     "failed": true,
+     "failedAtSeconds": 142.8334248623184,
+     "failedRowsFromEdge": 0,
+     "edgeDepth": 7.767053112464943,
+     "edgeCourant": 0.6169162037998208,
+     "largestDepth": 32.41312361871517,
+     "sawtooth": 0.17116654268628206
+    },
+    {
+     "targetDepth": 8,
+     "failed": true,
+     "failedAtSeconds": 131.73750813624852,
+     "failedRowsFromEdge": 0,
+     "edgeDepth": 8.115400737412198,
+     "edgeCourant": 0.6305986331520214,
+     "largestDepth": 29.189350643598857,
+     "sawtooth": 0.15969241339580975
+    },
+    {
+     "targetDepth": 8.5,
+     "failed": true,
+     "failedAtSeconds": 121.41901232729316,
+     "failedRowsFromEdge": 0,
+     "edgeDepth": 8.233996962680541,
+     "edgeCourant": 0.635189618280515,
+     "largestDepth": 22.015791990080693,
+     "sawtooth": 0.031925619072772804
+    },
+    {
+     "targetDepth": 9,
+     "failed": true,
+     "failedAtSeconds": 113.4327792696776,
+     "failedRowsFromEdge": 0,
+     "edgeDepth": 8.354109423981049,
+     "edgeCourant": 0.6398057218992899,
+     "largestDepth": 32.57743249691111,
+     "sawtooth": 1.8300189573693615
+    },
+    {
+     "targetDepth": 9.25,
+     "failed": true,
+     "failedAtSeconds": 108.76825376699948,
+     "failedRowsFromEdge": 0,
+     "edgeDepth": 8.206099418832919,
+     "edgeCourant": 0.634112664692019,
+     "largestDepth": 31.727046778162023,
+     "sawtooth": 0.000830844815643772
+    },
+    {
+     "targetDepth": 9.5,
+     "failed": true,
+     "failedAtSeconds": 104.88114918143438,
+     "failedRowsFromEdge": 0,
+     "edgeDepth": 8.229462212938595,
+     "edgeCourant": 0.6350146836365211,
+     "largestDepth": 27.95064842182086,
+     "sawtooth": 0.0009360655018095798
+    },
+    {
+     "targetDepth": 9.75,
+     "failed": true,
+     "failedAtSeconds": 101.41809236884002,
+     "failedRowsFromEdge": 0,
+     "edgeDepth": 8.239746882008982,
+     "edgeCourant": 0.6354113606306075,
+     "largestDepth": 31.936270906520548,
+     "sawtooth": 0.000926626218234361
+    }
+   ],
+   "critical, alpha 0.6": [
+    {
+     "targetDepth": 5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 4.999999996508161,
+     "edgeCourant": 0.42426406856378235,
+     "largestDepth": 5.736487864693288,
+     "sawtooth": 0.0007448474074980282
+    },
+    {
+     "targetDepth": 6,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 5.999999997074868,
+     "edgeCourant": 0.4647580014316001,
+     "largestDepth": 6.820651889845131,
+     "sawtooth": 0.0007466598049656881
+    },
+    {
+     "targetDepth": 7,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 6.999999997483153,
+     "edgeCourant": 0.501996015830199,
+     "largestDepth": 7.897572857580681,
+     "sawtooth": 0.0007479819930304998
+    },
+    {
+     "targetDepth": 7.25,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.249999997567992,
+     "edgeCourant": 0.5108815908921046,
+     "largestDepth": 8.165849115571515,
+     "sawtooth": 0.0007482589023224406
+    },
+    {
+     "targetDepth": 7.5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.499999997647292,
+     "edgeCourant": 0.519615242189163,
+     "largestDepth": 8.433788654138823,
+     "sawtooth": 0.00074851847146995
+    },
+    {
+     "targetDepth": 7.75,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.749999997721583,
+     "edgeCourant": 0.528204505772127,
+     "largestDepth": 8.701408900395277,
+     "sawtooth": 0.0007487623002617738
+    },
+    {
+     "targetDepth": 8,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.999999997791319,
+     "edgeCourant": 0.5366563145258681,
+     "largestDepth": 8.968730155471853,
+     "sawtooth": 0.0007489918475309665
+    },
+    {
+     "targetDepth": 8.5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 8.49999999791871,
+     "edgeCourant": 0.5531726673698489,
+     "largestDepth": 9.502506097034201,
+     "sawtooth": 0.0007494128609515371
+    },
+    {
+     "targetDepth": 9,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 8.999999998032198,
+     "edgeCourant": 0.5692099787680809,
+     "largestDepth": 10.0351688554756,
+     "sawtooth": 0.0007497899103778849
+    },
+    {
+     "targetDepth": 9.25,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 9.249999998084425,
+     "edgeCourant": 0.5770615217903887,
+     "largestDepth": 10.301163921772062,
+     "sawtooth": 0.0007499640840844535
+    },
+    {
+     "targetDepth": 9.5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 9.49999999813394,
+     "edgeCourant": 0.5848076606311017,
+     "largestDepth": 10.566942784251,
+     "sawtooth": 0.0007501296536354118
+    },
+    {
+     "targetDepth": 9.75,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 9.74999999818096,
+     "edgeCourant": 0.5924525296886786,
+     "largestDepth": 10.832512522166542,
+     "sawtooth": 0.0007502872665359206
+    }
+   ],
+   "critical, alpha 0.55": [
+    {
+     "targetDepth": 5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 4.999999996514061,
+     "edgeCourant": 0.3889087295170299,
+     "largestDepth": 5.778931409479995,
+     "sawtooth": 0.0007442656621758914
+    },
+    {
+     "targetDepth": 6,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 5.9999999970790565,
+     "edgeCourant": 0.4260281679791155,
+     "largestDepth": 6.86794020748356,
+     "sawtooth": 0.0007461626808753508
+    },
+    {
+     "targetDepth": 7,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 6.9999999974862845,
+     "edgeCourant": 0.4601630145111188,
+     "largestDepth": 7.949198187665945,
+     "sawtooth": 0.0007475472451545784
+    },
+    {
+     "targetDepth": 7.25,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.249999997570923,
+     "edgeCourant": 0.4683081249845239,
+     "largestDepth": 8.218510105162238,
+     "sawtooth": 0.0007478372814695433
+    },
+    {
+     "targetDepth": 7.5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.499999997650046,
+     "edgeCourant": 0.47631397200682024,
+     "largestDepth": 8.48746771783811,
+     "sawtooth": 0.0007481091764436343
+    },
+    {
+     "targetDepth": 7.75,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.749999997724172,
+     "edgeCourant": 0.48418746362453063,
+     "largestDepth": 8.756089532568698,
+     "sawtooth": 0.0007483646001338329
+    },
+    {
+     "targetDepth": 8,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.9999999977937595,
+     "edgeCourant": 0.49193495498212086,
+     "largestDepth": 9.024396133375035,
+     "sawtooth": 0.0007486050757812279
+    },
+    {
+     "targetDepth": 8.5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 8.499999997920886,
+     "edgeCourant": 0.5070749450890931,
+     "largestDepth": 9.56015729614575,
+     "sawtooth": 0.0007490461694263928
+    },
+    {
+     "targetDepth": 9,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 8.999999998034149,
+     "edgeCourant": 0.5217758138707973,
+     "largestDepth": 10.094754360380216,
+     "sawtooth": 0.0007494412373070247
+    },
+    {
+     "targetDepth": 9.25,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 9.249999998086274,
+     "edgeCourant": 0.5289730616412426,
+     "largestDepth": 10.361700009000439,
+     "sawtooth": 0.0007496237458326505
+    },
+    {
+     "targetDepth": 9.5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 9.4999999981357,
+     "edgeCourant": 0.5360736889118929,
+     "largestDepth": 10.628417882998363,
+     "sawtooth": 0.0007497972429160171
+    },
+    {
+     "targetDepth": 9.75,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 9.749999998182641,
+     "edgeCourant": 0.5430814855480022,
+     "largestDepth": 10.89491542397727,
+     "sawtooth": 0.0007499624080580247
+    }
+   ],
+   "critical-relaxed 0.5, alpha 0.7": [
+    {
+     "targetDepth": 5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 4.999999996498316,
+     "edgeCourant": 0.4949747466572587,
+     "largestDepth": 5.669899911350404,
+     "sawtooth": 0.0007458122113996879
+    },
+    {
+     "targetDepth": 6,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 5.999999997067878,
+     "edgeCourant": 0.5422176683365509,
+     "largestDepth": 6.746922594362733,
+     "sawtooth": 0.0007474849135418182
+    },
+    {
+     "targetDepth": 7,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 6.999999997477923,
+     "edgeCourant": 0.5856620184683469,
+     "largestDepth": 7.817246065674948,
+     "sawtooth": 0.0007487040423974634
+    },
+    {
+     "targetDepth": 7.25,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.249999997563094,
+     "edgeCourant": 0.5960285227072539,
+     "largestDepth": 8.083939924733269,
+     "sawtooth": 0.000748959252112158
+    },
+    {
+     "targetDepth": 7.5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.499999997642702,
+     "edgeCourant": 0.6062177825538378,
+     "largestDepth": 8.350322656811802,
+     "sawtooth": 0.0007491984391165829
+    },
+    {
+     "targetDepth": 7.75,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.749999997717265,
+     "edgeCourant": 0.6162385900673097,
+     "largestDepth": 8.616410600274843,
+     "sawtooth": 0.0007494230913218658
+    },
+    {
+     "targetDepth": 8,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.9999999977872545,
+     "edgeCourant": 0.6260990336133537,
+     "largestDepth": 8.882223803299922,
+     "sawtooth": 0.0007496345603961174
+    },
+    {
+     "targetDepth": 8.5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 8.499999997915086,
+     "edgeCourant": 0.6453681119313528,
+     "largestDepth": 9.4130726624481,
+     "sawtooth": 0.0007500223462759692
+    },
+    {
+     "targetDepth": 9,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 8.999999998028946,
+     "edgeCourant": 0.664078308562641,
+     "largestDepth": 9.94287561232707,
+     "sawtooth": 0.0007503695678057198
+    },
+    {
+     "targetDepth": 9.25,
+     "failed": true,
+     "failedAtSeconds": 125.09409302637289,
+     "failedRowsFromEdge": 68,
+     "edgeDepth": 9.162649561223859,
+     "edgeCourant": 0.6700521087945093,
+     "largestDepth": 44.940650250026295,
+     "sawtooth": 0.000749560821081019
+    },
+    {
+     "targetDepth": 9.5,
+     "failed": true,
+     "failedAtSeconds": 119.65214660658175,
+     "failedRowsFromEdge": 73,
+     "edgeDepth": 9.02988655911442,
+     "edgeCourant": 0.6651800067625353,
+     "largestDepth": 61.08422301396441,
+     "sawtooth": 0.0007494064539432799
+    },
+    {
+     "targetDepth": 9.75,
+     "failed": true,
+     "failedAtSeconds": 114.77559721741827,
+     "failedRowsFromEdge": 72,
+     "edgeDepth": 9.07094999278662,
+     "edgeCourant": 0.6666907451334122,
+     "largestDepth": 21.932144878114745,
+     "sawtooth": 0.0007494014195277288
+    }
+   ],
+   "critical-relaxed 0.2, alpha 0.7": [
+    {
+     "targetDepth": 5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 4.999999996498312,
+     "edgeCourant": 0.49497474665725855,
+     "largestDepth": 5.673615738302875,
+     "sawtooth": 0.0007458122131627221
+    },
+    {
+     "targetDepth": 6,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 5.99999999706788,
+     "edgeCourant": 0.542217668336551,
+     "largestDepth": 6.751578911738868,
+     "sawtooth": 0.000747484911708618
+    },
+    {
+     "targetDepth": 7,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 6.999999997477923,
+     "edgeCourant": 0.5856620184683469,
+     "largestDepth": 7.823214445645353,
+     "sawtooth": 0.0007487040415927737
+    },
+    {
+     "targetDepth": 7.25,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.249999997563092,
+     "edgeCourant": 0.5960285227072539,
+     "largestDepth": 8.090205098069456,
+     "sawtooth": 0.0007489592539089429
+    },
+    {
+     "targetDepth": 7.5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.499999997642703,
+     "edgeCourant": 0.606217782553838,
+     "largestDepth": 8.35688230201474,
+     "sawtooth": 0.000749198437623555
+    },
+    {
+     "targetDepth": 7.75,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.749999997717266,
+     "edgeCourant": 0.6162385900673097,
+     "largestDepth": 8.62326383412062,
+     "sawtooth": 0.0007494230922473477
+    },
+    {
+     "targetDepth": 8,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.9999999977872545,
+     "edgeCourant": 0.6260990336133537,
+     "largestDepth": 8.889369805203879,
+     "sawtooth": 0.0007496345599591336
+    },
+    {
+     "targetDepth": 8.5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 8.499999997915085,
+     "edgeCourant": 0.6453681119313528,
+     "largestDepth": 9.420809302087289,
+     "sawtooth": 0.0007500223463114963
+    },
+    {
+     "targetDepth": 9,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 8.999999998028942,
+     "edgeCourant": 0.6640783085626408,
+     "largestDepth": 9.951324356799937,
+     "sawtooth": 0.0007503695675215027
+    },
+    {
+     "targetDepth": 9.25,
+     "failed": true,
+     "failedAtSeconds": 124.95274376871598,
+     "failedRowsFromEdge": 68,
+     "edgeDepth": 9.173879390885492,
+     "edgeCourant": 0.6704625941492851,
+     "largestDepth": 29.353950009225226,
+     "sawtooth": 0.0007495772448606886
+    },
+    {
+     "targetDepth": 9.5,
+     "failed": true,
+     "failedAtSeconds": 119.36944809126793,
+     "failedRowsFromEdge": 72,
+     "edgeDepth": 9.041653302597268,
+     "edgeCourant": 0.6656132599545069,
+     "largestDepth": 23.51243120300243,
+     "sawtooth": 0.0007494208812488523
+    },
+    {
+     "targetDepth": 9.75,
+     "failed": true,
+     "failedAtSeconds": 114.63424795976135,
+     "failedRowsFromEdge": 73,
+     "edgeDepth": 9.08314322351825,
+     "edgeCourant": 0.667138679700401,
+     "largestDepth": 25.10096279635147,
+     "sawtooth": 0.0007494185271017528
+    }
+   ],
+   "critical-relaxed 0.1, alpha 0.7": [
+    {
+     "targetDepth": 5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 4.999999996498311,
+     "edgeCourant": 0.4949747466572585,
+     "largestDepth": 5.679829548552014,
+     "sawtooth": 0.0007458122165351355
+    },
+    {
+     "targetDepth": 6,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 5.999999997067882,
+     "edgeCourant": 0.5422176683365512,
+     "largestDepth": 6.758827924840093,
+     "sawtooth": 0.0007474849083752844
+    },
+    {
+     "targetDepth": 7,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 6.999999997477924,
+     "edgeCourant": 0.5856620184683469,
+     "largestDepth": 7.833138320295246,
+     "sawtooth": 0.0007487040409746015
+    },
+    {
+     "targetDepth": 7.25,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.249999997563092,
+     "edgeCourant": 0.5960285227072539,
+     "largestDepth": 8.10062913726198,
+     "sawtooth": 0.0007489592571960912
+    },
+    {
+     "targetDepth": 7.5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.4999999976427105,
+     "edgeCourant": 0.6062177825538382,
+     "largestDepth": 8.367800910890287,
+     "sawtooth": 0.0007491984343577229
+    },
+    {
+     "targetDepth": 7.75,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.749999997717266,
+     "edgeCourant": 0.6162385900673097,
+     "largestDepth": 8.634674422122757,
+     "sawtooth": 0.0007494230952014291
+    },
+    {
+     "targetDepth": 8,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.999999997787254,
+     "edgeCourant": 0.6260990336133537,
+     "largestDepth": 8.901270397038223,
+     "sawtooth": 0.0007496345578781316
+    },
+    {
+     "targetDepth": 8.5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 8.499999997915088,
+     "edgeCourant": 0.6453681119313529,
+     "largestDepth": 9.433686143704856,
+     "sawtooth": 0.0007500223450094268
+    },
+    {
+     "targetDepth": 9,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 8.999999998028946,
+     "edgeCourant": 0.664078308562641,
+     "largestDepth": 9.964770376047188,
+     "sawtooth": 0.0007503695656492226
+    },
+    {
+     "targetDepth": 9.25,
+     "failed": true,
+     "failedAtSeconds": 124.31667210925987,
+     "failedRowsFromEdge": 69,
+     "edgeDepth": 9.19256096889242,
+     "edgeCourant": 0.6711449079563433,
+     "largestDepth": 38.15574021965943,
+     "sawtooth": 0.0007496061251401898
+    },
+    {
+     "targetDepth": 9.5,
+     "failed": true,
+     "failedAtSeconds": 119.01607494712565,
+     "failedRowsFromEdge": 72,
+     "edgeDepth": 9.061230135127847,
+     "edgeCourant": 0.6663334575280341,
+     "largestDepth": 44.58463630300986,
+     "sawtooth": 0.0007494505240419613
+    },
+    {
+     "targetDepth": 9.75,
+     "failed": true,
+     "failedAtSeconds": 114.5635733309329,
+     "failedRowsFromEdge": 73,
+     "edgeDepth": 9.10341808308596,
+     "edgeCourant": 0.6678828385811482,
+     "largestDepth": 21.44214925044472,
+     "sawtooth": 0.0007494451681218095
+    }
+   ],
+   "critical-implicit, alpha 0.7": [
+    {
+     "targetDepth": 5,
+     "failed": false,
+     "failedAtSeconds": null,
+     "failedRowsFromEdge": null,
+     "edgeDepth": 7.732856547574853,
+     "edgeCourant": 0.6155566349501626,
+     "largestDepth": 7.733346916654768,
+     "sawtooth": 0.0007546373297850906
+    },
+    {
+     "targetDepth": 6,
+     "failed": true,
+     "failedAtSeconds": 143.18679800646075,
+     "failedRowsFromEdge": 7,
+     "edgeDepth": 9.489374422888828,
+     "edgeCourant": 0.6818939409626341,
+     "largestDepth": 29.33169653641507,
+     "sawtooth": 0.0018682361233217648
+    },
+    {
+     "targetDepth": 7,
+     "failed": true,
+     "failedAtSeconds": 112.23131057959384,
+     "failedRowsFromEdge": 49,
+     "edgeDepth": 9.705142143580058,
+     "edgeCourant": 0.6896027588658725,
+     "largestDepth": 59.178129549388245,
+     "sawtooth": 0.0007549625493066259
+    },
+    {
+     "targetDepth": 7.25,
+     "failed": true,
+     "failedAtSeconds": 107.00138804628807,
+     "failedRowsFromEdge": 66,
+     "edgeDepth": 9.827504238586505,
+     "edgeCourant": 0.693936385910653,
+     "largestDepth": 40.92929987540272,
+     "sawtooth": 0.0007603712780372973
+    },
+    {
+     "targetDepth": 7.5,
+     "failed": true,
+     "failedAtSeconds": 102.47821180126687,
+     "failedRowsFromEdge": 68,
+     "edgeDepth": 9.602288110203808,
+     "edgeCourant": 0.6859388583539983,
+     "largestDepth": 22.754909909044237,
+     "sawtooth": 0.0007547571704193956
+    },
+    {
+     "targetDepth": 7.75,
+     "failed": true,
+     "failedAtSeconds": 98.09638481390257,
+     "failedRowsFromEdge": 69,
+     "edgeDepth": 9.658601200049059,
+     "edgeCourant": 0.6879472790864164,
+     "largestDepth": 52.98481233931782,
+     "sawtooth": 0.0007547647847960803
+    },
+    {
+     "targetDepth": 8,
+     "failed": true,
+     "failedAtSeconds": 94.13860559950902,
+     "failedRowsFromEdge": 68,
+     "edgeDepth": 9.688188550393527,
+     "edgeCourant": 0.6890001734174548,
+     "largestDepth": 40.365167397358476,
+     "sawtooth": 0.0007547627109989463
+    },
+    {
+     "targetDepth": 8.5,
+     "failed": true,
+     "failedAtSeconds": 87.2124919743203,
+     "failedRowsFromEdge": 68,
+     "edgeDepth": 9.662271086961779,
+     "edgeCourant": 0.6880779630689585,
+     "largestDepth": 22.53300415438828,
+     "sawtooth": 0.0007547242643592966
+    },
+    {
+     "targetDepth": 9,
+     "failed": true,
+     "failedAtSeconds": 81.13447389507306,
+     "failedRowsFromEdge": 68,
+     "edgeDepth": 9.522229083228922,
+     "edgeCourant": 0.683073367273397,
+     "largestDepth": 31.450701651997186,
+     "sawtooth": 0.0007546372085798225
+    },
+    {
+     "targetDepth": 9.25,
+     "failed": true,
+     "failedAtSeconds": 78.3074887419348,
+     "failedRowsFromEdge": 71,
+     "edgeDepth": 9.850488072381152,
+     "edgeCourant": 0.6947473753434958,
+     "largestDepth": 21.768937918129605,
+     "sawtooth": 0.0007542310063612945
+    },
+    {
+     "targetDepth": 9.5,
+     "failed": true,
+     "failedAtSeconds": 75.76320210411038,
+     "failedRowsFromEdge": 70,
+     "edgeDepth": 9.72103512265895,
+     "edgeCourant": 0.6901671688875736,
+     "largestDepth": 34.85938199464189,
+     "sawtooth": 0.0007547096917406293
+    },
+    {
+     "targetDepth": 9.75,
+     "failed": true,
+     "failedAtSeconds": 73.50161398159977,
+     "failedRowsFromEdge": 71,
+     "edgeDepth": 9.557982863638644,
+     "edgeCourant": 0.6843545574614766,
+     "largestDepth": 64.06822919499896,
+     "sawtooth": 0.0007546109756564334
+    }
+   ],
+   "slope 0.005, alpha 0.7": [
+    {
+     "targetDepth": 5,
+     "failed": true,
+     "failedAtSeconds": 86.5764203148642,
+     "failedRowsFromEdge": 9,
+     "edgeDepth": 9.820056846463887,
+     "edgeCourant": 0.6936733997182899,
+     "largestDepth": 26.172200773840682,
+     "sawtooth": 0.0007584382105427778
+    },
+    {
+     "targetDepth": 6,
+     "failed": true,
+     "failedAtSeconds": 72.08812140503065,
+     "failedRowsFromEdge": 69,
+     "edgeDepth": 9.430151135786609,
+     "edgeCourant": 0.6797627568891544,
+     "largestDepth": 23.45641949591221,
+     "sawtooth": 0.0007557686417012377
+    },
+    {
+     "targetDepth": 7,
+     "failed": true,
+     "failedAtSeconds": 62.68839577084583,
+     "failedRowsFromEdge": 10,
+     "edgeDepth": 9.842222498089248,
+     "edgeCourant": 0.694455831861446,
+     "largestDepth": 22.467397215278268,
+     "sawtooth": 0.0007559592943078286
+    },
+    {
+     "targetDepth": 7.25,
+     "failed": true,
+     "failedAtSeconds": 60.35613301950654,
+     "failedRowsFromEdge": 9,
+     "edgeDepth": 10.270583619294326,
+     "edgeCourant": 0.7094072154590916,
+     "largestDepth": 28.42962076101937,
+     "sawtooth": 0.07288330686471234
+    },
+    {
+     "targetDepth": 7.5,
+     "failed": true,
+     "failedAtSeconds": 58.37724341230956,
+     "failedRowsFromEdge": 8,
+     "edgeDepth": 10.027181595156085,
+     "edgeCourant": 0.7009507102233709,
+     "largestDepth": 50.704419050193415,
+     "sawtooth": 0.0007552410869031689
+    },
+    {
+     "targetDepth": 7.75,
+     "failed": true,
+     "failedAtSeconds": 56.68105232042644,
+     "failedRowsFromEdge": 8,
+     "edgeDepth": 10.452983202224779,
+     "edgeCourant": 0.7156788224539091,
+     "largestDepth": 47.123557432356456,
+     "sawtooth": 0.37348264164896605
+    },
+    {
+     "targetDepth": 8,
+     "failed": true,
+     "failedAtSeconds": 55.19688511502871,
+     "failedRowsFromEdge": 7,
+     "edgeDepth": 10.005679130883403,
+     "edgeCourant": 0.7001987413679681,
+     "largestDepth": 31.068941685720088,
+     "sawtooth": 0.0007565214238418605
+    },
+    {
+     "targetDepth": 8.5,
+     "failed": true,
+     "failedAtSeconds": 53.14732087900327,
+     "failedRowsFromEdge": 6,
+     "edgeDepth": 10.860356138459869,
+     "edgeCourant": 0.7294912273526896,
+     "largestDepth": 35.20163411559816,
+     "sawtooth": 0.4461888879376268
+    },
+    {
+     "targetDepth": 9,
+     "failed": true,
+     "failedAtSeconds": 51.30978052946322,
+     "failedRowsFromEdge": 5,
+     "edgeDepth": 10.526098086461296,
+     "edgeCourant": 0.7181774197484933,
+     "largestDepth": 23.700393748993296,
+     "sawtooth": 0.0007563998464732435
+    },
+    {
+     "targetDepth": 9.25,
+     "failed": true,
+     "failedAtSeconds": 50.24966109703627,
+     "failedRowsFromEdge": 70,
+     "edgeDepth": 10.973527297221755,
+     "edgeCourant": 0.733282235952751,
+     "largestDepth": 21.069031721767477,
+     "sawtooth": 0.0007666270836139688
+    },
+    {
+     "targetDepth": 9.5,
+     "failed": true,
+     "failedAtSeconds": 48.836168520467,
+     "failedRowsFromEdge": 70,
+     "edgeDepth": 8.362412063142227,
+     "edgeCourant": 0.6401235748618925,
+     "largestDepth": 49.79406771329049,
+     "sawtooth": 0.000756528378598631
+    },
+    {
+     "targetDepth": 9.75,
+     "failed": true,
+     "failedAtSeconds": 47.2813266862408,
+     "failedRowsFromEdge": 71,
+     "edgeDepth": 8.605934679020972,
+     "edgeCourant": 0.6493772395703652,
+     "largestDepth": 22.377862152366824,
+     "sawtooth": 0.0007563321057677541
+    }
+   ]
+  }
+ }
+}

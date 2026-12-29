@@ -1,0 +1,291 @@
+{
+ "rehearsal": false,
+ "problems": [],
+ "outOfRule": [],
+ "block1": {
+  "startedUnderLoad": {
+   "under": 2,
+   "started": true,
+   "waitedSeconds": 30.006,
+   "loadAtStart1m": 1.97607421875
+  },
+  "stoppedAtLimit": false,
+  "stoppedBecause": null,
+  "error": null,
+  "elapsedSeconds": 291.41,
+  "cases": {
+   "p": {
+    "rounds": [
+     {
+      "round": 1,
+      "medianMs": 11.899999991059303,
+      "meanMs": 11.90535714285123,
+      "frames": 504,
+      "timesRealTime": 89.22225778291981,
+      "loadBefore1m": 1.97607421875,
+      "underLoad": false,
+      "over": false,
+      "pageVisibility": "visible"
+     },
+     {
+      "round": 2,
+      "medianMs": 12.5,
+      "meanMs": 13.38485523384637,
+      "frames": 449,
+      "timesRealTime": 79.73210147697166,
+      "loadBefore1m": 2.80322265625,
+      "underLoad": false,
+      "over": false,
+      "pageVisibility": "visible"
+     }
+    ],
+    "overTheLine": "no"
+   },
+   "l": {
+    "rounds": [
+     {
+      "round": 1,
+      "medianMs": 9.100000008940697,
+      "meanMs": 9.515055467511885,
+      "frames": 631,
+      "timesRealTime": 59.70381702486372,
+      "loadBefore1m": 2.36328125,
+      "underLoad": false,
+      "over": false,
+      "pageVisibility": "visible"
+     },
+     {
+      "round": 2,
+      "medianMs": 10,
+      "meanMs": 11.191061452502867,
+      "frames": 537,
+      "timesRealTime": 50.804445643417466,
+      "loadBefore1m": 4.228515625,
+      "underLoad": true,
+      "over": false,
+      "pageVisibility": "visible"
+     }
+    ],
+    "overTheLine": "no"
+   },
+   "b": {
+    "rounds": [
+     {
+      "round": 1,
+      "medianMs": 10.700000002980232,
+      "meanMs": 10.723928571439215,
+      "frames": 560,
+      "timesRealTime": 99.38509349163107,
+      "loadBefore1m": 2.14794921875,
+      "underLoad": false,
+      "over": false,
+      "pageVisibility": "visible"
+     },
+     {
+      "round": 2,
+      "medianMs": 12.799999997019768,
+      "meanMs": 12.825213675188204,
+      "frames": 468,
+      "timesRealTime": 83.1888728588071,
+      "loadBefore1m": 3.66748046875,
+      "underLoad": false,
+      "over": false,
+      "pageVisibility": "visible"
+     }
+    ],
+    "overTheLine": "no"
+   },
+   "w1": {
+    "rounds": [
+     {
+      "round": 1,
+      "medianMs": 12.800000011920929,
+      "meanMs": 12.741825902316474,
+      "frames": 471,
+      "timesRealTime": 83.37660747580743,
+      "loadBefore1m": 2.7509765625,
+      "underLoad": false,
+      "over": false,
+      "pageVisibility": "visible"
+     },
+     {
+      "round": 2,
+      "medianMs": 14.549999997019768,
+      "meanMs": 15.00925000000745,
+      "frames": 400,
+      "timesRealTime": 71.16080604744295,
+      "loadBefore1m": 3.55224609375,
+      "underLoad": false,
+      "over": false,
+      "pageVisibility": "visible"
+     }
+    ],
+    "overTheLine": "no"
+   },
+   "s": {
+    "rounds": [
+     {
+      "round": 1,
+      "medianMs": 17.400000005960464,
+      "meanMs": 17.99970059882024,
+      "frames": 334,
+      "timesRealTime": 59.425514184674725,
+      "loadBefore1m": 2.689453125,
+      "underLoad": false,
+      "over": true,
+      "pageVisibility": "visible"
+     },
+     {
+      "round": 2,
+      "medianMs": 18.900000005960464,
+      "meanMs": 19.875827814569536,
+      "frames": 302,
+      "timesRealTime": 53.866959914969186,
+      "loadBefore1m": 3.97802734375,
+      "underLoad": false,
+      "over": true,
+      "pageVisibility": "visible"
+     }
+    ],
+    "overTheLine": "yes"
+   }
+  }
+ },
+ "block2Case": "p",
+ "judgedRuns": [
+  {
+   "case": "p",
+   "complete": true,
+   "stoppedBecause": null,
+   "error": null,
+   "result": "clean",
+   "clean": true,
+   "sameAsDriver": true,
+   "displayIntervalMs": 16.69999999999709,
+   "medianMs": 16.7,
+   "medianIsDisplayInterval": true,
+   "longFrames": 8,
+   "longFramesAllowed": 10,
+   "worstMs": 83.2,
+   "frames": 10790,
+   "timesRealTime": 63.542763382343594,
+   "timesRealTimeAtDisplayInterval": 63.48020553480716,
+   "loadBefore1m": 1.4951171875,
+   "loadBeforeRest1m": 2.59814453125,
+   "underLoad": false,
+   "restedSeconds": 180.004,
+   "look": "R with W2",
+   "water": {
+    "form": "second",
+    "leftOut": [
+     "marks"
+    ]
+   }
+  }
+ ],
+ "verdict": {
+  "colours": [
+   "green"
+  ],
+  "statement": "Green: P's judged run is clean, at 60 times real time or more. The engine as a person meets it holds FV's frame with everything added since.",
+  "settle": [],
+  "next": [],
+  "notes": [],
+  "words": [
+   "Green: P's judged run is clean, at 60 times real time or more. The engine as a person meets it holds FV's frame with everything added since."
+  ]
+ },
+ "sNote": "S is over the line and P is not: the viewer will stop stepping the scenario's flood until a person turns the scenario on, a change of the app's default in a later session. It does not change the verdict.",
+ "differences": [
+  {
+   "name": "P less B",
+   "what": "what the engine added since FV (results, lines, traffic)",
+   "rounds": [
+    {
+     "round": 1,
+     "medianMs": 1.199999988079071,
+     "meanMs": 1.181428571412015,
+     "loads1m": {
+      "p": 1.97607421875,
+      "b": 2.14794921875
+     }
+    },
+    {
+     "round": 2,
+     "medianMs": -0.29999999701976776,
+     "meanMs": 0.559641558658166,
+     "loads1m": {
+      "p": 2.80322265625,
+      "b": 3.66748046875
+     }
+    }
+   ],
+   "medianMsOverRounds": 0.44999999552965164,
+   "meanMsOverRounds": 0.8705350650350905
+  },
+  {
+   "name": "P less W1",
+   "what": "what the owner's water costs against the first form",
+   "rounds": [
+    {
+     "round": 1,
+     "medianMs": -0.9000000208616257,
+     "meanMs": -0.8364687594652445,
+     "loads1m": {
+      "p": 1.97607421875,
+      "w1": 2.7509765625
+     }
+    },
+    {
+     "round": 2,
+     "medianMs": -2.0499999970197678,
+     "meanMs": -1.62439476616108,
+     "loads1m": {
+      "p": 2.80322265625,
+      "w1": 3.55224609375
+     }
+    }
+   ],
+   "medianMsOverRounds": -1.4750000089406967,
+   "meanMsOverRounds": -1.2304317628131622
+  },
+  {
+   "name": "S less P",
+   "what": "what a comparison costs (the scenario flood and its traffic stepping too)",
+   "rounds": [
+    {
+     "round": 1,
+     "medianMs": 5.500000014901161,
+     "meanMs": 6.09434345596901,
+     "loads1m": {
+      "s": 2.689453125,
+      "p": 1.97607421875
+     }
+    },
+    {
+     "round": 2,
+     "medianMs": 6.4000000059604645,
+     "meanMs": 6.490972580723167,
+     "loads1m": {
+      "s": 3.97802734375,
+      "p": 2.80322265625
+     }
+    }
+   ],
+   "medianMsOverRounds": 5.950000010430813,
+   "meanMsOverRounds": 6.2926580183460885
+  }
+ ],
+ "files": {
+  "block1": "experiments/023-f2/results/frame-block1.json",
+  "judged": [
+   "experiments/023-f2/results/frame-block2.json"
+  ]
+ },
+ "sessionVisible": {
+  "usedSeconds": 676.048,
+  "budgetSeconds": 1200,
+  "leftSeconds": 523.952
+ },
+ "printed": "Block 1, the cap off (a case is over the line when its median is over 16.0 ms in both rounds):\n  started when the 1-minute load was under 2: yes, after 30 s of waiting, at 1.98\n  case  round  median ms  mean ms  times real time  load before (1 min)\n  P     1          11.90    11.91             89.2  1.98\n  P     2          12.50    13.38             79.7  2.80\n  L     1           9.10     9.52             59.7  2.36\n  L     2          10.00    11.19             50.8  4.23 (under load)\n  B     1          10.70    10.72             99.4  2.15\n  B     2          12.80    12.83             83.2  3.67\n  W1    1          12.80    12.74             83.4  2.75\n  W1    2          14.55    15.01             71.2  3.55\n  S     1          17.40    18.00             59.4  2.69\n  S     2          18.90    19.88             53.9  3.98\n  P over the line: no\n  L over the line: no\n  B over the line: no\n  W1 over the line: no\n  S over the line: yes\n\nBlock 2 judges: P\n  P's judged run: CLEAN; median 16.700 ms against the display interval 16.700 ms (the same); 8 frames longer than 1.5 medians of 10 allowed in 10790; the worst 83.2 ms; 63.54 times real time; load before the run 1.50, before the rest 2.60; the driver's own judgment agrees\n\nVerdict: Green: P's judged run is clean, at 60 times real time or more. The engine as a person meets it holds FV's frame with everything added since.\n  S is over the line and P is not: the viewer will stop stepping the scenario's flood until a person turns the scenario on, a change of the app's default in a later session. It does not change the verdict.\n  The session's visible page: 11.3 of 20 minutes used, 8.7 left.\n\nThe differences from P inside block 1 (no verdict is drawn from them), medians, round by round:\n  P less B (what the engine added since FV (results, lines, traffic)): round 1 +1.20 ms, round 2 -0.30 ms; over the rounds +0.45 ms (means +0.87 ms)\n  P less W1 (what the owner's water costs against the first form): round 1 -0.90 ms, round 2 -2.05 ms; over the rounds -1.48 ms (means -1.23 ms)\n  S less P (what a comparison costs (the scenario flood and its traffic stepping too)): round 1 +5.50 ms, round 2 +6.40 ms; over the rounds +5.95 ms (means +6.29 ms)"
+}

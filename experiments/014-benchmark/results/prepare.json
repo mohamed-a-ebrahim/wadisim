@@ -1,0 +1,449 @@
+{
+ "what": "experiment 014, task C.2: the inputs of tests 2, 4 and 5 as prepared; no solver ran",
+ "tests": {
+  "2": {
+   "grid": {
+    "westE": 0.0,
+    "northN": 2000.0,
+    "cellSize": 20.0,
+    "nx": 100,
+    "ny": 100
+   },
+   "bedMinM": 7.456343999999999,
+   "bedMaxM": 10.111842000000001,
+   "inflowVolumeM3": 97200.0,
+   "points": [
+    {
+     "id": 1,
+     "x": 250.0,
+     "y": 250.0,
+     "row": 87,
+     "col": 12,
+     "bed": 8.209914207458496
+    },
+    {
+     "id": 2,
+     "x": 250.0,
+     "y": 750.0,
+     "row": 62,
+     "col": 12,
+     "bed": 8.542925834655762
+    },
+    {
+     "id": 3,
+     "x": 250.0,
+     "y": 1250.0,
+     "row": 37,
+     "col": 12,
+     "bed": 8.876225471496582
+    },
+    {
+     "id": 4,
+     "x": 250.0,
+     "y": 1750.0,
+     "row": 12,
+     "col": 12,
+     "bed": 9.209525108337402
+    },
+    {
+     "id": 5,
+     "x": 750.0,
+     "y": 250.0,
+     "row": 87,
+     "col": 37,
+     "bed": 7.959914207458496
+    },
+    {
+     "id": 6,
+     "x": 750.0,
+     "y": 750.0,
+     "row": 62,
+     "col": 37,
+     "bed": 8.292925834655762
+    },
+    {
+     "id": 7,
+     "x": 750.0,
+     "y": 1250.0,
+     "row": 37,
+     "col": 37,
+     "bed": 8.626225471496582
+    },
+    {
+     "id": 8,
+     "x": 750.0,
+     "y": 1750.0,
+     "row": 12,
+     "col": 37,
+     "bed": 8.959525108337402
+    },
+    {
+     "id": 9,
+     "x": 1250.0,
+     "y": 250.0,
+     "row": 87,
+     "col": 62,
+     "bed": 7.709914207458496
+    },
+    {
+     "id": 10,
+     "x": 1250.0,
+     "y": 750.0,
+     "row": 62,
+     "col": 62,
+     "bed": 8.042925834655762
+    },
+    {
+     "id": 11,
+     "x": 1250.0,
+     "y": 1250.0,
+     "row": 37,
+     "col": 62,
+     "bed": 8.376225471496582
+    },
+    {
+     "id": 12,
+     "x": 1250.0,
+     "y": 1750.0,
+     "row": 12,
+     "col": 62,
+     "bed": 8.709525108337402
+    },
+    {
+     "id": 13,
+     "x": 1750.0,
+     "y": 250.0,
+     "row": 87,
+     "col": 87,
+     "bed": 7.459914207458496
+    },
+    {
+     "id": 14,
+     "x": 1750.0,
+     "y": 750.0,
+     "row": 62,
+     "col": 87,
+     "bed": 7.792925834655762
+    },
+    {
+     "id": 15,
+     "x": 1750.0,
+     "y": 1250.0,
+     "row": 37,
+     "col": 87,
+     "bed": 8.126225471496582
+    },
+    {
+     "id": 16,
+     "x": 1750.0,
+     "y": 1750.0,
+     "row": 12,
+     "col": 87,
+     "bed": 8.459525108337402
+    }
+   ]
+  },
+  "4": {
+   "grid": {
+    "westE": 0.0,
+    "northN": 2000.0,
+    "cellSize": 5.0,
+    "nx": 200,
+    "ny": 400
+   },
+   "inflowVolumeM3": 285000.0,
+   "points": [
+    {
+     "id": 1,
+     "x": 50.0,
+     "y": 1000.0,
+     "row": 200,
+     "col": 10,
+     "bed": 0.0
+    },
+    {
+     "id": 2,
+     "x": 100.0,
+     "y": 1000.0,
+     "row": 200,
+     "col": 20,
+     "bed": 0.0
+    },
+    {
+     "id": 3,
+     "x": 200.0,
+     "y": 1000.0,
+     "row": 200,
+     "col": 40,
+     "bed": 0.0
+    },
+    {
+     "id": 4,
+     "x": 300.0,
+     "y": 1000.0,
+     "row": 200,
+     "col": 60,
+     "bed": 0.0
+    },
+    {
+     "id": 5,
+     "x": 400.0,
+     "y": 1000.0,
+     "row": 200,
+     "col": 80,
+     "bed": 0.0
+    },
+    {
+     "id": 6,
+     "x": 300.0,
+     "y": 1300.0,
+     "row": 140,
+     "col": 60,
+     "bed": 0.0
+    }
+   ]
+  },
+  "5": {
+   "grid": {
+    "westE": 232325.0,
+    "northN": 841245.0,
+    "cellSize": 50.0,
+    "nx": 255,
+    "ny": 225
+   },
+   "zenodoGrid": {
+    "westE": 232324.84375,
+    "northN": 841242.5625,
+    "cellSize": 50.0,
+    "nx": 255,
+    "ny": 225
+   },
+   "labGridLiesEastOfZenodoM": 0.15625,
+   "labGridLiesNorthOfZenodoM": 2.4375,
+   "openCells": 7649,
+   "openAreaKm2": 19.1225,
+   "outlineAreaKm2": 19.10644367919922,
+   "specifiedAreaKm2": 19.02,
+   "bedOfOpenCellsMinM": 143.80408,
+   "bedOfOpenCellsMaxM": 388.926,
+   "inflowVolumeM3": 9450000.0,
+   "inflowLineMetres": 263.1542312296394,
+   "sourceCells": [
+    {
+     "row": 215,
+     "col": 5,
+     "e": 232600.0,
+     "n": 830470.0,
+     "lineMetres": 39.869,
+     "bed": 200.428955078125
+    },
+    {
+     "row": 215,
+     "col": 6,
+     "e": 232650.0,
+     "n": 830470.0,
+     "lineMetres": 8.942,
+     "bed": 199.32383728027344
+    },
+    {
+     "row": 216,
+     "col": 6,
+     "e": 232650.0,
+     "n": 830420.0,
+     "lineMetres": 61.739,
+     "bed": 199.36288452148438
+    },
+    {
+     "row": 216,
+     "col": 7,
+     "e": 232700.0,
+     "n": 830420.0,
+     "lineMetres": 9.002,
+     "bed": 198.9922332763672
+    },
+    {
+     "row": 217,
+     "col": 7,
+     "e": 232700.0,
+     "n": 830370.0,
+     "lineMetres": 61.679,
+     "bed": 199.38247680664062
+    },
+    {
+     "row": 217,
+     "col": 8,
+     "e": 232750.0,
+     "n": 830370.0,
+     "lineMetres": 9.061,
+     "bed": 199.1178436279297
+    },
+    {
+     "row": 218,
+     "col": 8,
+     "e": 232750.0,
+     "n": 830320.0,
+     "lineMetres": 61.62,
+     "bed": 199.73779296875
+    },
+    {
+     "row": 218,
+     "col": 9,
+     "e": 232800.0,
+     "n": 830320.0,
+     "lineMetres": 9.12,
+     "bed": 199.5184326171875
+    },
+    {
+     "row": 219,
+     "col": 9,
+     "e": 232800.0,
+     "n": 830270.0,
+     "lineMetres": 2.122,
+     "bed": 201.04095458984375
+    }
+   ],
+   "cellsOfTheLineThatAreBlocked": [],
+   "points": [
+    {
+     "id": 1,
+     "x": 235200.0,
+     "y": 832400.0,
+     "row": 176,
+     "col": 57,
+     "bed": 171.32156372070312,
+     "blocked": false
+    },
+    {
+     "id": 2,
+     "x": 236700.0,
+     "y": 833800.0,
+     "row": 148,
+     "col": 87,
+     "bed": 162.65611267089844,
+     "blocked": false
+    },
+    {
+     "id": 3,
+     "x": 237800.0,
+     "y": 835200.0,
+     "row": 120,
+     "col": 109,
+     "bed": 150.81167602539062,
+     "blocked": false
+    },
+    {
+     "id": 4,
+     "x": 239400.0,
+     "y": 838000.0,
+     "row": 64,
+     "col": 141,
+     "bed": 146.5947265625,
+     "blocked": false
+    },
+    {
+     "id": 5,
+     "x": 243300.0,
+     "y": 840300.0,
+     "row": 18,
+     "col": 219,
+     "bed": 144.47232055664062,
+     "blocked": false
+    },
+    {
+     "id": 6,
+     "x": 235700.0,
+     "y": 832500.0,
+     "row": 174,
+     "col": 67,
+     "bed": 172.2616729736328,
+     "blocked": false
+    },
+    {
+     "id": 7,
+     "x": 237700.0,
+     "y": 835500.0,
+     "row": 114,
+     "col": 107,
+     "bed": 152.94088745117188,
+     "blocked": false
+    }
+   ],
+   "bedAgainstZenodo": {
+    "how": "Zenodo's archive of test 5 holds no terrain file. Its bed is recovered where its `acc` run at 50 m was ever wet, as the largest water level (ea5.mxe) less the largest depth (ea5.max), both printed to a millimetre. The lab's cell (row, column) is compared with Zenodo's cell of the same row and column; the two grids lie 0.16 m and 2.44 m apart.",
+    "cellsZenodoWasEverWet": 3427,
+    "ofThemBlockedInTheLabsGrid": 0,
+    "cellsCompared": 3427,
+    "labLessZenodoM": {
+     "largest": 21.75636,
+     "smallest": -5.566039999999987,
+     "largestSize": 21.75636,
+     "mean": 0.2889537321272285,
+     "meanSize": 0.6687135687189965,
+     "median": 0.04083999999997445,
+     "percentile95OfSize": 1.8955919999999962,
+     "cellsOver10cm": 2673,
+     "cellsOver50cm": 1162,
+     "cellsOver1m": 461
+    },
+    "atTheSevenPoints": [
+     {
+      "id": 1,
+      "row": 176,
+      "col": 57,
+      "labBedM": 171.32156372070312,
+      "zenodoBedM": 171.343,
+      "labLessZenodoM": -0.021
+     },
+     {
+      "id": 2,
+      "row": 148,
+      "col": 87,
+      "labBedM": 162.65611267089844,
+      "zenodoBedM": 162.658,
+      "labLessZenodoM": -0.002
+     },
+     {
+      "id": 3,
+      "row": 120,
+      "col": 109,
+      "labBedM": 150.81167602539062,
+      "zenodoBedM": 150.378,
+      "labLessZenodoM": 0.434
+     },
+     {
+      "id": 4,
+      "row": 64,
+      "col": 141,
+      "labBedM": 146.5947265625,
+      "zenodoBedM": 146.45,
+      "labLessZenodoM": 0.145
+     },
+     {
+      "id": 5,
+      "row": 18,
+      "col": 219,
+      "labBedM": 144.47232055664062,
+      "zenodoBedM": 144.518,
+      "labLessZenodoM": -0.046
+     },
+     {
+      "id": 6,
+      "row": 174,
+      "col": 67,
+      "labBedM": 172.2616729736328,
+      "zenodoBedM": 172.324,
+      "labLessZenodoM": -0.062
+     },
+     {
+      "id": 7,
+      "row": 114,
+      "col": 107,
+      "labBedM": 152.94088745117188,
+      "zenodoBedM": 152.648,
+      "labLessZenodoM": 0.293
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,147 @@
+{
+  "packageVersion": 1,
+  "siteId": "synthetic-other",
+  "frame": {
+    "horizontalCrs": "LOCAL:other",
+    "verticalDatum": null,
+    "units": "metre",
+    "origin": {
+      "e": 500015,
+      "n": 4000010,
+      "h": 0
+    },
+    "bbox": {
+      "minE": 500000,
+      "minN": 4000000,
+      "maxE": 500030,
+      "maxN": 4000020
+    }
+  },
+  "terrain": {
+    "file": "terrain.f32",
+    "maskFile": "terrain-mask.u8",
+    "westE": 500000,
+    "northN": 4000020,
+    "cellSize": 10,
+    "nx": 3,
+    "ny": 2,
+    "source": "made by hand",
+    "fill": {
+      "method": "none",
+      "parameters": {}
+    },
+    "maskClasses": [
+      {
+        "value": 0,
+        "label": "as published"
+      },
+      {
+        "value": 7,
+        "label": "as published, under a plot"
+      }
+    ],
+    "encoding": "Float32, little-endian, row-major, row 0 northernmost, column 0 westernmost, no header, metres on the frame's vertical datum",
+    "maskEncoding": "Uint8, row-major, same grid as the terrain, no header",
+    "maskCellCounts": {
+      "0": 3,
+      "7": 3
+    }
+  },
+  "layers": [
+    {
+      "name": "paths",
+      "file": "paths.json",
+      "geometry": "lines",
+      "count": 2,
+      "identity": {
+        "source": "path number"
+      },
+      "columns": [
+        {
+          "name": "surface",
+          "kind": "category"
+        }
+      ],
+      "relations": [
+        {
+          "name": "plot",
+          "to": "plots",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "name": "plots",
+      "file": "plots.json",
+      "geometry": "polygon",
+      "count": 3,
+      "identity": {
+        "source": "plot letter"
+      },
+      "columns": [
+        {
+          "name": "floors",
+          "kind": "number"
+        },
+        {
+          "name": "use",
+          "kind": "category"
+        },
+        {
+          "name": "ground",
+          "kind": "number",
+          "unit": "m"
+        },
+        {
+          "name": "roof",
+          "kind": "number",
+          "unit": "m"
+        },
+        {
+          "name": "roofAssumed",
+          "kind": "boolean"
+        }
+      ]
+    },
+    {
+      "name": "estates",
+      "file": "estates.json",
+      "geometry": "multipolygon",
+      "count": 2,
+      "identity": {
+        "source": "estate name"
+      },
+      "columns": [
+        {
+          "name": "owner",
+          "kind": "category"
+        }
+      ]
+    }
+  ],
+  "solids": [
+    {
+      "layer": "plots",
+      "base": "ground",
+      "top": "roof"
+    }
+  ],
+  "assumptions": [
+    {
+      "layer": "plots",
+      "columns": [
+        "roof"
+      ],
+      "marker": "roofAssumed",
+      "rule": "roof = ground + storeyHeight * floors",
+      "parameters": {
+        "storeyHeight": 3.0
+      }
+    }
+  ],
+  "provenance": {
+    "toolVersion": "made by hand",
+    "inputs": [],
+    "licensesRef": "none: made by hand for the tests of modules/io-site"
+  }
+}

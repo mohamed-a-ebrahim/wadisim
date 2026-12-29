@@ -1,0 +1,17 @@
+{
+  "comment": "An illustrative run, made so that a site whose data anyone can fetch has a flood to show (D-092, experiment 028). It is not the flood of July 2021 and not a forecast: 50 m³/s is a round number, chosen because it takes the water out of the banks in the town centre, and it comes from no hydrograph. The water enters on the east edge where the Geul crosses it: the unbroken run of cells of the edge's column that contains the column's lowest cell (bed 67.54 m NAP at N 319159) and whose bed lies no more than 1.5 m above it, N 319145 to 319167, which is the channel and not the plain beside it. The Geul's two tributaries bring nothing. Every edge lets water out.",
+  "title": "The Geul leaves its banks: 50 m³/s from the east (illustrative)",
+  "siteId": "valkenburg-pilot",
+  "inflow": {
+    "edge": "east",
+    "from": 319145.0,
+    "to": 319167.0,
+    "discharge": 50,
+    "rampSeconds": 120
+  },
+  "outflow": "all",
+  "depthCap": 10,
+  "stabiliserDepth": 10,
+  "manning": 0.035,
+  "fullExtentSimulatedSeconds": 7200
+}

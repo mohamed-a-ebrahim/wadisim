@@ -1,0 +1,16 @@
+# Experiment 025, the session's clock (UTC, measured from commits, logs and result files), 2026-11-25
+08:02:43  task A: direction's files committed (be194cd)
+08:07:10  the experiment's folder and its fetch script; probes of the sources (feed, strip table, Overpass)
+08:20:02  the Cadastre's files of the seven municipalities, downloaded by tools/sites/paiporta-domain/download.py
+08:25:51  the terrain window read by the start of each strip: 4,000 rows in 311 s
+08:32:04  OpenStreetMap over the domain
+08:35:03  the package built (41.5 s); the contract check passed (6.9 s)
+08:42:34  the session of hidden blocks started (bench/session.mjs)
+08:42:55  smoke1 (the page, one three, the water by the lab's renderer)
+08:44:00  check1, the run as ruled: the flood's guard at step 1,024 (file renamed check-ruled1.json)
+08:46:29  Node: the reference stops at its 10 m cap at 74 s; with a 16 m cap it holds to 3,000 s (08:48)
+08:49:14  check cap16-1: the five items' evidence
+08:51:29  frames1, then frames2 (08:53:50) and frames3 (08:56:35), the diagnostic repeats
+09:01:54  smoke giro-way: experiment 024's way on one three
+09:02:31  check final, on the page's final code: the same fields and table as cap16-1, to the bit
+09:04:00  the last hidden block ends; 8.9 of 30 hidden minutes used, no visible page

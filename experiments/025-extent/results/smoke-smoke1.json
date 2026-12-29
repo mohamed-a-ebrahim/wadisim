@@ -1,0 +1,249 @@
+{
+ "what": "experiment 025: block \"smoke\", hidden page; times indicative",
+ "startedAt": "2026-11-25T08:42:53.748Z",
+ "madeBy": {
+  "recordedAt": "2026-11-25T08:42:53.749Z",
+  "node": "24.18.0",
+  "nodePath": "/opt/homebrew/Cellar/node@24/24.18.0/bin/node",
+  "nodePinned": "24.18.0",
+  "v8": "13.6.233.17-node.50",
+  "platform": "darwin arm64",
+  "osRelease": "27.2.0",
+  "cpu": "Apple M4",
+  "commit": "be194cd36af643e75e4c5d0781d56c3bce81ce94",
+  "treeClean": false,
+  "changed": [
+   " M <a file not published>",
+   " M data/LICENSES.md",
+   "?? experiments/025-extent/",
+   "?? tools/sites/paiporta-domain/"
+  ],
+  "changedCount": 4,
+  "options": {
+   "limit": "5",
+   "name": "smoke1",
+   "factor": "5",
+   "water": "lab",
+   "terrain": "raw",
+   "level": "0",
+   "steps": "25",
+   "until": "3000",
+   "results": "experiments/025-extent/results",
+   "shots-folder": ".scratch/qa/025",
+   "block": "smoke"
+  }
+ },
+ "options": {
+  "limit": "5",
+  "name": "smoke1",
+  "factor": "5",
+  "water": "lab",
+  "terrain": "raw",
+  "level": "0",
+  "steps": "25",
+  "until": "3000",
+  "results": "experiments/025-extent/results",
+  "shots-folder": ".scratch/qa/025",
+  "block": "smoke"
+ },
+ "loadAtStart": {
+  "loadAverage1m5m15m": [
+   2.33447265625,
+   4.83837890625,
+   9.25830078125
+  ],
+  "logicalCpus": 10,
+  "at": "2026-11-25T08:42:53.772Z"
+ },
+ "stoppedAtLimit": false,
+ "console": [
+  "warn: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.",
+  "warn: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+ ],
+ "browser": {
+  "version": "Chrome/157.0.8103.38",
+  "launchedAs": "open",
+  "flags": [
+   "--user-data-dir=<repo>/.scratch/browser-profile-9335",
+   "--remote-debugging-port=9335",
+   "--no-first-run",
+   "--no-default-browser-check",
+   "--window-size=1400,1000",
+   "--use-mock-keychain",
+   "--disable-background-timer-throttling",
+   "--disable-renderer-backgrounding"
+  ]
+ },
+ "readySeconds": 3.178,
+ "mapIdleAfterReadySeconds": 2.883,
+ "loadSeconds": 6.061,
+ "page": {
+  "status": "ready: paiporta-domain in EPSG:25830; 36029 parts, 5816 roads; flood 1200 x 800 cells of 5 m on WebGL 2; three r187; water lab",
+  "three": "187",
+  "site": {
+   "id": "paiporta-domain",
+   "crs": "EPSG:25830",
+   "parts": 36029,
+   "roads": 5816,
+   "heights": {
+    "minTerrain": 10.765201568603516,
+    "maxTop": 119.946
+   },
+   "terrainUrl": "/raw/icv/030201_MDT_2015PVAL0100_hoja_0722_window_717000_4365500_723000_4369500.tif",
+   "level": 0,
+   "packageCells": 24000000
+  },
+  "flood": {
+   "factor": 5,
+   "way": "lab",
+   "grid": {
+    "westE": 717000,
+    "northN": 4369500,
+    "cellSize": 5,
+    "nx": 1200,
+    "ny": 800
+   },
+   "cells": 960000,
+   "blockedCells": 108919,
+   "blockedSha256": "1b2e5535975738b76483d578f35bfb2c8fa7eb09c770f1a8332d8d1bf17368bb",
+   "inputsSha256": "2903854d42f15563ddc90a850c0b250d3d987d9de17c9cf92a1511cadea18a51",
+   "packageInputsSha256": "b8e06cf2b3d3ede333cf43cdc8570aec8e10fd4948717f2452ca69467c6ece2f",
+   "identity": "1a8e3d374520ea0eac613979b77d3e4738d807c60b007994dea2d14aa95c6fdf",
+   "timeStep": 0.35337314414230653,
+   "inflow": {
+    "edge": "west",
+    "from": 4368547,
+    "to": 4368577,
+    "discharge": 3200,
+    "rampSeconds": 120
+   }
+  },
+  "linkCounts": {
+   "buildings": {
+    "read": 8890,
+    "read in its outline": 67,
+    "no cell": 2,
+    "enclosed": 13
+   },
+   "roads": {
+    "read": 5805,
+    "under solids": 11
+   }
+  },
+  "timings": {
+   "loadSite": 387.7000000178814,
+   "item1": 747.9000000059605,
+   "item3": 506.7000000178814,
+   "item4": 322,
+   "pageToReady": 2168.4000000059605
+  },
+  "floodTimings": {
+   "blockMean": 25.900000005960464,
+   "solids": 4.199999988079071,
+   "blockedCells": 66.30000001192093,
+   "coarsenBlocked": 29.400000005960464,
+   "createGpuFlood": 357.69999998807907,
+   "waterGeometry": 20
+  },
+  "heap": {
+   "afterPackage": {
+    "usedJSHeapSize": 357225624,
+    "totalJSHeapSize": 416251232,
+    "jsHeapSizeLimit": 4395630592
+   },
+   "atReady": {
+    "usedJSHeapSize": 919972862,
+    "totalJSHeapSize": 967774086,
+    "jsHeapSizeLimit": 4395630592
+   }
+  }
+ },
+ "memoryAtLoad": {
+  "heap": {
+   "usedJSHeapSize": 1444204789,
+   "totalJSHeapSize": 1543777205,
+   "jsHeapSizeLimit": 4395630592
+  },
+  "giro3d": {
+   "gpuMemory": 52924872,
+   "cpuMemory": 52924872
+  },
+  "giroRenderer": {
+   "geometries": 33610,
+   "textures": 41
+  },
+  "labRenderer": {
+   "attributes": 2,
+   "attributesSize": 15360000,
+   "geometries": 2,
+   "indexAttributes": 1,
+   "indexAttributesSize": 22992024,
+   "indirectStorageAttributes": 0,
+   "indirectStorageAttributesSize": 0,
+   "programs": 10,
+   "programsSize": 44688,
+   "readbackBuffers": 0,
+   "readbackBuffersSize": 0,
+   "renderTargets": 7,
+   "storageAttributes": 0,
+   "storageAttributesSize": 0,
+   "textures": 8,
+   "texturesSize": 42476176,
+   "uniformBuffers": 16,
+   "uniformBuffersSize": 912,
+   "total": 80873800
+  }
+ },
+ "performanceMetricsAtLoad": {
+  "Documents": 1,
+  "Frames": 1,
+  "Nodes": 29,
+  "LayoutCount": 4,
+  "ScriptDuration": 1.574851,
+  "TaskDuration": 4.79503,
+  "JSHeapUsedSize": 369159332,
+  "JSHeapTotalSize": 491880448
+ },
+ "frames": {
+  "runId": "flood-gpu-1-0",
+  "steps": 100,
+  "time": 35.33731441423068,
+  "frames": 27
+ },
+ "reads": {
+  "inFrames": 0,
+  "byFrame": [],
+  "outside": 1,
+  "intervalReads": 0
+ },
+ "mapping": {
+  "stamp": {
+   "runId": "flood-gpu-1-0",
+   "steps": 100,
+   "time": 35.33731441423068
+  },
+  "cells": 960000,
+  "differ": 0,
+  "wet": 171,
+  "drawnWet": 171,
+  "firstDiffer": -1,
+  "sample": null,
+  "glError": 0
+ },
+ "picture": {
+  "file": ".scratch/qa/025/smoke-smoke1.png",
+  "bytes": 2167654,
+  "sha256": "42de8be23848202783b26c491589fb690a2796f035bff58cdaa7482e54653d3c"
+ },
+ "status": "ready: paiporta-domain in EPSG:25830; 36029 parts, 5816 roads; flood 1200 x 800 cells of 5 m on WebGL 2; three r187; water lab",
+ "loadAtEnd": {
+  "loadAverage1m5m15m": [
+   2.3955078125,
+   4.73046875,
+   9.14208984375
+  ],
+  "logicalCpus": 10,
+  "at": "2026-11-25T08:43:05.387Z"
+ },
+ "blockSeconds": 11.615
+}

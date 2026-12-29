@@ -1,0 +1,42 @@
+{
+  "what": "feasibility point F2's block 1 (D-083): the second site, WebGPU, the canvas of D-070, R with W2, the person's run file warmed to 3,000 s; the five cases P, L, B, W1, S, two rounds, interleaved in that order, the cap off",
+  "page": "http://localhost:5180/",
+  "canvas": { "width": 1280, "height": 720 },
+  "rounds": 2,
+  "leftOutSeconds": 3,
+  "seconds": 6,
+  "warmUpSeconds": 3000,
+  "shared": null,
+  "cases": [
+    {
+      "name": "p",
+      "what": "P (judged): one flood at 15 steps a frame, results kept and read, lines, the traffic following, the owner's water (the second form without its marks)",
+      "query": { "site": "paiporta-pilot", "runfile": "ravine-3200.json", "look": "RW2", "water": "second", "waterwithout": "marks" },
+      "steps": 15
+    },
+    {
+      "name": "l",
+      "what": "L (judged only if P is not): P at 8 steps a frame",
+      "query": { "site": "paiporta-pilot", "runfile": "ravine-3200.json", "look": "RW2", "water": "second", "waterwithout": "marks" },
+      "steps": 8
+    },
+    {
+      "name": "b",
+      "what": "B (measured): P without results, lines and traffic",
+      "query": { "site": "paiporta-pilot", "runfile": "ravine-3200.json", "look": "RW2", "water": "second", "waterwithout": "marks", "arrival": "off", "lines": "off", "traffic": "off" },
+      "steps": 15
+    },
+    {
+      "name": "w1",
+      "what": "W1 (measured): P in the water's first form",
+      "query": { "site": "paiporta-pilot", "runfile": "ravine-3200.json", "look": "RW2", "water": "first" },
+      "steps": 15
+    },
+    {
+      "name": "s",
+      "what": "S (measured): P with the scenario loaded, so that a second flood and its traffic step too: the page as a person opens it",
+      "query": { "site": "paiporta-pilot", "runfile": "ravine-3200.json", "look": "RW2", "water": "second", "waterwithout": "marks", "scenario": "street-barrier.json" },
+      "steps": 15
+    }
+  ]
+}

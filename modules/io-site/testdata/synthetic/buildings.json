@@ -1,0 +1,10 @@
+{
+"layer":"buildings",
+"packageVersion":1,
+"crs":"LOCAL:synthetic",
+"count":2,
+"features":[
+{"id":"T.001","values":{"hGround":10.5,"hRoof70p":null,"hRoofMin":null,"hRoofMax":null,"pointCloudSource":"ahn5","pointCloudYear":2024,"constructionYear":1950,"status":"Pand in gebruik","crossesBoxEdge":false},"geometry":[[[992,1992],[996,1992],[996,1996],[992,1996],[992,1992]]]},
+{"id":"T.002","values":{"hGround":11.25,"hRoof70p":17.5,"hRoofMin":14,"hRoofMax":18.125,"pointCloudSource":"ahn4","pointCloudYear":2021,"constructionYear":2021,"status":"Verbouwing pand","crossesBoxEdge":true},"geometry":[[[1000,2000],[1012,2000],[1012,2008],[1000,2008],[1000,2000]],[[1004,2003],[1004,2005],[1006,2005],[1006,2003],[1004,2003]]]}
+]
+}

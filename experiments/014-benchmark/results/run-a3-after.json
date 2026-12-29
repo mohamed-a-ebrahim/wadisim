@@ -1,0 +1,158 @@
+{
+ "what": "experiment 011, task B: one run of the flood on the engine's domain of a site, in Node, Float64",
+ "madeBy": {
+  "recordedAt": "2026-11-18T17:40:14.124Z",
+  "node": "24.18.0",
+  "nodePath": "/opt/homebrew/Cellar/node@24/24.18.0/bin/node",
+  "nodePinned": "24.18.0",
+  "v8": "13.6.233.17-node.50",
+  "platform": "darwin arm64",
+  "osRelease": "27.0.0",
+  "cpu": "Apple M4",
+  "commit": "2020472b5a87944f0c80778212504a8a1d86d625",
+  "treeClean": true,
+  "changed": [],
+  "changedCount": 0,
+  "options": {
+   "name": "a3-after",
+   "solver": "engine",
+   "site": "paiporta-pilot",
+   "dischargeM3S": 3200,
+   "rampSeconds": 120,
+   "untilSeconds": 300,
+   "step": "full",
+   "outflow": "critical flow, relaxed",
+   "edgeRelaxPerStep": 0.2,
+   "theta": 0.9,
+   "manning": 0.035,
+   "depthCap": 10,
+   "stabiliserDepth": 10,
+   "inflowColumns": [
+    459,
+    539
+   ]
+  }
+ },
+ "options": {
+  "name": "a3-after",
+  "solver": "engine",
+  "site": "paiporta-pilot",
+  "dischargeM3S": 3200,
+  "rampSeconds": 120,
+  "untilSeconds": 300,
+  "step": "full",
+  "outflow": "critical flow, relaxed",
+  "edgeRelaxPerStep": 0.2,
+  "theta": 0.9,
+  "manning": 0.035,
+  "depthCap": 10,
+  "stabiliserDepth": 10,
+  "inflowColumns": [
+   459,
+   539
+  ]
+ },
+ "grid": {
+  "nx": 1000,
+  "ny": 1000,
+  "cellSize": 1
+ },
+ "blockedCells": 406558,
+ "dryDepthM": 0.001,
+ "timeStep": 0.0706746288284613,
+ "steps": 4245,
+ "reachedSeconds": 300.0137993768192,
+ "limitMinutes": 10,
+ "stoppedAtLimit": false,
+ "failure": null,
+ "wallSeconds": 46.414,
+ "atTheEnd": {
+  "wetCells1cm": 119042,
+  "wetCells10cm": 107804,
+  "wetCellsAgainstABuilding10cm": 7014,
+  "deepestM": 8.767718201906757,
+  "deepestAtColRow": [
+   481,
+   0
+  ],
+  "largestChangeOfDepthOverTheLast100SecondsM": 2.584196594257166
+ },
+ "overTheRun": {
+  "largestDepthM": 9.254653930664062,
+  "cellsThatReached10cm": 115245
+ },
+ "limits": {
+  "facesTheDonorLimitCut": 183393,
+  "cellsWhoseOutgoingFacesWereScaled": 385827,
+  "perSimulatedSecond": {
+   "donor": 611.2818823032112,
+   "scaled": 1286.030845252551
+  },
+  "byTenthsOfTheRun": [
+   {
+    "steps": 424,
+    "donor": 1883,
+    "scaled": 10746
+   },
+   {
+    "steps": 424,
+    "donor": 6099,
+    "scaled": 26930
+   },
+   {
+    "steps": 425,
+    "donor": 8159,
+    "scaled": 34534
+   },
+   {
+    "steps": 424,
+    "donor": 30937,
+    "scaled": 39844
+   },
+   {
+    "steps": 425,
+    "donor": 25422,
+    "scaled": 39980
+   },
+   {
+    "steps": 424,
+    "donor": 22834,
+    "scaled": 35320
+   },
+   {
+    "steps": 425,
+    "donor": 16973,
+    "scaled": 40512
+   },
+   {
+    "steps": 424,
+    "donor": 17595,
+    "scaled": 47389
+   },
+   {
+    "steps": 425,
+    "donor": 23669,
+    "scaled": 53771
+   },
+   {
+    "steps": 425,
+    "donor": 29822,
+    "scaled": 56801
+   }
+  ]
+ },
+ "volumes": {
+  "inM3": 768044.15837574,
+  "storedM3": 371512.2142129888,
+  "outM3": 396531.94416275615,
+  "clampedM3": 1.1035653655120724e-15,
+  "balanceLessClampM3": 4.889442413165897e-9
+ },
+ "kept": ".scratch/014/a3-after-largest.f32, -end-h.f32, -end-qx-ring.f32, -end-qy-ring.f32, and in Float64 with the ring -largest.f64, -end-h.f64, -end-qx.f64, -end-qy.f64 (not committed)",
+ "sha256OfTheFloat64Files": {
+  "largest.f64": "d87c397bb45e1bc076047726075e7183f46b64c39158cede50b7cc4a8e5a82a3",
+  "end-h.f64": "581a6d8639454980446c034eb0b76e71bf17043c88d7c7aeef2b92b58c5e1c37",
+  "end-qx.f64": "b48a6b18e437ec65c191d2aa6273c259ef86bcf6f83224595a27e258396d1cb7",
+  "end-qy.f64": "5e3c534d7e14dbd903d45fd33fc2997d40d36edfac86b141a716df694bb21b8f"
+ }
+}

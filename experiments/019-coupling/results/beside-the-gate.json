@@ -1,0 +1,88 @@
+{
+ "what": "experiment 019, beside the gate: the GPU (WebGPU, 1 m) against the Float64 reference, same run",
+ "limitM": 0.005,
+ "runs": [
+  {
+   "run": "base",
+   "gpu": "gpu-webgpu-f1-base",
+   "reference": "reference-base-f1",
+   "timeStep": 0.0706746288284613,
+   "stamp": {
+    "runId": "flood-gpu-1-0",
+    "steps": 42449,
+    "time": 3000.0673191387373
+   },
+   "arrivals": {
+    "shareWithinOneStep": 0.6924435542607429,
+    "shareWithin1s": 0.991484583636805,
+    "shareWithin10s": 0.9996419033746055,
+    "stepsApartMedian": 0.0,
+    "stepsApart99thPercentile": 12.999023653945684,
+    "cellsOver60sApart": 4,
+    "theirLargestDepthMedianM": 0.10040971636772156,
+    "theirLargestDepthMaxM": 0.10092657059431076
+   },
+   "cells": {
+    "wetInEither": 211629,
+    "largestOver5mm": 3,
+    "shareOfWet": 1.4175750960407127e-05,
+    "worstLargestM": 0.011938333511352539,
+    "reachedInBoth": 164760,
+    "reachedOnOneSideOnly": 8,
+    "arrivalOverOneStep": 50673,
+    "worstArrivalS": 263.051025390625
+   },
+   "features": {
+    "compared": 2279,
+    "largestOver5mm": 0,
+    "arrivalOverOneStep": 436,
+    "arrivalOnOneSideOnly": 0,
+    "worstLargestM": 0.0015088319778442383,
+    "reachedInBoth": 1234,
+    "arrivalShareWithin1s": 0.9886547811993517,
+    "worstArrivalS": 8.1983642578125
+   }
+  },
+  {
+   "run": "scenario",
+   "gpu": "gpu-webgpu-f1-scenario",
+   "reference": "reference-scenario-f1",
+   "timeStep": 0.0706746288284613,
+   "stamp": {
+    "runId": "flood-gpu-2-0",
+    "steps": 42449,
+    "time": 3000.0673191387373
+   },
+   "arrivals": {
+    "shareWithinOneStep": 0.7647575834973482,
+    "shareWithin1s": 0.9880331735753242,
+    "shareWithin10s": 0.9994140536967202,
+    "stepsApartMedian": 0.0,
+    "stepsApart99thPercentile": 16.999254690690062,
+    "cellsOver60sApart": 10,
+    "theirLargestDepthMedianM": 0.10007861256599426,
+    "theirLargestDepthMaxM": 0.1039620116353035
+   },
+   "cells": {
+    "wetInEither": 176823,
+    "largestOver5mm": 1,
+    "shareOfWet": 5.655372887011305e-06,
+    "worstLargestM": 0.011938333511352539,
+    "reachedInBoth": 133118,
+    "reachedOnOneSideOnly": 11,
+    "arrivalOverOneStep": 31315,
+    "worstArrivalS": 692.187255859375
+   },
+   "features": {
+    "compared": 2280,
+    "largestOver5mm": 0,
+    "arrivalOverOneStep": 453,
+    "arrivalOnOneSideOnly": 0,
+    "worstLargestM": 0.0006325244903564453,
+    "reachedInBoth": 952,
+    "arrivalShareWithin1s": 0.9716386554621849,
+    "worstArrivalS": 104.2451171875
+   }
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "what": "experiment 025: the page's table (GPU on Giro3D's context) beside the Float64 reference's, at the same step",
+ "page": {
+  "table": ".scratch/025/table-final.json",
+  "run": {
+   "solver": "gpu-webgl2",
+   "package": {
+    "siteId": "paiporta-domain",
+    "inputsSha256": "b8e06cf2b3d3ede333cf43cdc8570aec8e10fd4948717f2452ca69467c6ece2f"
+   },
+   "inputsSha256": "77bf2049ecb8c04cadcc865c3f2668f97f0e40de574ace178b31e0905780c2f4",
+   "scenario": null,
+   "grid": {
+    "westE": 717000,
+    "northN": 4369500,
+    "cellSize": 5,
+    "nx": 1200,
+    "ny": 800
+   },
+   "stabiliserDepth": 10,
+   "depthCap": 16,
+   "arrivalDepth": 0.1,
+   "runId": "flood-gpu-1-0",
+   "identity": "fa40fb8e10715817d2f8cb673a20dcc8bf1229714d79e50863c7f43afdc89127",
+   "stamp": {
+    "runId": "flood-gpu-1-0",
+    "steps": 10750,
+    "time": 3003.1844984538334
+   }
+  }
+ },
+ "reference": {
+  "table": ".scratch/025/table-reference-cap16-s10750.json",
+  "stamp": {
+   "runId": "flood-reference-1-0",
+   "steps": 10750,
+   "time": 3003.1844984538334
+  }
+ },
+ "byLayer": {
+  "buildings": {
+   "features": 8972,
+   "sameStatus": 8972,
+   "bothWithADepth": 8957,
+   "within1cm": 8957,
+   "within5cm": 8957,
+   "over5cm": 0,
+   "reachedOnPageOnly": 0,
+   "reachedInReferenceOnly": 0,
+   "reachedInBoth": 435,
+   "arrivalWithin60s": 435
+  },
+  "roads": {
+   "features": 5816,
+   "sameStatus": 5816,
+   "bothWithADepth": 5805,
+   "within1cm": 5805,
+   "within5cm": 5805,
+   "over5cm": 0,
+   "reachedOnPageOnly": 0,
+   "reachedInReferenceOnly": 0,
+   "reachedInBoth": 418,
+   "arrivalWithin60s": 418
+  }
+ },
+ "largestDepthGap": {
+  "features": 14762,
+  "median": 0,
+  "p99": 1.4901161193847656e-05,
+  "max": 0.0001919269561767578
+ }
+}

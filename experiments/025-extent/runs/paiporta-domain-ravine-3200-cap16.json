@@ -1,0 +1,17 @@
+{
+  "comment": "Experiment 025: the run of paiporta-domain-ravine-3200.json with one change, the depth cap raised from 10 to 16 m (D-060: the cap is a margin of safety for the time step, at least D and at most 4 D; experiment 013's raise; D, the stabiliser's depth, stays 10 m). Why: on the 5 m grid the run as ruled passes its 10 m cap in its own inflow cell at 74 s (the Float64 reference, results/node-reference.json), so the flood's guard stops it. The inflow, its place and its stretch are the ruled ones. Experiment 025, the test of extent: the pilot's run (data/runs/paiporta-pilot/ravine-3200.json) on the second site's event domain, its inflow on the west edge where the ravine crosses it, by the rule that follows the bed (D-068): the unbroken run of cells of the package's west column that contains the column's lowest cell and whose bed lies no more than 3.0 m above it, rows 923 to 952, given here as N from the south edge of the last cell to the north edge of the first. The ravine (OSM way 1374277983) crosses the west edge at N 4368555.3. Everything else is the pilot's run file. The run is not about the event's truth (D-067).",
+  "title": "The ravine at the domain's west edge: 3,200 m³/s, cap 16 m",
+  "siteId": "paiporta-domain",
+  "inflow": {
+    "edge": "west",
+    "from": 4368547.0,
+    "to": 4368577.0,
+    "discharge": 3200,
+    "rampSeconds": 120
+  },
+  "outflow": "all",
+  "depthCap": 16,
+  "stabiliserDepth": 10,
+  "manning": 0.035,
+  "fullExtentSimulatedSeconds": 3000
+}

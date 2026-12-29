@@ -1,0 +1,12 @@
+{
+  // The page's own type check (not part of npm run check: an experiment's page
+  // is not the lab's code): npx tsc -p experiments/025-extent/tsconfig.json.
+  // `three` is typed by the lab's @types/three 0.187.0, the release it runs on.
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "types": [],
+    "noEmit": true
+  },
+  "include": ["page/**/*.ts"]
+}

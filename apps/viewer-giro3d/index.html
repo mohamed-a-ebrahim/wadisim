@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WadiSim: flood scenarios on Giro3D</title>
+    <style>
+      /* Copied from apps/viewer/index.html (ADR-015: copied, not shared); the
+         sections of the look and the traffic are left out. */
+      :root {
+        --panel: rgba(17, 22, 29, 0.88);
+        --line: #3a4656;
+        --muted: #93a3b5;
+        --text: #e3e9ef;
+        --accent: #ffb454;
+        --button: #26303d;
+      }
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        overflow: hidden;
+        background: #10141a;
+        font: 13px/1.45 -apple-system, 'Segoe UI', system-ui, sans-serif;
+        color: var(--text);
+      }
+      /* The stage is the scene's box: the whole window, or the fixed canvas size
+         when the page is given one. The overlays are placed inside it, so they
+         stay on the scene. */
+      #stage {
+        position: fixed;
+        inset: 0;
+      }
+      #scene {
+        position: absolute;
+        inset: 0;
+      }
+      .box {
+        position: absolute;
+        background: var(--panel);
+        border-radius: 8px;
+        box-sizing: border-box;
+        padding: 10px 12px;
+      }
+      #controls {
+        top: 12px;
+        left: 12px;
+        width: 320px;
+        max-height: calc(100% - 24px);
+        overflow: auto;
+      }
+      #controls h1 {
+        margin: 0 0 6px;
+        font-size: 14px;
+        font-weight: 600;
+      }
+      /* Every section folds by its heading (the session before F2, task D): all
+         are open when the page opens, and at a laptop's 1440 by 900 they are
+         reached whole without scrolling. */
+      #controls details {
+        border-top: 1px solid var(--line);
+        padding-top: 4px;
+        margin-top: 4px;
+      }
+      #controls details[hidden],
+      #controls [hidden] {
+        /* A hidden row stays hidden: `label { display: block }` would show it (new here). */
+        display: none;
+      }
+      #controls summary {
+        cursor: pointer;
+        list-style: none;
+      }
+      #controls summary::-webkit-details-marker {
+        display: none;
+      }
+      #controls summary::before {
+        content: '\25BE';
+        display: inline-block;
+        width: 12px;
+        color: var(--muted);
+        font-size: 10px;
+      }
+      #controls details:not([open]) > summary::before {
+        content: '\25B8';
+      }
+      #controls summary h2 {
+        display: inline;
+      }
+      #controls .row {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      #controls .row > span {
+        flex: 0 0 44px;
+        color: var(--muted);
+      }
+      #controls .row > select {
+        flex: 1 1 auto;
+        min-width: 0;
+      }
+      #controls h2,
+      #panel h3 {
+        margin: 0 0 4px;
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+      #controls label {
+        display: block;
+        margin: 2px 0;
+        cursor: pointer;
+      }
+      #controls select,
+      #controls input[type='date'] {
+        font: inherit;
+        color: var(--text);
+        background: var(--button);
+        border: 1px solid var(--line);
+        border-radius: 4px;
+        padding: 2px 4px;
+        width: 100%;
+        box-sizing: border-box;
+      }
+      #controls input[type='range'] {
+        width: 100%;
+      }
+      button {
+        font: inherit;
+        color: var(--text);
+        background: var(--button);
+        border: 1px solid #4a5a70;
+        border-radius: 4px;
+        padding: 3px 10px;
+        cursor: pointer;
+      }
+      button:disabled {
+        opacity: 0.5;
+        cursor: default;
+      }
+      .note {
+        color: var(--muted);
+        font-size: 12px;
+        margin: 4px 0 0;
+      }
+      .shown {
+        margin: 4px 0 0;
+        padding: 4px 6px;
+        border-left: 3px solid var(--accent);
+        background: rgba(255, 180, 84, 0.08);
+      }
+      #legend span {
+        display: inline-block;
+        width: 10px;
+        height: 10px;
+        border-radius: 2px;
+        margin: 0 4px 0 8px;
+        vertical-align: -1px;
+      }
+      #legend span:first-child {
+        margin-left: 0;
+      }
+      #panel {
+        top: 12px;
+        right: 12px;
+        width: 380px;
+        max-width: calc(100% - 360px);
+        max-height: calc(100% - 24px);
+        overflow: auto;
+      }
+      #panel:empty {
+        display: none;
+      }
+      #panel h2 {
+        margin: 0 0 2px;
+        font-size: 15px;
+        color: var(--accent);
+        overflow-wrap: anywhere;
+      }
+      #panel .kind {
+        color: var(--muted);
+        margin: 0 0 8px;
+      }
+      #panel table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 6px;
+      }
+      #panel th {
+        text-align: left;
+        color: var(--muted);
+        font-weight: 600;
+        padding: 2px 6px 2px 0;
+      }
+      #panel td {
+        padding: 2px 6px 2px 0;
+        vertical-align: top;
+        overflow-wrap: anywhere;
+      }
+      #panel td:first-child {
+        color: var(--muted);
+        width: 40%;
+      }
+      #panel tr.clickable {
+        cursor: pointer;
+      }
+      #panel tr.clickable:hover td {
+        color: var(--accent);
+      }
+      #panel details {
+        margin-top: 6px;
+      }
+      #panel summary,
+      #status summary {
+        cursor: pointer;
+        color: var(--muted);
+      }
+      #status {
+        left: 344px;
+        bottom: 12px;
+        max-width: calc(100% - 356px);
+        padding: 4px 10px;
+        font-size: 12px;
+      }
+      #credits {
+        margin: 0;
+        color: var(--muted);
+        font-size: 11px;
+      }
+      #credits a {
+        color: inherit;
+      }
+      #status pre {
+        margin: 4px 0 0;
+        font: 11px/1.4 ui-monospace, Menlo, monospace;
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        max-height: 40vh;
+        overflow: auto;
+      }
+      #message {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        padding: 12px 16px;
+        white-space: pre-wrap;
+      }
+      #message:empty {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="stage">
+      <div id="scene"></div>
+      <div id="controls" class="box">
+        <h1>WadiSim: flood scenarios</h1>
+        <label class="row"><span>Place</span> <select id="site"></select></label>
+        <details id="sun-section" open>
+          <summary><h2>Sun</h2></summary>
+          <input type="date" id="sun-date" />
+          <input type="range" id="sun-hour" min="0" max="24" step="0.25" />
+          <p id="sun-text" class="note"></p>
+        </details>
+        <details id="clock-section" open hidden>
+          <summary><h2>Clock</h2></summary>
+          <label class="row"><span>Pace</span> <select id="pace"></select></label>
+          <p id="pace-text" class="note"></p>
+        </details>
+        <details id="flood-section" open hidden>
+          <summary><h2>Flood</h2></summary>
+          <p id="flood-title" class="note"></p>
+          <div>
+            <button id="flood-run" type="button">Run</button>
+            <button id="flood-reset" type="button">Reset</button>
+            <button id="flood-roads" type="button" hidden>Roads under water</button>
+          </div>
+          <label id="scenario-row" hidden><input type="checkbox" id="scenario" /> <span id="scenario-label"></span></label>
+          <p id="scenario-note" class="note" hidden></p>
+          <p id="flood-state" class="note"></p>
+          <p id="shown-run" class="shown"></p>
+          <p id="legend" class="note"></p>
+        </details>
+        <p id="no-flood" class="note" hidden></p>
+        <p class="note">Click a building, road or barrier for its results. Drag to move, scroll to zoom, right-drag to turn.</p>
+      </div>
+      <div id="panel" class="box"></div>
+      <div id="status" class="box">
+        <p id="credits"></p>
+        <details>
+          <summary>Technical details</summary>
+          <pre id="status-text"></pre>
+        </details>
+      </div>
+      <div id="message" class="box">starting</div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

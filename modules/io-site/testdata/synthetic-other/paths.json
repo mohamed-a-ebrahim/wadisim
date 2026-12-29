@@ -1,0 +1,10 @@
+{
+"layer":"paths",
+"packageVersion":1,
+"crs":"LOCAL:other",
+"count":2,
+"features":[
+{"id":"p-1","values":{"surface":"gravel"},"refs":{"plot":"B"},"geometry":[[[500001,4000001],[500009,4000009]]]},
+{"id":"p-2","values":{"surface":null},"refs":{"plot":null},"geometry":[[[500010,4000001],[500029,4000001],[500029,4000019]]]}
+]
+}

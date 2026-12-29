@@ -1,0 +1,23 @@
+{
+  "comment": "Whose data the site is drawn from, as the viewers show it on the screen. The wording of each credit is data/LICENSES.md's, rows 1 to 6.",
+  "credits": [
+    {
+      "what": "Buildings",
+      "credit": "© 3DBAG by tudelft3d and 3DGI",
+      "licence": "CC BY 4.0",
+      "url": "https://docs.3dbag.nl/en/copyright/"
+    },
+    {
+      "what": "Roads",
+      "credit": "© OpenStreetMap contributors",
+      "licence": "ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "what": "Terrain",
+      "credit": "AHN4, Rijkswaterstaat",
+      "licence": "CC0 1.0",
+      "url": "https://www.ahn.nl/"
+    }
+  ]
+}

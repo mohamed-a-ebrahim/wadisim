@@ -1,0 +1,2185 @@
+{
+ "what": "bench/frame.mjs: feasibility point F2's block 1 (D-083): the second site, WebGPU, the canvas of D-070, R with W2, the person's run file warmed to 3,000 s; the five cases P, L, B, W1, S, two rounds, interleaved in that order, the cap off. Judges nothing; a hidden page, so its times are indicative",
+ "startedAt": "2026-11-24T16:30:56.132Z",
+ "madeBy": {
+  "recordedAt": "2026-11-24T16:30:56.133Z",
+  "node": "24.18.0",
+  "nodePath": "/opt/homebrew/Cellar/node@24/24.18.0/bin/node",
+  "nodePinned": "24.18.0",
+  "v8": "13.6.233.17-node.50",
+  "platform": "darwin arm64",
+  "osRelease": "27.2.0",
+  "cpu": "Apple M4",
+  "commit": "787b65868f39facfe78a0ccdde58909459322504",
+  "treeClean": false,
+  "changed": [
+   " M apps/viewer/src/selftest.ts",
+   " M bench/frame.mjs",
+   "?? experiments/023-f2/cases/",
+   "?? experiments/023-f2/readings.mjs",
+   "?? experiments/023-f2/readings.test.mjs",
+   "?? experiments/023-f2/vitest.unit.config.ts"
+  ],
+  "changedCount": 6,
+  "options": {
+   "cases": "experiments/023-f2/cases/f2.json",
+   "results": "experiments/023-f2/results",
+   "name": "rehearse1",
+   "backend": "webgpu",
+   "cap": "off",
+   "visible": false,
+   "limit": "10",
+   "judged": null,
+   "rest": "180",
+   "start-under": "2.0",
+   "wait": "2"
+  },
+  "browser": "Chrome/157.0.8103.38"
+ },
+ "options": {
+  "cases": "experiments/023-f2/cases/f2.json",
+  "results": "experiments/023-f2/results",
+  "name": "rehearse1",
+  "backend": "webgpu",
+  "cap": "off",
+  "visible": false,
+  "limit": "10",
+  "judged": null,
+  "rest": "180",
+  "start-under": "2.0",
+  "wait": "2"
+ },
+ "cases": {
+  "what": "feasibility point F2's block 1 (D-083): the second site, WebGPU, the canvas of D-070, R with W2, the person's run file warmed to 3,000 s; the five cases P, L, B, W1, S, two rounds, interleaved in that order, the cap off",
+  "page": "http://localhost:5180/",
+  "canvas": {
+   "width": 1280,
+   "height": 720
+  },
+  "rounds": 2,
+  "leftOutSeconds": 3,
+  "seconds": 6,
+  "warmUpSeconds": 3000,
+  "shared": null,
+  "cases": [
+   {
+    "name": "p",
+    "what": "P (judged): one flood at 15 steps a frame, results kept and read, lines, the traffic following, the owner's water (the second form without its marks)",
+    "query": {
+     "site": "paiporta-pilot",
+     "runfile": "ravine-3200.json",
+     "look": "RW2",
+     "water": "second",
+     "waterwithout": "marks"
+    },
+    "steps": 15,
+    "look": null,
+    "water": null,
+    "waterWithout": []
+   },
+   {
+    "name": "l",
+    "what": "L (judged only if P is not): P at 8 steps a frame",
+    "query": {
+     "site": "paiporta-pilot",
+     "runfile": "ravine-3200.json",
+     "look": "RW2",
+     "water": "second",
+     "waterwithout": "marks"
+    },
+    "steps": 8,
+    "look": null,
+    "water": null,
+    "waterWithout": []
+   },
+   {
+    "name": "b",
+    "what": "B (measured): P without results, lines and traffic",
+    "query": {
+     "site": "paiporta-pilot",
+     "runfile": "ravine-3200.json",
+     "look": "RW2",
+     "water": "second",
+     "waterwithout": "marks",
+     "arrival": "off",
+     "lines": "off",
+     "traffic": "off"
+    },
+    "steps": 15,
+    "look": null,
+    "water": null,
+    "waterWithout": []
+   },
+   {
+    "name": "w1",
+    "what": "W1 (measured): P in the water's first form",
+    "query": {
+     "site": "paiporta-pilot",
+     "runfile": "ravine-3200.json",
+     "look": "RW2",
+     "water": "first"
+    },
+    "steps": 15,
+    "look": null,
+    "water": null,
+    "waterWithout": []
+   },
+   {
+    "name": "s",
+    "what": "S (measured): P with the scenario loaded, so that a second flood and its traffic step too: the page as a person opens it",
+    "query": {
+     "site": "paiporta-pilot",
+     "runfile": "ravine-3200.json",
+     "look": "RW2",
+     "water": "second",
+     "waterwithout": "marks",
+     "scenario": "street-barrier.json"
+    },
+    "steps": 15,
+    "look": null,
+    "water": null,
+    "waterWithout": []
+   }
+  ]
+ },
+ "method": "the viewer's own loop, 3 s of frames left out, then the intervals between frames over 6 s; the browser's frame cap off (--disable-frame-rate-limit --disable-gpu-vsync) and a frame request a 2 ms timer; each case's flood warmed to 3000 simulated seconds; every run of a case on a page of its own; the cases interleaved over 2 round(s); the load average before every run",
+ "loadAtStart": {
+  "loadAverage1m5m15m": [
+   1.9130859375,
+   2.28955078125,
+   2.892578125
+  ],
+  "logicalCpus": 10,
+  "at": "2026-11-24T16:30:56.153Z"
+ },
+ "stoppedAtLimit": false,
+ "stoppedBecause": null,
+ "runs": [
+  {
+   "name": "p",
+   "round": 1,
+   "what": "P (judged): one flood at 15 steps a frame, results kept and read, lines, the traffic following, the owner's water (the second form without its marks)",
+   "steps": 15,
+   "loadBefore": {
+    "loadAverage1m5m15m": [
+     1.9130859375,
+     2.28955078125,
+     2.892578125
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-24T16:30:57.285Z"
+   },
+   "url": "http://localhost:5180/?selftest=1&width=1280&height=720&site=paiporta-pilot&runfile=ravine-3200.json&look=RW2&water=second&waterwithout=marks",
+   "page": {
+    "siteId": "paiporta-pilot",
+    "frame": {
+     "horizontalCrs": "EPSG:25830",
+     "verticalDatum": null,
+     "origin": {
+      "e": 722100,
+      "n": 4367400,
+      "h": 0
+     },
+     "bbox": {
+      "minE": 721600,
+      "minN": 4366900,
+      "maxE": 722600,
+      "maxN": 4367900
+     }
+    },
+    "layers": {
+     "buildings": 1638,
+     "building_parts": 7137,
+     "parcels": 1745,
+     "roads": 641
+    },
+    "host": {
+     "renderer": "WebGPURenderer",
+     "backend": "webgpu",
+     "threeRevision": "187",
+     "canvas": {
+      "cssWidth": 1280,
+      "cssHeight": 720,
+      "width": 2560,
+      "height": 1440
+     },
+     "pixelRatio": 2,
+     "antialias": true,
+     "samples": 4,
+     "gpu": "vendor \"apple\", architecture \"metal-3\"",
+     "cameraNear": 0.7071067811865476,
+     "cameraFar": 14142.135623730952,
+     "look": {
+      "name": "R with W2",
+      "level": 4,
+      "upscale": true,
+      "water": "second"
+     },
+     "sun": "given"
+    },
+    "terrain": {
+     "factor": 1,
+     "renderGrid": {
+      "westE": 721600,
+      "northN": 4367900,
+      "cellSize": 1,
+      "nx": 1000,
+      "ny": 1000
+     },
+     "chunks": 64,
+     "vertices": 1014049,
+     "triangles": 1996002,
+     "buildMs": 76,
+     "workMs": 75,
+     "longestBlockMs": 15.5,
+     "minHeight": 14.263168334960938,
+     "maxHeight": 28.568025588989258
+    },
+    "terrainFactor": {
+     "factor": 1,
+     "cellSize": 1,
+     "triangles": 1996002,
+     "withinBudget": true,
+     "byRule": true
+    },
+    "terrainBounds": {
+     "minE": 721600,
+     "minN": 4366900,
+     "maxE": 722600,
+     "maxN": 4367900,
+     "minH": 14.263168334960938,
+     "maxH": 28.568025588989258
+    },
+    "primarySolids": {
+     "features": 1638,
+     "solids": 7137,
+     "vertices": 299605,
+     "triangles": 166638,
+     "skippedSolids": 38,
+     "areaCheckFailures": 0,
+     "largestRoofAreaErrorM2": 5.684341886080801e-13,
+     "buildMs": 35.599999994039536
+    },
+    "solids": [
+     {
+      "declaration": {
+       "layer": "building_parts",
+       "base": "hBase",
+       "top": "hTop",
+       "feature": "building"
+      },
+      "featureLayer": "buildings",
+      "stats": {
+       "features": 1638,
+       "solids": 7137,
+       "vertices": 299605,
+       "triangles": 166638,
+       "skippedSolids": 38,
+       "areaCheckFailures": 0,
+       "largestRoofAreaErrorM2": 5.684341886080801e-13,
+       "buildMs": 35.599999994039536
+      }
+     }
+    ],
+    "maskClasses": [
+     {
+      "value": 0,
+      "label": "as published"
+     },
+     {
+      "value": 1,
+      "label": "as published, cell centre under a building part footprint: interpolated by the publisher (reasoned, not known)"
+     }
+    ],
+    "loadTimings": {
+     "fetchMs": 14.800000011920929,
+     "parseMs": 28.799999997019768,
+     "buildMs": 2.7999999970197678,
+     "totalMs": 46.400000005960464,
+     "longestBlockMs": 31
+    },
+    "window": {
+     "innerWidth": 1320,
+     "innerHeight": 693,
+     "devicePixelRatio": 2
+    },
+    "visibilityState": "hidden",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36"
+   },
+   "openSeconds": 0.876,
+   "warm": {
+    "flood": true,
+    "warmedTo": 3000.0673191387373,
+    "warmSeconds": 16.599,
+    "cellSize": 1,
+    "cells": 1000000,
+    "timeStep": 0.0706746288284613,
+    "stopped": null
+   },
+   "pageVisibility": "hidden",
+   "look": {
+    "name": "R with W2",
+    "level": 4,
+    "upscale": true,
+    "water": "second"
+   },
+   "frames": {
+    "count": 512,
+    "median": 11.799999997019768,
+    "p95": 13.099999994039536,
+    "max": 227,
+    "min": 3.8999999910593033,
+    "mean": 11.741406249988358
+   },
+   "flood": {
+    "timeBefore": 3284.1793270286175,
+    "timeAfter": 3829.0807152950297,
+    "stepsAFrame": 15.05859375,
+    "stopped": null,
+    "timesRealTime": 90.6416575066459
+   },
+   "loadAfter": {
+    "loadAverage1m5m15m": [
+     1.8564453125,
+     2.2431640625,
+     2.8544921875
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-24T16:31:23.816Z"
+   }
+  },
+  {
+   "name": "l",
+   "round": 1,
+   "what": "L (judged only if P is not): P at 8 steps a frame",
+   "steps": 8,
+   "loadBefore": {
+    "loadAverage1m5m15m": [
+     1.8564453125,
+     2.2431640625,
+     2.8544921875
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-24T16:31:23.816Z"
+   },
+   "url": "http://localhost:5180/?selftest=1&width=1280&height=720&site=paiporta-pilot&runfile=ravine-3200.json&look=RW2&water=second&waterwithout=marks",
+   "page": {
+    "siteId": "paiporta-pilot",
+    "frame": {
+     "horizontalCrs": "EPSG:25830",
+     "verticalDatum": null,
+     "origin": {
+      "e": 722100,
+      "n": 4367400,
+      "h": 0
+     },
+     "bbox": {
+      "minE": 721600,
+      "minN": 4366900,
+      "maxE": 722600,
+      "maxN": 4367900
+     }
+    },
+    "layers": {
+     "buildings": 1638,
+     "building_parts": 7137,
+     "parcels": 1745,
+     "roads": 641
+    },
+    "host": {
+     "renderer": "WebGPURenderer",
+     "backend": "webgpu",
+     "threeRevision": "187",
+     "canvas": {
+      "cssWidth": 1280,
+      "cssHeight": 720,
+      "width": 2560,
+      "height": 1440
+     },
+     "pixelRatio": 2,
+     "antialias": true,
+     "samples": 4,
+     "gpu": "vendor \"apple\", architecture \"metal-3\"",
+     "cameraNear": 0.7071067811865476,
+     "cameraFar": 14142.135623730952,
+     "look": {
+      "name": "R with W2",
+      "level": 4,
+      "upscale": true,
+      "water": "second"
+     },
+     "sun": "given"
+    },
+    "terrain": {
+     "factor": 1,
+     "renderGrid": {
+      "westE": 721600,
+      "northN": 4367900,
+      "cellSize": 1,
+      "nx": 1000,
+      "ny": 1000
+     },
+     "chunks": 64,
+     "vertices": 1014049,
+     "triangles": 1996002,
+     "buildMs": 85.29999999701977,
+     "workMs": 84.19999995827675,
+     "longestBlockMs": 16.200000002980232,
+     "minHeight": 14.263168334960938,
+     "maxHeight": 28.568025588989258
+    },
+    "terrainFactor": {
+     "factor": 1,
+     "cellSize": 1,
+     "triangles": 1996002,
+     "withinBudget": true,
+     "byRule": true
+    },
+    "terrainBounds": {
+     "minE": 721600,
+     "minN": 4366900,
+     "maxE": 722600,
+     "maxN": 4367900,
+     "minH": 14.263168334960938,
+     "maxH": 28.568025588989258
+    },
+    "primarySolids": {
+     "features": 1638,
+     "solids": 7137,
+     "vertices": 299605,
+     "triangles": 166638,
+     "skippedSolids": 38,
+     "areaCheckFailures": 0,
+     "largestRoofAreaErrorM2": 5.684341886080801e-13,
+     "buildMs": 46.29999999701977
+    },
+    "solids": [
+     {
+      "declaration": {
+       "layer": "building_parts",
+       "base": "hBase",
+       "top": "hTop",
+       "feature": "building"
+      },
+      "featureLayer": "buildings",
+      "stats": {
+       "features": 1638,
+       "solids": 7137,
+       "vertices": 299605,
+       "triangles": 166638,
+       "skippedSolids": 38,
+       "areaCheckFailures": 0,
+       "largestRoofAreaErrorM2": 5.684341886080801e-13,
+       "buildMs": 46.29999999701977
+      }
+     }
+    ],
+    "maskClasses": [
+     {
+      "value": 0,
+      "label": "as published"
+     },
+     {
+      "value": 1,
+      "label": "as published, cell centre under a building part footprint: interpolated by the publisher (reasoned, not known)"
+     }
+    ],
+    "loadTimings": {
+     "fetchMs": 12.000000014901161,
+     "parseMs": 34.69999998807907,
+     "buildMs": 3.7999999970197678,
+     "totalMs": 50.5,
+     "longestBlockMs": 37.69999998807907
+    },
+    "window": {
+     "innerWidth": 1320,
+     "innerHeight": 693,
+     "devicePixelRatio": 2
+    },
+    "visibilityState": "hidden",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36"
+   },
+   "openSeconds": 1.008,
+   "warm": {
+    "flood": true,
+    "warmedTo": 3000.0673191387373,
+    "warmSeconds": 16.19,
+    "cellSize": 1,
+    "cells": 1000000,
+    "timeStep": 0.0706746288284613,
+    "stopped": null
+   },
+   "pageVisibility": "hidden",
+   "look": {
+    "name": "R with W2",
+    "level": 4,
+    "upscale": true,
+    "water": "second"
+   },
+   "frames": {
+    "count": 644,
+    "median": 8.900000005960464,
+    "p95": 10.099999994039536,
+    "max": 325.79999999701977,
+    "min": 3.9000000059604645,
+    "mean": 9.318167701872609
+   },
+   "flood": {
+    "timeBefore": 3188.909927368031,
+    "timeAfter": 3554.7218061834587,
+    "stepsAFrame": 8.037267080745341,
+    "stopped": null,
+    "timesRealTime": 60.959502543795864
+   },
+   "loadAfter": {
+    "loadAverage1m5m15m": [
+     2.27392578125,
+     2.30419921875,
+     2.85693359375
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-24T16:31:50.059Z"
+   }
+  },
+  {
+   "name": "b",
+   "round": 1,
+   "what": "B (measured): P without results, lines and traffic",
+   "steps": 15,
+   "loadBefore": {
+    "loadAverage1m5m15m": [
+     2.27392578125,
+     2.30419921875,
+     2.85693359375
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-24T16:31:50.059Z"
+   },
+   "url": "http://localhost:5180/?selftest=1&width=1280&height=720&site=paiporta-pilot&runfile=ravine-3200.json&look=RW2&water=second&waterwithout=marks&arrival=off&lines=off&traffic=off",
+   "page": {
+    "siteId": "paiporta-pilot",
+    "frame": {
+     "horizontalCrs": "EPSG:25830",
+     "verticalDatum": null,
+     "origin": {
+      "e": 722100,
+      "n": 4367400,
+      "h": 0
+     },
+     "bbox": {
+      "minE": 721600,
+      "minN": 4366900,
+      "maxE": 722600,
+      "maxN": 4367900
+     }
+    },
+    "layers": {
+     "buildings": 1638,
+     "building_parts": 7137,
+     "parcels": 1745,
+     "roads": 641
+    },
+    "host": {
+     "renderer": "WebGPURenderer",
+     "backend": "webgpu",
+     "threeRevision": "187",
+     "canvas": {
+      "cssWidth": 1280,
+      "cssHeight": 720,
+      "width": 2560,
+      "height": 1440
+     },
+     "pixelRatio": 2,
+     "antialias": true,
+     "samples": 4,
+     "gpu": "vendor \"apple\", architecture \"metal-3\"",
+     "cameraNear": 0.7071067811865476,
+     "cameraFar": 14142.135623730952,
+     "look": {
+      "name": "R with W2",
+      "level": 4,
+      "upscale": true,
+      "water": "second"
+     },
+     "sun": "given"
+    },
+    "terrain": {
+     "factor": 1,
+     "renderGrid": {
+      "westE": 721600,
+      "northN": 4367900,
+      "cellSize": 1,
+      "nx": 1000,
+      "ny": 1000
+     },
+     "chunks": 64,
+     "vertices": 1014049,
+     "triangles": 1996002,
+     "buildMs": 88.70000000298023,
+     "workMs": 87.80000001192093,
+     "longestBlockMs": 16.400000005960464,
+     "minHeight": 14.263168334960938,
+     "maxHeight": 28.568025588989258
+    },
+    "terrainFactor": {
+     "factor": 1,
+     "cellSize": 1,
+     "triangles": 1996002,
+     "withinBudget": true,
+     "byRule": true
+    },
+    "terrainBounds": {
+     "minE": 721600,
+     "minN": 4366900,
+     "maxE": 722600,
+     "maxN": 4367900,
+     "minH": 14.263168334960938,
+     "maxH": 28.568025588989258
+    },
+    "primarySolids": {
+     "features": 1638,
+     "solids": 7137,
+     "vertices": 299605,
+     "triangles": 166638,
+     "skippedSolids": 38,
+     "areaCheckFailures": 0,
+     "largestRoofAreaErrorM2": 5.684341886080801e-13,
+     "buildMs": 46.8999999910593
+    },
+    "solids": [
+     {
+      "declaration": {
+       "layer": "building_parts",
+       "base": "hBase",
+       "top": "hTop",
+       "feature": "building"
+      },
+      "featureLayer": "buildings",
+      "stats": {
+       "features": 1638,
+       "solids": 7137,
+       "vertices": 299605,
+       "triangles": 166638,
+       "skippedSolids": 38,
+       "areaCheckFailures": 0,
+       "largestRoofAreaErrorM2": 5.684341886080801e-13,
+       "buildMs": 46.8999999910593
+      }
+     }
+    ],
+    "maskClasses": [
+     {
+      "value": 0,
+      "label": "as published"
+     },
+     {
+      "value": 1,
+      "label": "as published, cell centre under a building part footprint: interpolated by the publisher (reasoned, not known)"
+     }
+    ],
+    "loadTimings": {
+     "fetchMs": 7.100000008940697,
+     "parseMs": 30,
+     "buildMs": 3.0999999940395355,
+     "totalMs": 40.20000000298023,
+     "longestBlockMs": 32.599999994039536
+    },
+    "window": {
+     "innerWidth": 1320,
+     "innerHeight": 693,
+     "devicePixelRatio": 2
+    },
+    "visibilityState": "hidden",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36"
+   },
+   "openSeconds": 0.58,
+   "warm": {
+    "flood": true,
+    "warmedTo": 3000.0673191387373,
+    "warmSeconds": 11.048,
+    "cellSize": 1,
+    "cells": 1000000,
+    "timeStep": 0.0706746288284613,
+    "stopped": null
+   },
+   "pageVisibility": "hidden",
+   "look": {
+    "name": "R with W2",
+    "level": 4,
+    "upscale": true,
+    "water": "second"
+   },
+   "frames": {
+    "count": 564,
+    "median": 10.600000008940697,
+    "p95": 11.299999997019768,
+    "max": 12.600000008940697,
+    "min": 9.400000005960464,
+    "mean": 10.647340425521346
+   },
+   "flood": {
+    "timeBefore": 3324.4638654607647,
+    "timeAfter": 3925.551583645698,
+    "stepsAFrame": 15.079787234042554,
+    "stopped": null,
+    "timesRealTime": 100.09620459035318
+   },
+   "loadAfter": {
+    "loadAverage1m5m15m": [
+     2.24755859375,
+     2.298828125,
+     2.84130859375
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-24T16:32:10.751Z"
+   }
+  },
+  {
+   "name": "w1",
+   "round": 1,
+   "what": "W1 (measured): P in the water's first form",
+   "steps": 15,
+   "loadBefore": {
+    "loadAverage1m5m15m": [
+     2.24755859375,
+     2.298828125,
+     2.84130859375
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-24T16:32:10.751Z"
+   },
+   "url": "http://localhost:5180/?selftest=1&width=1280&height=720&site=paiporta-pilot&runfile=ravine-3200.json&look=RW2&water=first",
+   "page": {
+    "siteId": "paiporta-pilot",
+    "frame": {
+     "horizontalCrs": "EPSG:25830",
+     "verticalDatum": null,
+     "origin": {
+      "e": 722100,
+      "n": 4367400,
+      "h": 0
+     },
+     "bbox": {
+      "minE": 721600,
+      "minN": 4366900,
+      "maxE": 722600,
+      "maxN": 4367900
+     }
+    },
+    "layers": {
+     "buildings": 1638,
+     "building_parts": 7137,
+     "parcels": 1745,
+     "roads": 641
+    },
+    "host": {
+     "renderer": "WebGPURenderer",
+     "backend": "webgpu",
+     "threeRevision": "187",
+     "canvas": {
+      "cssWidth": 1280,
+      "cssHeight": 720,
+      "width": 2560,
+      "height": 1440
+     },
+     "pixelRatio": 2,
+     "antialias": true,
+     "samples": 4,
+     "gpu": "vendor \"apple\", architecture \"metal-3\"",
+     "cameraNear": 0.7071067811865476,
+     "cameraFar": 14142.135623730952,
+     "look": {
+      "name": "R with W2",
+      "level": 4,
+      "upscale": true,
+      "water": "first"
+     },
+     "sun": "given"
+    },
+    "terrain": {
+     "factor": 1,
+     "renderGrid": {
+      "westE": 721600,
+      "northN": 4367900,
+      "cellSize": 1,
+      "nx": 1000,
+      "ny": 1000
+     },
+     "chunks": 64,
+     "vertices": 1014049,
+     "triangles": 1996002,
+     "buildMs": 101.90000000596046,
+     "workMs": 100.80000002682209,
+     "longestBlockMs": 19.700000002980232,
+     "minHeight": 14.263168334960938,
+     "maxHeight": 28.568025588989258
+    },
+    "terrainFactor": {
+     "factor": 1,
+     "cellSize": 1,
+     "triangles": 1996002,
+     "withinBudget": true,
+     "byRule": true
+    },
+    "terrainBounds": {
+     "minE": 721600,
+     "minN": 4366900,
+     "maxE": 722600,
+     "maxN": 4367900,
+     "minH": 14.263168334960938,
+     "maxH": 28.568025588989258
+    },
+    "primarySolids": {
+     "features": 1638,
+     "solids": 7137,
+     "vertices": 299605,
+     "triangles": 166638,
+     "skippedSolids": 38,
+     "areaCheckFailures": 0,
+     "largestRoofAreaErrorM2": 5.684341886080801e-13,
+     "buildMs": 48.5
+    },
+    "solids": [
+     {
+      "declaration": {
+       "layer": "building_parts",
+       "base": "hBase",
+       "top": "hTop",
+       "feature": "building"
+      },
+      "featureLayer": "buildings",
+      "stats": {
+       "features": 1638,
+       "solids": 7137,
+       "vertices": 299605,
+       "triangles": 166638,
+       "skippedSolids": 38,
+       "areaCheckFailures": 0,
+       "largestRoofAreaErrorM2": 5.684341886080801e-13,
+       "buildMs": 48.5
+      }
+     }
+    ],
+    "maskClasses": [
+     {
+      "value": 0,
+      "label": "as published"
+     },
+     {
+      "value": 1,
+      "label": "as published, cell centre under a building part footprint: interpolated by the publisher (reasoned, not known)"
+     }
+    ],
+    "loadTimings": {
+     "fetchMs": 8.100000008940697,
+     "parseMs": 34.8999999910593,
+     "buildMs": 3.5,
+     "totalMs": 46.5,
+     "longestBlockMs": 37.79999999701977
+    },
+    "window": {
+     "innerWidth": 1320,
+     "innerHeight": 693,
+     "devicePixelRatio": 2
+    },
+    "visibilityState": "hidden",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36"
+   },
+   "openSeconds": 1.1,
+   "warm": {
+    "flood": true,
+    "warmedTo": 3000.0673191387373,
+    "warmSeconds": 16.375,
+    "cellSize": 1,
+    "cells": 1000000,
+    "timeStep": 0.0706746288284613,
+    "stopped": null
+   },
+   "pageVisibility": "hidden",
+   "look": {
+    "name": "R with W2",
+    "level": 4,
+    "upscale": true,
+    "water": "first"
+   },
+   "frames": {
+    "count": 462,
+    "median": 12.899999991059303,
+    "p95": 14.10000000819564,
+    "max": 219.09999999403954,
+    "min": 3.8999999910593033,
+    "mean": 12.991774891781343
+   },
+   "flood": {
+    "timeBefore": 3259.7965800828442,
+    "timeAfter": 3751.69199672801,
+    "stepsAFrame": 15.064935064935066,
+    "stopped": null,
+    "timesRealTime": 81.95252018341968
+   },
+   "loadAfter": {
+    "loadAverage1m5m15m": [
+     2.296875,
+     2.3056640625,
+     2.8271484375
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-24T16:32:37.280Z"
+   }
+  },
+  {
+   "name": "s",
+   "round": 1,
+   "what": "S (measured): P with the scenario loaded, so that a second flood and its traffic step too: the page as a person opens it",
+   "steps": 15,
+   "loadBefore": {
+    "loadAverage1m5m15m": [
+     2.296875,
+     2.3056640625,
+     2.8271484375
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-24T16:32:37.280Z"
+   },
+   "url": "http://localhost:5180/?selftest=1&width=1280&height=720&site=paiporta-pilot&runfile=ravine-3200.json&look=RW2&water=second&waterwithout=marks&scenario=street-barrier.json",
+   "page": {
+    "siteId": "paiporta-pilot",
+    "frame": {
+     "horizontalCrs": "EPSG:25830",
+     "verticalDatum": null,
+     "origin": {
+      "e": 722100,
+      "n": 4367400,
+      "h": 0
+     },
+     "bbox": {
+      "minE": 721600,
+      "minN": 4366900,
+      "maxE": 722600,
+      "maxN": 4367900
+     }
+    },
+    "layers": {
+     "buildings": 1638,
+     "building_parts": 7137,
+     "parcels": 1745,
+     "roads": 641
+    },
+    "host": {
+     "renderer": "WebGPURenderer",
+     "backend": "webgpu",
+     "threeRevision": "187",
+     "canvas": {
+      "cssWidth": 1280,
+      "cssHeight": 720,
+      "width": 2560,
+      "height": 1440
+     },
+     "pixelRatio": 2,
+     "antialias": true,
+     "samples": 4,
+     "gpu": "vendor \"apple\", architecture \"metal-3\"",
+     "cameraNear": 0.7071067811865476,
+     "cameraFar": 14142.135623730952,
+     "look": {
+      "name": "R with W2",
+      "level": 4,
+      "upscale": true,
+      "water": "second"
+     },
+     "sun": "given"
+    },
+    "terrain": {
+     "factor": 1,
+     "renderGrid": {
+      "westE": 721600,
+      "northN": 4367900,
+      "cellSize": 1,
+      "nx": 1000,
+      "ny": 1000
+     },
+     "chunks": 64,
+     "vertices": 1014049,
+     "triangles": 1996002,
+     "buildMs": 101.5,
+     "workMs": 100.70000000298023,
+     "longestBlockMs": 20.900000005960464,
+     "minHeight": 14.263168334960938,
+     "maxHeight": 28.568025588989258
+    },
+    "terrainFactor": {
+     "factor": 1,
+     "cellSize": 1,
+     "triangles": 1996002,
+     "withinBudget": true,
+     "byRule": true
+    },
+    "terrainBounds": {
+     "minE": 721600,
+     "minN": 4366900,
+     "maxE": 722600,
+     "maxN": 4367900,
+     "minH": 14.263168334960938,
+     "maxH": 28.568025588989258
+    },
+    "primarySolids": {
+     "features": 1638,
+     "solids": 7137,
+     "vertices": 299605,
+     "triangles": 166638,
+     "skippedSolids": 38,
+     "areaCheckFailures": 0,
+     "largestRoofAreaErrorM2": 5.684341886080801e-13,
+     "buildMs": 52.30000001192093
+    },
+    "solids": [
+     {
+      "declaration": {
+       "layer": "building_parts",
+       "base": "hBase",
+       "top": "hTop",
+       "feature": "building"
+      },
+      "featureLayer": "buildings",
+      "stats": {
+       "features": 1638,
+       "solids": 7137,
+       "vertices": 299605,
+       "triangles": 166638,
+       "skippedSolids": 38,
+       "areaCheckFailures": 0,
+       "largestRoofAreaErrorM2": 5.684341886080801e-13,
+       "buildMs": 52.30000001192093
+      }
+     }
+    ],
+    "maskClasses": [
+     {
+      "value": 0,
+      "label": "as published"
+     },
+     {
+      "value": 1,
+      "label": "as published, cell centre under a building part footprint: interpolated by the publisher (reasoned, not known)"
+     }
+    ],
+    "loadTimings": {
+     "fetchMs": 7.5,
+     "parseMs": 36.20000000298023,
+     "buildMs": 4.200000002980232,
+     "totalMs": 47.900000005960464,
+     "longestBlockMs": 39.70000000298023
+    },
+    "window": {
+     "innerWidth": 1320,
+     "innerHeight": 693,
+     "devicePixelRatio": 2
+    },
+    "visibilityState": "hidden",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36"
+   },
+   "openSeconds": 1.295,
+   "warm": {
+    "flood": true,
+    "warmedTo": 3000.0673191387373,
+    "warmSeconds": 31.949,
+    "cellSize": 1,
+    "cells": 1000000,
+    "timeStep": 0.0706746288284613,
+    "stopped": null
+   },
+   "pageVisibility": "hidden",
+   "look": {
+    "name": "R with W2",
+    "level": 4,
+    "upscale": true,
+    "water": "second"
+   },
+   "frames": {
+    "count": 352,
+    "median": 16.900000005960464,
+    "p95": 18.74500000029802,
+    "max": 106.59999999403954,
+    "min": 4.0999999940395355,
+    "mean": 17.085511363661762
+   },
+   "flood": {
+    "timeBefore": 3203.610250164323,
+    "timeAfter": 3579.952648675172,
+    "stepsAFrame": 15.127840909090908,
+    "stopped": null,
+    "timesRealTime": 62.576677892002024
+   },
+   "loadAfter": {
+    "loadAverage1m5m15m": [
+     2.3701171875,
+     2.31005859375,
+     2.80078125
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-24T16:33:19.629Z"
+   }
+  },
+  {
+   "name": "p",
+   "round": 2,
+   "what": "P (judged): one flood at 15 steps a frame, results kept and read, lines, the traffic following, the owner's water (the second form without its marks)",
+   "steps": 15,
+   "loadBefore": {
+    "loadAverage1m5m15m": [
+     2.3701171875,
+     2.31005859375,
+     2.80078125
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-24T16:33:19.630Z"
+   },
+   "url": "http://localhost:5180/?selftest=1&width=1280&height=720&site=paiporta-pilot&runfile=ravine-3200.json&look=RW2&water=second&waterwithout=marks",
+   "page": {
+    "siteId": "paiporta-pilot",
+    "frame": {
+     "horizontalCrs": "EPSG:25830",
+     "verticalDatum": null,
+     "origin": {
+      "e": 722100,
+      "n": 4367400,
+      "h": 0
+     },
+     "bbox": {
+      "minE": 721600,
+      "minN": 4366900,
+      "maxE": 722600,
+      "maxN": 4367900
+     }
+    },
+    "layers": {
+     "buildings": 1638,
+     "building_parts": 7137,
+     "parcels": 1745,
+     "roads": 641
+    },
+    "host": {
+     "renderer": "WebGPURenderer",
+     "backend": "webgpu",
+     "threeRevision": "187",
+     "canvas": {
+      "cssWidth": 1280,
+      "cssHeight": 720,
+      "width": 2560,
+      "height": 1440
+     },
+     "pixelRatio": 2,
+     "antialias": true,
+     "samples": 4,
+     "gpu": "vendor \"apple\", architecture \"metal-3\"",
+     "cameraNear": 0.7071067811865476,
+     "cameraFar": 14142.135623730952,
+     "look": {
+      "name": "R with W2",
+      "level": 4,
+      "upscale": true,
+      "water": "second"
+     },
+     "sun": "given"
+    },
+    "terrain": {
+     "factor": 1,
+     "renderGrid": {
+      "westE": 721600,
+      "northN": 4367900,
+      "cellSize": 1,
+      "nx": 1000,
+      "ny": 1000
+     },
+     "chunks": 64,
+     "vertices": 1014049,
+     "triangles": 1996002,
+     "buildMs": 114.90000000596046,
+     "workMs": 113.5,
+     "longestBlockMs": 24.099999994039536,
+     "minHeight": 14.263168334960938,
+     "maxHeight": 28.568025588989258
+    },
+    "terrainFactor": {
+     "factor": 1,
+     "cellSize": 1,
+     "triangles": 1996002,
+     "withinBudget": true,
+     "byRule": true
+    },
+    "terrainBounds": {
+     "minE": 721600,
+     "minN": 4366900,
+     "maxE": 722600,
+     "maxN": 4367900,
+     "minH": 14.263168334960938,
+     "maxH": 28.568025588989258
+    },
+    "primarySolids": {
+     "features": 1638,
+     "solids": 7137,
+     "vertices": 299605,
+     "triangles": 166638,
+     "skippedSolids": 38,
+     "areaCheckFailures": 0,
+     "largestRoofAreaErrorM2": 5.684341886080801e-13,
+     "buildMs": 54.79999999701977
+    },
+    "solids": [
+     {
+      "declaration": {
+       "layer": "building_parts",
+       "base": "hBase",
+       "top": "hTop",
+       "feature": "building"
+      },
+      "featureLayer": "buildings",
+      "stats": {
+       "features": 1638,
+       "solids": 7137,
+       "vertices": 299605,
+       "triangles": 166638,
+       "skippedSolids": 38,
+       "areaCheckFailures": 0,
+       "largestRoofAreaErrorM2": 5.684341886080801e-13,
+       "buildMs": 54.79999999701977
+      }
+     }
+    ],
+    "maskClasses": [
+     {
+      "value": 0,
+      "label": "as published"
+     },
+     {
+      "value": 1,
+      "label": "as published, cell centre under a building part footprint: interpolated by the publisher (reasoned, not known)"
+     }
+    ],
+    "loadTimings": {
+     "fetchMs": 12.299999997019768,
+     "parseMs": 46.099999994039536,
+     "buildMs": 4.700000002980232,
+     "totalMs": 63.099999994039536,
+     "longestBlockMs": 50.099999994039536
+    },
+    "window": {
+     "innerWidth": 1320,
+     "innerHeight": 693,
+     "devicePixelRatio": 2
+    },
+    "visibilityState": "hidden",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36"
+   },
+   "openSeconds": 1.037,
+   "warm": {
+    "flood": true,
+    "warmedTo": 3000.0673191387373,
+    "warmSeconds": 16.295,
+    "cellSize": 1,
+    "cells": 1000000,
+    "timeStep": 0.0706746288284613,
+    "stopped": null
+   },
+   "pageVisibility": "hidden",
+   "look": {
+    "name": "R with W2",
+    "level": 4,
+    "upscale": true,
+    "water": "second"
+   },
+   "frames": {
+    "count": 502,
+    "median": 11.899999998509884,
+    "p95": 12.895000006258487,
+    "max": 232.70000000298023,
+    "min": 3.9000000059604645,
+    "mean": 11.974900398418248
+   },
+   "flood": {
+    "timeBefore": 3290.540043623167,
+    "timeAfter": 3825.900356997755,
+    "stepsAFrame": 15.089641434262948,
+    "stopped": null,
+    "timesRealTime": 89.05750962738414
+   },
+   "loadAfter": {
+    "loadAverage1m5m15m": [
+     2.6728515625,
+     2.38134765625,
+     2.8115234375
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-24T16:33:46.057Z"
+   }
+  },
+  {
+   "name": "l",
+   "round": 2,
+   "what": "L (judged only if P is not): P at 8 steps a frame",
+   "steps": 8,
+   "loadBefore": {
+    "loadAverage1m5m15m": [
+     2.6728515625,
+     2.38134765625,
+     2.8115234375
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-24T16:33:46.057Z"
+   },
+   "url": "http://localhost:5180/?selftest=1&width=1280&height=720&site=paiporta-pilot&runfile=ravine-3200.json&look=RW2&water=second&waterwithout=marks",
+   "page": {
+    "siteId": "paiporta-pilot",
+    "frame": {
+     "horizontalCrs": "EPSG:25830",
+     "verticalDatum": null,
+     "origin": {
+      "e": 722100,
+      "n": 4367400,
+      "h": 0
+     },
+     "bbox": {
+      "minE": 721600,
+      "minN": 4366900,
+      "maxE": 722600,
+      "maxN": 4367900
+     }
+    },
+    "layers": {
+     "buildings": 1638,
+     "building_parts": 7137,
+     "parcels": 1745,
+     "roads": 641
+    },
+    "host": {
+     "renderer": "WebGPURenderer",
+     "backend": "webgpu",
+     "threeRevision": "187",
+     "canvas": {
+      "cssWidth": 1280,
+      "cssHeight": 720,
+      "width": 2560,
+      "height": 1440
+     },
+     "pixelRatio": 2,
+     "antialias": true,
+     "samples": 4,
+     "gpu": "vendor \"apple\", architecture \"metal-3\"",
+     "cameraNear": 0.7071067811865476,
+     "cameraFar": 14142.135623730952,
+     "look": {
+      "name": "R with W2",
+      "level": 4,
+      "upscale": true,
+      "water": "second"
+     },
+     "sun": "given"
+    },
+    "terrain": {
+     "factor": 1,
+     "renderGrid": {
+      "westE": 721600,
+      "northN": 4367900,
+      "cellSize": 1,
+      "nx": 1000,
+      "ny": 1000
+     },
+     "chunks": 64,
+     "vertices": 1014049,
+     "triangles": 1996002,
+     "buildMs": 121.70000000298023,
+     "workMs": 120.60000002384186,
+     "longestBlockMs": 24.700000002980232,
+     "minHeight": 14.263168334960938,
+     "maxHeight": 28.568025588989258
+    },
+    "terrainFactor": {
+     "factor": 1,
+     "cellSize": 1,
+     "triangles": 1996002,
+     "withinBudget": true,
+     "byRule": true
+    },
+    "terrainBounds": {
+     "minE": 721600,
+     "minN": 4366900,
+     "maxE": 722600,
+     "maxN": 4367900,
+     "minH": 14.263168334960938,
+     "maxH": 28.568025588989258
+    },
+    "primarySolids": {
+     "features": 1638,
+     "solids": 7137,
+     "vertices": 299605,
+     "triangles": 166638,
+     "skippedSolids": 38,
+     "areaCheckFailures": 0,
+     "largestRoofAreaErrorM2": 5.684341886080801e-13,
+     "buildMs": 54.5
+    },
+    "solids": [
+     {
+      "declaration": {
+       "layer": "building_parts",
+       "base": "hBase",
+       "top": "hTop",
+       "feature": "building"
+      },
+      "featureLayer": "buildings",
+      "stats": {
+       "features": 1638,
+       "solids": 7137,
+       "vertices": 299605,
+       "triangles": 166638,
+       "skippedSolids": 38,
+       "areaCheckFailures": 0,
+       "largestRoofAreaErrorM2": 5.684341886080801e-13,
+       "buildMs": 54.5
+      }
+     }
+    ],
+    "maskClasses": [
+     {
+      "value": 0,
+      "label": "as published"
+     },
+     {
+      "value": 1,
+      "label": "as published, cell centre under a building part footprint: interpolated by the publisher (reasoned, not known)"
+     }
+    ],
+    "loadTimings": {
+     "fetchMs": 13.399999991059303,
+     "parseMs": 49.30000001192093,
+     "buildMs": 5.799999997019768,
+     "totalMs": 68.5,
+     "longestBlockMs": 54.29999999701977
+    },
+    "window": {
+     "innerWidth": 1320,
+     "innerHeight": 693,
+     "devicePixelRatio": 2
+    },
+    "visibilityState": "hidden",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36"
+   },
+   "openSeconds": 1.135,
+   "warm": {
+    "flood": true,
+    "warmedTo": 3000.0673191387373,
+    "warmSeconds": 16.222,
+    "cellSize": 1,
+    "cells": 1000000,
+    "timeStep": 0.0706746288284613,
+    "stopped": null
+   },
+   "pageVisibility": "hidden",
+   "look": {
+    "name": "R with W2",
+    "level": 4,
+    "upscale": true,
+    "water": "second"
+   },
+   "frames": {
+    "count": 641,
+    "median": 9,
+    "p95": 10.200000002980232,
+    "max": 327.1000000089407,
+    "min": 3.8999999910593033,
+    "mean": 9.360374414976599
+   },
+   "flood": {
+    "timeBefore": 3188.344530337404,
+    "timeAfter": 3552.4602180609522,
+    "stepsAFrame": 8.037441497659906,
+    "stopped": null,
+    "timesRealTime": 60.685947953924675
+   },
+   "loadAfter": {
+    "loadAverage1m5m15m": [
+     3.71435546875,
+     2.61474609375,
+     2.880859375
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-24T16:34:12.460Z"
+   }
+  },
+  {
+   "name": "b",
+   "round": 2,
+   "what": "B (measured): P without results, lines and traffic",
+   "steps": 15,
+   "loadBefore": {
+    "loadAverage1m5m15m": [
+     3.71435546875,
+     2.61474609375,
+     2.880859375
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-24T16:34:12.461Z"
+   },
+   "url": "http://localhost:5180/?selftest=1&width=1280&height=720&site=paiporta-pilot&runfile=ravine-3200.json&look=RW2&water=second&waterwithout=marks&arrival=off&lines=off&traffic=off",
+   "page": {
+    "siteId": "paiporta-pilot",
+    "frame": {
+     "horizontalCrs": "EPSG:25830",
+     "verticalDatum": null,
+     "origin": {
+      "e": 722100,
+      "n": 4367400,
+      "h": 0
+     },
+     "bbox": {
+      "minE": 721600,
+      "minN": 4366900,
+      "maxE": 722600,
+      "maxN": 4367900
+     }
+    },
+    "layers": {
+     "buildings": 1638,
+     "building_parts": 7137,
+     "parcels": 1745,
+     "roads": 641
+    },
+    "host": {
+     "renderer": "WebGPURenderer",
+     "backend": "webgpu",
+     "threeRevision": "187",
+     "canvas": {
+      "cssWidth": 1280,
+      "cssHeight": 720,
+      "width": 2560,
+      "height": 1440
+     },
+     "pixelRatio": 2,
+     "antialias": true,
+     "samples": 4,
+     "gpu": "vendor \"apple\", architecture \"metal-3\"",
+     "cameraNear": 0.7071067811865476,
+     "cameraFar": 14142.135623730952,
+     "look": {
+      "name": "R with W2",
+      "level": 4,
+      "upscale": true,
+      "water": "second"
+     },
+     "sun": "given"
+    },
+    "terrain": {
+     "factor": 1,
+     "renderGrid": {
+      "westE": 721600,
+      "northN": 4367900,
+      "cellSize": 1,
+      "nx": 1000,
+      "ny": 1000
+     },
+     "chunks": 64,
+     "vertices": 1014049,
+     "triangles": 1996002,
+     "buildMs": 118.40000000596046,
+     "workMs": 117.10000002384186,
+     "longestBlockMs": 23.200000002980232,
+     "minHeight": 14.263168334960938,
+     "maxHeight": 28.568025588989258
+    },
+    "terrainFactor": {
+     "factor": 1,
+     "cellSize": 1,
+     "triangles": 1996002,
+     "withinBudget": true,
+     "byRule": true
+    },
+    "terrainBounds": {
+     "minE": 721600,
+     "minN": 4366900,
+     "maxE": 722600,
+     "maxN": 4367900,
+     "minH": 14.263168334960938,
+     "maxH": 28.568025588989258
+    },
+    "primarySolids": {
+     "features": 1638,
+     "solids": 7137,
+     "vertices": 299605,
+     "triangles": 166638,
+     "skippedSolids": 38,
+     "areaCheckFailures": 0,
+     "largestRoofAreaErrorM2": 5.684341886080801e-13,
+     "buildMs": 52.69999998807907
+    },
+    "solids": [
+     {
+      "declaration": {
+       "layer": "building_parts",
+       "base": "hBase",
+       "top": "hTop",
+       "feature": "building"
+      },
+      "featureLayer": "buildings",
+      "stats": {
+       "features": 1638,
+       "solids": 7137,
+       "vertices": 299605,
+       "triangles": 166638,
+       "skippedSolids": 38,
+       "areaCheckFailures": 0,
+       "largestRoofAreaErrorM2": 5.684341886080801e-13,
+       "buildMs": 52.69999998807907
+      }
+     }
+    ],
+    "maskClasses": [
+     {
+      "value": 0,
+      "label": "as published"
+     },
+     {
+      "value": 1,
+      "label": "as published, cell centre under a building part footprint: interpolated by the publisher (reasoned, not known)"
+     }
+    ],
+    "loadTimings": {
+     "fetchMs": 6.5999999940395355,
+     "parseMs": 38.79999999701977,
+     "buildMs": 3.7999999970197678,
+     "totalMs": 49.19999998807907,
+     "longestBlockMs": 42
+    },
+    "window": {
+     "innerWidth": 1320,
+     "innerHeight": 693,
+     "devicePixelRatio": 2
+    },
+    "visibilityState": "hidden",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36"
+   },
+   "openSeconds": 0.723,
+   "warm": {
+    "flood": true,
+    "warmedTo": 3000.0673191387373,
+    "warmSeconds": 11.117,
+    "cellSize": 1,
+    "cells": 1000000,
+    "timeStep": 0.0706746288284613,
+    "stopped": null
+   },
+   "pageVisibility": "hidden",
+   "look": {
+    "name": "R with W2",
+    "level": 4,
+    "upscale": true,
+    "water": "second"
+   },
+   "frames": {
+    "count": 555,
+    "median": 10.799999997019768,
+    "p95": 11.599999994039536,
+    "max": 12.799999997019768,
+    "min": 9.5,
+    "mean": 10.81783783782173
+   },
+   "flood": {
+    "timeBefore": 3336.125179217439,
+    "timeAfter": 3927.671822510548,
+    "stepsAFrame": 15.08108108108108,
+    "stopped": null,
+    "timesRealTime": 98.5270646236596
+   },
+   "loadAfter": {
+    "loadAverage1m5m15m": [
+     3.4697265625,
+     2.63720703125,
+     2.8828125
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-24T16:34:33.363Z"
+   }
+  },
+  {
+   "name": "w1",
+   "round": 2,
+   "what": "W1 (measured): P in the water's first form",
+   "steps": 15,
+   "loadBefore": {
+    "loadAverage1m5m15m": [
+     3.4697265625,
+     2.63720703125,
+     2.8828125
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-24T16:34:33.363Z"
+   },
+   "url": "http://localhost:5180/?selftest=1&width=1280&height=720&site=paiporta-pilot&runfile=ravine-3200.json&look=RW2&water=first",
+   "page": {
+    "siteId": "paiporta-pilot",
+    "frame": {
+     "horizontalCrs": "EPSG:25830",
+     "verticalDatum": null,
+     "origin": {
+      "e": 722100,
+      "n": 4367400,
+      "h": 0
+     },
+     "bbox": {
+      "minE": 721600,
+      "minN": 4366900,
+      "maxE": 722600,
+      "maxN": 4367900
+     }
+    },
+    "layers": {
+     "buildings": 1638,
+     "building_parts": 7137,
+     "parcels": 1745,
+     "roads": 641
+    },
+    "host": {
+     "renderer": "WebGPURenderer",
+     "backend": "webgpu",
+     "threeRevision": "187",
+     "canvas": {
+      "cssWidth": 1280,
+      "cssHeight": 720,
+      "width": 2560,
+      "height": 1440
+     },
+     "pixelRatio": 2,
+     "antialias": true,
+     "samples": 4,
+     "gpu": "vendor \"apple\", architecture \"metal-3\"",
+     "cameraNear": 0.7071067811865476,
+     "cameraFar": 14142.135623730952,
+     "look": {
+      "name": "R with W2",
+      "level": 4,
+      "upscale": true,
+      "water": "first"
+     },
+     "sun": "given"
+    },
+    "terrain": {
+     "factor": 1,
+     "renderGrid": {
+      "westE": 721600,
+      "northN": 4367900,
+      "cellSize": 1,
+      "nx": 1000,
+      "ny": 1000
+     },
+     "chunks": 64,
+     "vertices": 1014049,
+     "triangles": 1996002,
+     "buildMs": 114,
+     "workMs": 113.20000000298023,
+     "longestBlockMs": 23.099999994039536,
+     "minHeight": 14.263168334960938,
+     "maxHeight": 28.568025588989258
+    },
+    "terrainFactor": {
+     "factor": 1,
+     "cellSize": 1,
+     "triangles": 1996002,
+     "withinBudget": true,
+     "byRule": true
+    },
+    "terrainBounds": {
+     "minE": 721600,
+     "minN": 4366900,
+     "maxE": 722600,
+     "maxN": 4367900,
+     "minH": 14.263168334960938,
+     "maxH": 28.568025588989258
+    },
+    "primarySolids": {
+     "features": 1638,
+     "solids": 7137,
+     "vertices": 299605,
+     "triangles": 166638,
+     "skippedSolids": 38,
+     "areaCheckFailures": 0,
+     "largestRoofAreaErrorM2": 5.684341886080801e-13,
+     "buildMs": 55.79999999701977
+    },
+    "solids": [
+     {
+      "declaration": {
+       "layer": "building_parts",
+       "base": "hBase",
+       "top": "hTop",
+       "feature": "building"
+      },
+      "featureLayer": "buildings",
+      "stats": {
+       "features": 1638,
+       "solids": 7137,
+       "vertices": 299605,
+       "triangles": 166638,
+       "skippedSolids": 38,
+       "areaCheckFailures": 0,
+       "largestRoofAreaErrorM2": 5.684341886080801e-13,
+       "buildMs": 55.79999999701977
+      }
+     }
+    ],
+    "maskClasses": [
+     {
+      "value": 0,
+      "label": "as published"
+     },
+     {
+      "value": 1,
+      "label": "as published, cell centre under a building part footprint: interpolated by the publisher (reasoned, not known)"
+     }
+    ],
+    "loadTimings": {
+     "fetchMs": 12.300000011920929,
+     "parseMs": 71.79999999701977,
+     "buildMs": 9.199999988079071,
+     "totalMs": 93.29999999701977,
+     "longestBlockMs": 80.19999998807907
+    },
+    "window": {
+     "innerWidth": 1320,
+     "innerHeight": 693,
+     "devicePixelRatio": 2
+    },
+    "visibilityState": "hidden",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36"
+   },
+   "openSeconds": 1.191,
+   "warm": {
+    "flood": true,
+    "warmedTo": 3000.0673191387373,
+    "warmSeconds": 15.952,
+    "cellSize": 1,
+    "cells": 1000000,
+    "timeStep": 0.0706746288284613,
+    "stopped": null
+   },
+   "pageVisibility": "hidden",
+   "look": {
+    "name": "R with W2",
+    "level": 4,
+    "upscale": true,
+    "water": "first"
+   },
+   "frames": {
+    "count": 455,
+    "median": 12.900000005960464,
+    "p95": 14.300000011920929,
+    "max": 187.29999999701977,
+    "min": 4,
+    "mean": 13.186813186813186
+   },
+   "flood": {
+    "timeBefore": 3260.856699515269,
+    "timeAfter": 3745.3312801334605,
+    "stepsAFrame": 15.065934065934066,
+    "stopped": null,
+    "timesRealTime": 80.74576343636522
+   },
+   "loadAfter": {
+    "loadAverage1m5m15m": [
+     2.966796875,
+     2.59130859375,
+     2.8564453125
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-24T16:34:59.529Z"
+   }
+  },
+  {
+   "name": "s",
+   "round": 2,
+   "what": "S (measured): P with the scenario loaded, so that a second flood and its traffic step too: the page as a person opens it",
+   "steps": 15,
+   "loadBefore": {
+    "loadAverage1m5m15m": [
+     2.966796875,
+     2.59130859375,
+     2.8564453125
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-24T16:34:59.530Z"
+   },
+   "url": "http://localhost:5180/?selftest=1&width=1280&height=720&site=paiporta-pilot&runfile=ravine-3200.json&look=RW2&water=second&waterwithout=marks&scenario=street-barrier.json",
+   "page": {
+    "siteId": "paiporta-pilot",
+    "frame": {
+     "horizontalCrs": "EPSG:25830",
+     "verticalDatum": null,
+     "origin": {
+      "e": 722100,
+      "n": 4367400,
+      "h": 0
+     },
+     "bbox": {
+      "minE": 721600,
+      "minN": 4366900,
+      "maxE": 722600,
+      "maxN": 4367900
+     }
+    },
+    "layers": {
+     "buildings": 1638,
+     "building_parts": 7137,
+     "parcels": 1745,
+     "roads": 641
+    },
+    "host": {
+     "renderer": "WebGPURenderer",
+     "backend": "webgpu",
+     "threeRevision": "187",
+     "canvas": {
+      "cssWidth": 1280,
+      "cssHeight": 720,
+      "width": 2560,
+      "height": 1440
+     },
+     "pixelRatio": 2,
+     "antialias": true,
+     "samples": 4,
+     "gpu": "vendor \"apple\", architecture \"metal-3\"",
+     "cameraNear": 0.7071067811865476,
+     "cameraFar": 14142.135623730952,
+     "look": {
+      "name": "R with W2",
+      "level": 4,
+      "upscale": true,
+      "water": "second"
+     },
+     "sun": "given"
+    },
+    "terrain": {
+     "factor": 1,
+     "renderGrid": {
+      "westE": 721600,
+      "northN": 4367900,
+      "cellSize": 1,
+      "nx": 1000,
+      "ny": 1000
+     },
+     "chunks": 64,
+     "vertices": 1014049,
+     "triangles": 1996002,
+     "buildMs": 117.30000001192093,
+     "workMs": 116.59999999403954,
+     "longestBlockMs": 24.099999994039536,
+     "minHeight": 14.263168334960938,
+     "maxHeight": 28.568025588989258
+    },
+    "terrainFactor": {
+     "factor": 1,
+     "cellSize": 1,
+     "triangles": 1996002,
+     "withinBudget": true,
+     "byRule": true
+    },
+    "terrainBounds": {
+     "minE": 721600,
+     "minN": 4366900,
+     "maxE": 722600,
+     "maxN": 4367900,
+     "minH": 14.263168334960938,
+     "maxH": 28.568025588989258
+    },
+    "primarySolids": {
+     "features": 1638,
+     "solids": 7137,
+     "vertices": 299605,
+     "triangles": 166638,
+     "skippedSolids": 38,
+     "areaCheckFailures": 0,
+     "largestRoofAreaErrorM2": 5.684341886080801e-13,
+     "buildMs": 53.5
+    },
+    "solids": [
+     {
+      "declaration": {
+       "layer": "building_parts",
+       "base": "hBase",
+       "top": "hTop",
+       "feature": "building"
+      },
+      "featureLayer": "buildings",
+      "stats": {
+       "features": 1638,
+       "solids": 7137,
+       "vertices": 299605,
+       "triangles": 166638,
+       "skippedSolids": 38,
+       "areaCheckFailures": 0,
+       "largestRoofAreaErrorM2": 5.684341886080801e-13,
+       "buildMs": 53.5
+      }
+     }
+    ],
+    "maskClasses": [
+     {
+      "value": 0,
+      "label": "as published"
+     },
+     {
+      "value": 1,
+      "label": "as published, cell centre under a building part footprint: interpolated by the publisher (reasoned, not known)"
+     }
+    ],
+    "loadTimings": {
+     "fetchMs": 10,
+     "parseMs": 46.599999994039536,
+     "buildMs": 5,
+     "totalMs": 61.599999994039536,
+     "longestBlockMs": 50.79999999701977
+    },
+    "window": {
+     "innerWidth": 1320,
+     "innerHeight": 693,
+     "devicePixelRatio": 2
+    },
+    "visibilityState": "hidden",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36"
+   },
+   "openSeconds": 1.311,
+   "warm": {
+    "flood": true,
+    "warmedTo": 3000.0673191387373,
+    "warmSeconds": 32.523,
+    "cellSize": 1,
+    "cells": 1000000,
+    "timeStep": 0.0706746288284613,
+    "stopped": null
+   },
+   "pageVisibility": "hidden",
+   "look": {
+    "name": "R with W2",
+    "level": 4,
+    "upscale": true,
+    "water": "second"
+   },
+   "frames": {
+    "count": 343,
+    "median": 17.400000005960464,
+    "p95": 19.799999997019768,
+    "max": 109.3999999910593,
+    "min": 4,
+    "mean": 17.53265306123318
+   },
+   "flood": {
+    "timeBefore": 3197.2495335697736,
+    "timeAfter": 3564.050857188798,
+    "stepsAFrame": 15.131195335276969,
+    "stopped": null,
+    "timesRealTime": 60.99428365546048
+   },
+   "loadAfter": {
+    "loadAverage1m5m15m": [
+     2.5341796875,
+     2.50390625,
+     2.8095703125
+    ],
+    "logicalCpus": 10,
+    "at": "2026-11-24T16:35:42.458Z"
+   }
+  }
+ ],
+ "startWait": {
+  "under": 2,
+  "waitMinutes": 2,
+  "readings": [
+   {
+    "at": "2026-11-24T16:30:56.153Z",
+    "load1m": 1.9130859375
+   }
+  ],
+  "started": true,
+  "waitedSeconds": 0
+ },
+ "browser": "Chrome/157.0.8103.38",
+ "launchedAs": "child",
+ "byCase": {
+  "p": {
+   "means": [
+    11.741406249988358,
+    11.974900398418248
+   ],
+   "medians": [
+    11.799999997019768,
+    11.899999998509884
+   ],
+   "loadsBefore": [
+    1.9130859375,
+    2.3701171875
+   ]
+  },
+  "l": {
+   "means": [
+    9.318167701872609,
+    9.360374414976599
+   ],
+   "medians": [
+    8.900000005960464,
+    9
+   ],
+   "loadsBefore": [
+    1.8564453125,
+    2.6728515625
+   ]
+  },
+  "b": {
+   "means": [
+    10.647340425521346,
+    10.81783783782173
+   ],
+   "medians": [
+    10.600000008940697,
+    10.799999997019768
+   ],
+   "loadsBefore": [
+    2.27392578125,
+    3.71435546875
+   ]
+  },
+  "w1": {
+   "means": [
+    12.991774891781343,
+    13.186813186813186
+   ],
+   "medians": [
+    12.899999991059303,
+    12.900000005960464
+   ],
+   "loadsBefore": [
+    2.24755859375,
+    3.4697265625
+   ]
+  },
+  "s": {
+   "means": [
+    17.085511363661762,
+    17.53265306123318
+   ],
+   "medians": [
+    16.900000005960464,
+    17.400000005960464
+   ],
+   "loadsBefore": [
+    2.296875,
+    2.966796875
+   ]
+  }
+ },
+ "loadAtEnd": {
+  "loadAverage1m5m15m": [
+   2.5341796875,
+   2.50390625,
+   2.8095703125
+  ],
+  "logicalCpus": 10,
+  "at": "2026-11-24T16:35:42.459Z"
+ },
+ "elapsedSeconds": 286.306
+}

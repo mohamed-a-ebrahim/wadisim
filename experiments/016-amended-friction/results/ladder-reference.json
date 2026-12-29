@@ -1,0 +1,257 @@
+{
+ "what": "experiment 009, task E: rungs 1 to 3 on the Float64 reference of modules/flood, in Node; tolerances fixed by direction on 2026-11-14",
+ "tolerances": {
+  "rung1": {
+   "steps": [
+    1000,
+    10000
+   ],
+   "reference": {
+    "largestQ": 1e-10,
+    "depthChange": 1e-10
+   },
+   "gpu": {
+    "largestQ": 0.0001,
+    "depthChange": 0.00001
+   }
+  },
+  "rung2": {
+   "reference": 0.0001,
+   "gpu": 0.001
+  },
+  "rung3": {
+   "reference": 0.001,
+   "gpu": 0.001
+  },
+  "rung4": {
+   "after500": {
+    "largest": 0.001,
+    "mean": 0.00001,
+    "stored": 0.0001
+   },
+   "after5000": {
+    "largest": 0.005,
+    "stored": 0.001
+   }
+  }
+ },
+ "madeBy": {
+  "recordedAt": "2026-11-19T05:03:45.304Z",
+  "node": "24.18.0",
+  "nodePath": "/opt/homebrew/Cellar/node@24/24.18.0/bin/node",
+  "nodePinned": "24.18.0",
+  "v8": "13.6.233.17-node.50",
+  "platform": "darwin arm64",
+  "osRelease": "27.0.0",
+  "cpu": "Apple M4",
+  "commit": "0b8b372c576c61b2f9ac3fda9802ace581343ee5",
+  "treeClean": true,
+  "changed": [],
+  "changedCount": 0,
+  "options": {
+   "resultsDir": "experiments/016-amended-friction/results"
+  }
+ },
+ "rung1": {
+  "case": "rung 1: lake at rest, 64 x 64",
+  "rows": [
+   {
+    "steps": 1000,
+    "largestQ": 0,
+    "depthChange": 0
+   },
+   {
+    "steps": 10000,
+    "largestQ": 0,
+    "depthChange": 0
+   }
+  ],
+  "tolerance": {
+   "largestQ": 1e-10,
+   "depthChange": 1e-10
+  },
+  "passed": true
+ },
+ "rung2": {
+  "case": "rung 2: closed basin with rain, 64 x 64",
+  "steps": 59428,
+  "simulatedSeconds": 4200.051842015595,
+  "rainReleased": 204.80078125,
+  "stored": 204.80078124999963,
+  "out": 0,
+  "clamped": 0,
+  "relativeError": 1.8041055328994362e-15,
+  "largestDepth": 1.023054033198559,
+  "stopped": null,
+  "tolerance": 0.0001,
+  "passed": true
+ },
+ "rung3-south": {
+  "case": "rung 3: uniform flow, 2000 x 10, flowing south",
+  "channel": {
+   "length": 2000,
+   "width": 10,
+   "slope": 0.002,
+   "unitDischarge": 1.2778,
+   "manning": 0.035,
+   "reach": [
+    100,
+    500
+   ],
+   "steadyChange": 0.000001,
+   "steadySeconds": 100,
+   "giveUpSeconds": 20000,
+   "grainSeconds": [
+    10000,
+    20000
+   ],
+   "grainUnits": 4
+  },
+  "steady": true,
+  "steadyAtSeconds": 3700.1701923121586,
+  "steps": 52355,
+  "simulatedSeconds": 3700.1701923121586,
+  "lastChange": 7.152557373046875e-7,
+  "normalDepth": 1.0000220087848768,
+  "relativeError": 0.000010326047237063645,
+  "reachDepth": [
+   1.000011682510376,
+   1.0000231266021729
+  ],
+  "profile": [
+   1.084517002105713,
+   1.000020980834961,
+   1.00002121925354,
+   1.0000208616256714,
+   1.0000154972076416,
+   1.000011920928955,
+   1.0000042915344238,
+   0.9999886751174927,
+   0.9999576210975647,
+   0.9998927116394043,
+   0.9997732639312744,
+   0.9995402693748474,
+   0.9990860819816589,
+   0.9982002377510071,
+   0.9964643716812134,
+   0.9930603504180908,
+   0.9862974286079407,
+   0.9725574851036072,
+   0.9432320594787598,
+   0.8721637725830078,
+   0.5500702857971191
+  ],
+  "grain": null,
+  "volumes": {
+   "inflow": 47280.77471733093,
+   "rain": 0,
+   "stored": 19603.748572882978,
+   "out": 27677.026144447696,
+   "clamped": 0,
+   "balance": -2.6193447411060333e-10
+  },
+  "stopped": null,
+  "wallSeconds": 59.418,
+  "tolerance": 0.001,
+  "passed": true
+ },
+ "rung3-east": {
+  "case": "rung 3: uniform flow, 2000 x 10, flowing east",
+  "channel": {
+   "length": 2000,
+   "width": 10,
+   "slope": 0.002,
+   "unitDischarge": 1.2778,
+   "manning": 0.035,
+   "reach": [
+    100,
+    500
+   ],
+   "steadyChange": 0.000001,
+   "steadySeconds": 100,
+   "giveUpSeconds": 20000,
+   "grainSeconds": [
+    10000,
+    20000
+   ],
+   "grainUnits": 4
+  },
+  "steady": true,
+  "steadyAtSeconds": 3700.1701923121586,
+  "steps": 52355,
+  "simulatedSeconds": 3700.1701923121586,
+  "lastChange": 7.152557373046875e-7,
+  "normalDepth": 1.0000220087848768,
+  "relativeError": 0.000010326047237063645,
+  "reachDepth": [
+   1.000011682510376,
+   1.0000231266021729
+  ],
+  "profile": [
+   1.084517002105713,
+   1.000020980834961,
+   1.00002121925354,
+   1.0000208616256714,
+   1.0000154972076416,
+   1.000011920928955,
+   1.0000042915344238,
+   0.9999886751174927,
+   0.9999576210975647,
+   0.9998927116394043,
+   0.9997732639312744,
+   0.9995402693748474,
+   0.9990860819816589,
+   0.9982002377510071,
+   0.9964643716812134,
+   0.9930603504180908,
+   0.9862974286079407,
+   0.9725574851036072,
+   0.9432320594787598,
+   0.8721637725830078,
+   0.5500702857971191
+  ],
+  "grain": null,
+  "volumes": {
+   "inflow": 47280.77471733093,
+   "rain": 0,
+   "stored": 19603.74857288318,
+   "out": 27677.026144447696,
+   "clamped": 0,
+   "balance": -5.820766091346741e-11
+  },
+  "stopped": null,
+  "wallSeconds": 67.361,
+  "tolerance": 0.001,
+  "passed": true
+ },
+ "rung4Reference": {
+  "case": "rung 4: small inflow, 64 x 64",
+  "rows": [
+   {
+    "steps": 500,
+    "volumes": {
+     "inflow": 282.6985092163086,
+     "rain": 0,
+     "stored": 153.40373692936333,
+     "out": 129.29477228694523,
+     "clamped": 0,
+     "balance": 0
+    },
+    "largestDepth": 1.3014674481258222
+   },
+   {
+    "steps": 5000,
+    "volumes": {
+     "inflow": 2826.9851455688477,
+     "rain": 0,
+     "stored": 297.54299189304623,
+     "out": 2529.4421536757995,
+     "clamped": 0,
+     "balance": -1.8189894035458565e-12
+    },
+    "largestDepth": 1.300950479200295
+   }
+  ],
+  "stopped": null
+ }
+}

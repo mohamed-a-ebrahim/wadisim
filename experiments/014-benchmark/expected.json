@@ -1,0 +1,1252 @@
+{
+ "what": "experiment 014, task C.3: the expected values of rung 5 (D-061), written and committed before the first run of any test",
+ "sources": {
+  "pair": "Shaw, J., Kesserwani, G., Neal, J., Bates, P. and Sharifian, M. K., 'LISFLOOD-FP 8.0 simulation results', version 1.1, doi:10.5281/zenodo.4661888, CC BY 4.0: the files ea4.zip and ea5.zip. `acc` is its local inertial solver, `fv1` its first-order full shallow-water solver.",
+  "test2": "the lab's own reading of figure 4.5 of N\u00e9elz and Pender (2013), report SC120002: test2-reading.json"
+ },
+ "rules": {
+  "firstWater": "the time of the first sample of a point's series with a depth of 0.01 m or more, on a series sampled as the source's is",
+  "peakDepth": "the largest depth of the sampled series",
+  "widening": "a range widened by a percentage is widened by that share of its nearer end"
+ },
+ "test4": {
+  "cellSizeM": 5,
+  "seriesEverySeconds": 60,
+  "files": {
+   "acc": "ea4/ea4-5m/acc/ea4.stage",
+   "fv1": "ea4/ea4-5m/fv1/ea4.stage",
+   "grids": "ea4/ea4-5m/{acc,fv1}/ea4-000H.wd, one an hour"
+  },
+  "points": [
+   {
+    "id": 1,
+    "peakDepthM": {
+     "acc": 0.3253,
+     "fv1": 0.3267
+    },
+    "peakAtSeconds": {
+     "acc": 14340.422,
+     "fv1": 14400.237
+    },
+    "firstWaterSeconds": {
+     "acc": 601.373,
+     "fv1": 600.956
+    },
+    "peakDepthPassesInM": [
+     0.309,
+     0.34299999999999997
+    ],
+    "firstWaterPassesInSeconds": [
+     540.8604,
+     661.5103
+    ]
+   },
+   {
+    "id": 2,
+    "peakDepthM": {
+     "acc": 0.2751,
+     "fv1": 0.2716
+    },
+    "peakAtSeconds": {
+     "acc": 14281.084,
+     "fv1": 14400.237
+    },
+    "firstWaterSeconds": {
+     "acc": 1020.567,
+     "fv1": 900.607
+    },
+    "peakDepthPassesInM": [
+     0.2579325,
+     0.2887675
+    ],
+    "firstWaterPassesInSeconds": [
+     810.5463,
+     1122.6237
+    ]
+   },
+   {
+    "id": 3,
+    "peakDepthM": {
+     "acc": 0.2278,
+     "fv1": 0.2239
+    },
+    "peakAtSeconds": {
+     "acc": 14520.368,
+     "fv1": 14460.543
+    },
+    "firstWaterSeconds": {
+     "acc": 1800.642,
+     "fv1": 1680.708
+    },
+    "peakDepthPassesInM": [
+     0.21260749999999998,
+     0.2390925
+    ],
+    "firstWaterPassesInSeconds": [
+     1512.6372000000001,
+     1980.7062
+    ]
+   },
+   {
+    "id": 4,
+    "peakDepthM": {
+     "acc": 0.2002,
+     "fv1": 0.1966
+    },
+    "peakAtSeconds": {
+     "acc": 14580.245,
+     "fv1": 14640.007
+    },
+    "firstWaterSeconds": {
+     "acc": 2700.569,
+     "fv1": 2520.608
+    },
+    "peakDepthPassesInM": [
+     0.18667999999999998,
+     0.21012
+    ],
+    "firstWaterPassesInSeconds": [
+     2268.5472,
+     2970.6259
+    ]
+   },
+   {
+    "id": 5,
+    "peakDepthM": {
+     "acc": 0.1798,
+     "fv1": 0.1765
+    },
+    "peakAtSeconds": {
+     "acc": 14700.7,
+     "fv1": 14760.415
+    },
+    "firstWaterSeconds": {
+     "acc": 3661.163,
+     "fv1": 3420.47
+    },
+    "peakDepthPassesInM": [
+     0.16759249999999998,
+     0.18870749999999997
+    ],
+    "firstWaterPassesInSeconds": [
+     3078.423,
+     4027.2793
+    ]
+   },
+   {
+    "id": 6,
+    "peakDepthM": {
+     "acc": 0.1753,
+     "fv1": 0.1718
+    },
+    "peakAtSeconds": {
+     "acc": 14820.578,
+     "fv1": 14820.601
+    },
+    "firstWaterSeconds": {
+     "acc": 3960.082,
+     "fv1": 3720.259
+    },
+    "peakDepthPassesInM": [
+     0.1631225,
+     0.18397750000000002
+    ],
+    "firstWaterPassesInSeconds": [
+     3348.2331,
+     4356.0902
+    ]
+   }
+  ],
+  "frontShape": {
+   "wetIsM": 0.01,
+   "F": "the area wet in both over the area wet in either",
+   "atHours": [
+    {
+     "hours": 1,
+     "accWetCells": 9852,
+     "fv1WetCells": 11186,
+     "wetInBoth": 9852,
+     "wetInEither": 11186,
+     "FofAccAgainstFv1": 0.8807437868764527,
+     "theLabPassesAtOrOver": 0.8307437868764527,
+     "waterHasReachedAnEdgeInAcc": false,
+     "judged": true
+    },
+    {
+     "hours": 2,
+     "accWetCells": 32760,
+     "fv1WetCells": 36206,
+     "wetInBoth": 32760,
+     "wetInEither": 36206,
+     "FofAccAgainstFv1": 0.9048224051262221,
+     "theLabPassesAtOrOver": 0.8548224051262221,
+     "waterHasReachedAnEdgeInAcc": false,
+     "judged": true
+    },
+    {
+     "hours": 3,
+     "accWetCells": 58752,
+     "fv1WetCells": 64150,
+     "wetInBoth": 58752,
+     "wetInEither": 64150,
+     "FofAccAgainstFv1": 0.9158534684333594,
+     "theLabPassesAtOrOver": 0.8658534684333593,
+     "waterHasReachedAnEdgeInAcc": false,
+     "judged": true
+    },
+    {
+     "hours": 4,
+     "accWetCells": 74726,
+     "fv1WetCells": 76970,
+     "wetInBoth": 74726,
+     "wetInEither": 76970,
+     "FofAccAgainstFv1": 0.9708457840717163,
+     "theLabPassesAtOrOver": 0.9208457840717162,
+     "waterHasReachedAnEdgeInAcc": true,
+     "judged": false
+    }
+   ]
+  },
+  "zenodosFreeEdges": {
+   "note": "Zenodo's test 4 has free outflows on its east, south and north sides (ea4.bci), where the test says closed. The lab runs the test as specified. An hour at which water has reached an edge in `acc`'s grid is reported and not judged.",
+   "edgeCellsOfAccByHour": [
+    {
+     "hours": 1,
+     "edgeCellsOfAccWith1cm": 0,
+     "edgeCellsOfAccWithAnyWater": 0,
+     "largestDepthOnAnEdgeM": 0.0
+    },
+    {
+     "hours": 2,
+     "edgeCellsOfAccWith1cm": 0,
+     "edgeCellsOfAccWithAnyWater": 0,
+     "largestDepthOnAnEdgeM": 0.0
+    },
+    {
+     "hours": 3,
+     "edgeCellsOfAccWith1cm": 0,
+     "edgeCellsOfAccWithAnyWater": 0,
+     "largestDepthOnAnEdgeM": 0.0
+    },
+    {
+     "hours": 4,
+     "edgeCellsOfAccWith1cm": 488,
+     "edgeCellsOfAccWithAnyWater": 496,
+     "largestDepthOnAnEdgeM": 0.082
+    },
+    {
+     "hours": 5,
+     "edgeCellsOfAccWith1cm": 720,
+     "edgeCellsOfAccWithAnyWater": 728,
+     "largestDepthOnAnEdgeM": 0.097
+    }
+   ],
+   "firstSampleWithOutflowInAccSeconds": 11160.52,
+   "outflowAtTheEndInAccM3S": 13.489,
+   "onThePeaks": "Seen before any run, and not foreseen by the yardstick: in `acc` water starts to leave through the free edges at about 3.1 h, and every point's peak depth comes after that, at 3.97 to 4.12 h. The pair's peaks are of a domain that is losing water; the lab's closed domain keeps it. The peaks are judged as the yardstick says, and this is said with the verdict."
+  }
+ },
+ "test5": {
+  "cellSizeM": 50,
+  "seriesEverySeconds": 100,
+  "endSeconds": 108000.0,
+  "files": {
+   "acc": "ea5/ea5-50m/acc-cpu/ea5.stage",
+   "fv1": "ea5/ea5-50m/fv1-cpu/ea5.stage"
+  },
+  "points": [
+   {
+    "id": 1,
+    "peakDepthM": {
+     "acc": 3.4393,
+     "fv1": 3.5362
+    },
+    "peakAtSeconds": {
+     "acc": 2301.0,
+     "fv1": 2601.513
+    },
+    "firstWaterSeconds": {
+     "acc": 1602.0,
+     "fv1": 1601.104
+    },
+    "depthAtTheEndM": {
+     "acc": 0.9216,
+     "fv1": 0.8909
+    },
+    "peakDepthPassesInM": [
+     3.2392999999999996,
+     3.7362
+    ],
+    "firstWaterPassesInSeconds": [
+     1401.104,
+     1802.0
+    ],
+    "depthAtTheEndPassesInM": [
+     0.6909000000000001,
+     1.1216
+    ]
+   },
+   {
+    "id": 2,
+    "peakDepthM": {
+     "acc": 3.4313,
+     "fv1": 3.6454
+    },
+    "peakAtSeconds": {
+     "acc": 3201.0,
+     "fv1": 3600.485
+    },
+    "firstWaterSeconds": {
+     "acc": 2502.0,
+     "fv1": 2500.692
+    },
+    "depthAtTheEndM": {
+     "acc": 0.0176,
+     "fv1": 0.0019
+    },
+    "peakDepthPassesInM": [
+     3.2312999999999996,
+     3.8454
+    ],
+    "firstWaterPassesInSeconds": [
+     2250.6228,
+     2752.2
+    ],
+    "depthAtTheEndPassesInM": [
+     -0.1981,
+     0.21760000000000002
+    ]
+   },
+   {
+    "id": 3,
+    "peakDepthM": {
+     "acc": 5.5324,
+     "fv1": 5.7332
+    },
+    "peakAtSeconds": {
+     "acc": 4500.0,
+     "fv1": 4901.284
+    },
+    "firstWaterSeconds": {
+     "acc": 3201.0,
+     "fv1": 3301.418
+    },
+    "depthAtTheEndM": {
+     "acc": 2.2895,
+     "fv1": 2.2312
+    },
+    "peakDepthPassesInM": [
+     5.3324,
+     5.9332
+    ],
+    "firstWaterPassesInSeconds": [
+     2880.9,
+     3631.5598
+    ],
+    "depthAtTheEndPassesInM": [
+     2.0311999999999997,
+     2.4895
+    ]
+   },
+   {
+    "id": 4,
+    "peakDepthM": {
+     "acc": 5.9972,
+     "fv1": 6.1299
+    },
+    "peakAtSeconds": {
+     "acc": 9201.0,
+     "fv1": 10001.408
+    },
+    "firstWaterSeconds": {
+     "acc": 5100.0,
+     "fv1": 5301.376
+    },
+    "depthAtTheEndM": {
+     "acc": 3.8591,
+     "fv1": 3.8102
+    },
+    "peakDepthPassesInM": [
+     5.7972,
+     6.3299
+    ],
+    "firstWaterPassesInSeconds": [
+     4590.0,
+     5831.5136
+    ],
+    "depthAtTheEndPassesInM": [
+     3.6102,
+     4.0591
+    ]
+   },
+   {
+    "id": 5,
+    "peakDepthM": {
+     "acc": 4.3842,
+     "fv1": 4.4279
+    },
+    "peakAtSeconds": {
+     "acc": 108000.0,
+     "fv1": 108002.408
+    },
+    "firstWaterSeconds": {
+     "acc": 10902.0,
+     "fv1": 11402.408
+    },
+    "depthAtTheEndM": {
+     "acc": 4.3842,
+     "fv1": 4.4279
+    },
+    "peakDepthPassesInM": [
+     4.1842,
+     4.6279
+    ],
+    "firstWaterPassesInSeconds": [
+     9811.8,
+     12542.648799999999
+    ],
+    "depthAtTheEndPassesInM": [
+     4.1842,
+     4.6279
+    ]
+   },
+   {
+    "id": 6,
+    "peakDepthM": {
+     "acc": 1.4439,
+     "fv1": 1.4571
+    },
+    "peakAtSeconds": {
+     "acc": 2502.0,
+     "fv1": 2802.109
+    },
+    "firstWaterSeconds": {
+     "acc": 1800.0,
+     "fv1": 1802.122
+    },
+    "depthAtTheEndM": {
+     "acc": 0.001,
+     "fv1": 0.0
+    },
+    "peakDepthPassesInM": [
+     1.2439,
+     1.6571
+    ],
+    "firstWaterPassesInSeconds": [
+     1600.0,
+     2002.122
+    ],
+    "depthAtTheEndPassesInM": [
+     -0.2,
+     0.201
+    ]
+   },
+   {
+    "id": 7,
+    "peakDepthM": {
+     "acc": 3.1351,
+     "fv1": 3.2219
+    },
+    "peakAtSeconds": {
+     "acc": 4500.0,
+     "fv1": 4901.284
+    },
+    "firstWaterSeconds": {
+     "acc": 3402.0,
+     "fv1": 3600.485
+    },
+    "depthAtTheEndM": {
+     "acc": 0.0194,
+     "fv1": 0.0
+    },
+    "peakDepthPassesInM": [
+     2.9351,
+     3.4219000000000004
+    ],
+    "firstWaterPassesInSeconds": [
+     3061.8,
+     3960.5335
+    ],
+    "depthAtTheEndPassesInM": [
+     -0.2,
+     0.2194
+    ]
+   }
+  ],
+  "largestDepthAnywhereM": {
+   "acc": 6.137,
+   "fv1": 6.306
+  },
+  "theRunItself": "reaches 30 h, finite and under its cap; if the guard stops it, it is run again at the next D, both are reported and the second is judged"
+ },
+ "test2": {
+  "reading": {
+   "what": "The lab's own reading of figure 4.5 of N\u00e9elz and Pender (2013), 'Benchmarking the latest generation of 2D hydraulic modelling packages', Environment Agency report SC120002, printed pages 24 to 30: the water level in each depression of test 2 at the end of the plotted series. The report reserves its rights; nothing of it is copied here. These numbers are a reading, made on 2026-11-18 before any run of test 2, and are stated with their uncertainty.",
+   "howRead": "Each page was rendered to an image (kept out of the repository). read_figures.py found each plot's axis ticks, which lie 0.1 m apart on 249.5 rows of the image (2.5 rows a millimetre), and listed the rows that carry ink in the strip between the legend and the right-hand axis, where the series end, and in a strip left of the legend. From that list and the pages themselves the range of the full shallow-water packages was judged by eye: the two packages that are plainly apart at every point (the flat lines of RFSM Direct and ISIS Fast Dynamic, which are not full packages) were left out by their level. The three other packages that are not full (LISFLOOD-FP, RFSM EDA, UIM) cannot be told from the bundle at its end, so a range may be a little wider than the full packages' own. A line is 3 to 4 mm thick; a range is from the lower edge of the lowest line to the upper edge of the highest.",
+   "wetIs": "a depth of 1 cm or more at the end of the run",
+   "judgedPointsRule": "A point can be judged when its figure can be read to 2 cm. Fifteen of the sixteen can: the five that stay dry by the report's own words or by lines that never leave the bed level, and ten of the eleven that end wet. Point 5 cannot: its levels are still rising at 48 h and the report says its final levels are not known."
+  },
+  "volume": "the volume on the grid at the end is the inflow's volume, 97,200 m3, within a relative 1e-4",
+  "inflowVolumeM3": 97200.0,
+  "volumeTolerance": 0.0001,
+  "levelRule": "at each point that ends wet in the lab's run and has a range: inside the range widened by 3 cm and by the reading's uncertainty on each side",
+  "wetOrDryRule": "as the full packages, at every point where they agree among themselves (all but point 10)",
+  "pointsThatCanBeJudged": 15,
+  "points": [
+   {
+    "id": 1,
+    "page": 25,
+    "plotEndsAtHours": 48,
+    "wetInTheFullPackages": true,
+    "levelM": [
+     8.573,
+     8.596
+    ],
+    "uncertaintyM": 0.005,
+    "note": "the lowest line is yellow (Ceasg, a full package); a red flat line at 8.58 is ISIS Fast Dynamic's and lies inside the range",
+    "levelPassesInM": [
+     8.538,
+     8.631
+    ]
+   },
+   {
+    "id": 2,
+    "page": 25,
+    "plotEndsAtHours": 48,
+    "wetInTheFullPackages": true,
+    "levelM": [
+     8.868,
+     8.882
+    ],
+    "uncertaintyM": 0.005,
+    "note": "the two flat lines at 8.866 meet the bundle's lower edge at the end; at 31 h the bundle is 8.870 to 8.886",
+    "levelPassesInM": [
+     8.833,
+     8.917
+    ]
+   },
+   {
+    "id": 3,
+    "page": 24,
+    "plotEndsAtHours": 24,
+    "wetInTheFullPackages": true,
+    "levelM": [
+     9.203,
+     9.218
+    ],
+    "uncertaintyM": 0.01,
+    "note": "the plot ends at 24 h, not at 48 h, with the levels still falling by about 0.5 mm an hour: the uncertainty allows for up to 1 cm more",
+    "levelPassesInM": [
+     9.163,
+     9.258
+    ]
+   },
+   {
+    "id": 4,
+    "page": 24,
+    "plotEndsAtHours": 24,
+    "wetInTheFullPackages": true,
+    "levelM": [
+     9.533,
+     9.546
+    ],
+    "uncertaintyM": 0.01,
+    "note": "as point 3: the plot ends at 24 h with the levels still falling",
+    "levelPassesInM": [
+     9.493,
+     9.586
+    ]
+   },
+   {
+    "id": 5,
+    "page": 27,
+    "plotEndsAtHours": 48,
+    "wetInTheFullPackages": true,
+    "levelM": null,
+    "uncertaintyM": null,
+    "note": "not readable as a final level: the lines lie from 8.15 to 8.25 m at 48 h and are still rising; the report says the final levels are not known. Wet in every full package. Reported, not judged for its level"
+   },
+   {
+    "id": 6,
+    "page": 27,
+    "plotEndsAtHours": 48,
+    "wetInTheFullPackages": true,
+    "levelM": [
+     8.618,
+     8.632
+    ],
+    "uncertaintyM": 0.005,
+    "note": "a red flat line (ISIS Fast Dynamic) lies at the bundle's lower edge",
+    "levelPassesInM": [
+     8.583,
+     8.667
+    ]
+   },
+   {
+    "id": 7,
+    "page": 26,
+    "plotEndsAtHours": 24,
+    "wetInTheFullPackages": true,
+    "levelM": [
+     8.954,
+     8.968
+    ],
+    "uncertaintyM": 0.01,
+    "note": "as point 3: the plot ends at 24 h with the levels still falling",
+    "levelPassesInM": [
+     8.914,
+     9.008
+    ]
+   },
+   {
+    "id": 8,
+    "page": 26,
+    "plotEndsAtHours": 24,
+    "wetInTheFullPackages": true,
+    "levelM": [
+     9.284,
+     9.296
+    ],
+    "uncertaintyM": 0.01,
+    "note": "as point 3; a red flat line (ISIS Fast Dynamic) lies at the bundle's lower edge",
+    "levelPassesInM": [
+     9.244,
+     9.336
+    ]
+   },
+   {
+    "id": 9,
+    "page": 29,
+    "plotEndsAtHours": 48,
+    "wetInTheFullPackages": false,
+    "levelM": null,
+    "uncertaintyM": null,
+    "note": "every line but two stays at its bed level, 7.70 to 7.72 m; the two that rise are RFSM Direct and ISIS Fast Dynamic"
+   },
+   {
+    "id": 10,
+    "page": 29,
+    "plotEndsAtHours": 48,
+    "wetInTheFullPackages": null,
+    "levelM": [
+     8.053,
+     8.104
+    ],
+    "uncertaintyM": 0.005,
+    "note": "the full packages do not agree: one blue dashed line, ANUGA's by the legend, stays at its bed level of 8.036 m while the others rise by 1 to 6 cm. Wet-or-dry is not judged here. The range is of the lines that rose",
+    "levelPassesInM": [
+     8.018,
+     8.139
+    ]
+   },
+   {
+    "id": 11,
+    "page": 28,
+    "plotEndsAtHours": 24,
+    "wetInTheFullPackages": true,
+    "levelM": [
+     8.513,
+     8.575
+    ],
+    "uncertaintyM": 0.005,
+    "note": "the plot ends at 24 h, with the levels flat since 8 h. A line at 8.50 m is RFSM EDA's and is left out; the highest is yellow (Ceasg)",
+    "levelPassesInM": [
+     8.478,
+     8.61
+    ]
+   },
+   {
+    "id": 12,
+    "page": 28,
+    "plotEndsAtHours": 24,
+    "wetInTheFullPackages": true,
+    "levelM": [
+     8.858,
+     8.898
+    ],
+    "uncertaintyM": 0.005,
+    "note": "the plot ends at 24 h, with the levels flat since 6 h. The two lowest lines are cyan dashed and blue dashed (Flowroute-i and ANUGA by the legend); a line at 8.845 m is RFSM EDA's and is left out",
+    "levelPassesInM": [
+     8.823,
+     8.933
+    ]
+   },
+   {
+    "id": 13,
+    "page": 30,
+    "plotEndsAtHours": null,
+    "wetInTheFullPackages": false,
+    "levelM": null,
+    "uncertaintyM": null,
+    "note": "no plot: the report says it stays dry in every package but RFSM Direct"
+   },
+   {
+    "id": 14,
+    "page": 30,
+    "plotEndsAtHours": null,
+    "wetInTheFullPackages": false,
+    "levelM": null,
+    "uncertaintyM": null,
+    "note": "no plot: the report says it stays dry in every package"
+   },
+   {
+    "id": 15,
+    "page": 30,
+    "plotEndsAtHours": null,
+    "wetInTheFullPackages": false,
+    "levelM": null,
+    "uncertaintyM": null,
+    "note": "as point 14"
+   },
+   {
+    "id": 16,
+    "page": 30,
+    "plotEndsAtHours": null,
+    "wetInTheFullPackages": false,
+    "levelM": null,
+    "uncertaintyM": null,
+    "note": "as point 14"
+   }
+  ]
+ },
+ "backends": {
+  "tests2and4": {
+   "peakDepthM": 0.005,
+   "depthAtTheEndM": 0.005
+  },
+  "test5": {
+   "peakDepthM": 0.02,
+   "depthAtTheEndM": 0.02
+  },
+  "firstWater": "within one output interval: 300 s in test 2, 60 s in test 4, 100 s in test 5",
+  "test2Volume": 0.001
+ },
+ "statedBeforeTheRuns": {
+  "settings": {
+   "theta0": 0.9,
+   "D": "by the depth rule: the smallest of 1, 2, 5, 10 or 20 m that is at least 1.25 times the largest depth known before the lab runs the test; the cap is D. Test 2: none known, 1 m. Test 4: 0.54 m in Zenodo's `acc`, 1 m. Test 5: 6.14 m in Zenodo's `acc`, 10 m.",
+   "aRunTheGuardStops": "is run again at the next D; both are reported and the second is judged (all three tests)",
+   "sensitivity": "each test once more with theta0 = 0.95, on the reference only; it judges nothing"
+  },
+  "series": "sampled at the first step at or after each multiple of the interval (300 s, 60 s, 100 s), as the source's is; a sample carries its own time",
+  "peakDepth": "the largest depth of the sampled series; the largest over every step is reported beside it and judges nothing",
+  "speedFromFaces": "the mean of the discharge through a cell's west and east faces and the mean through its north and south faces, each divided by the cell's depth; the speed is the length of that vector; zero where the depth is 1 mm or less. Reported, not judged",
+  "outputPoint": "the cell that holds it; a cell owns its west and north edges",
+  "backendsPeaks": "from the sampled series of the backend and of the reference, at the same steps",
+  "test5BedAgainstZenodo": {
+   "how": "Zenodo's archive of test 5 holds no terrain file. Its bed is recovered where its `acc` run at 50 m was ever wet, as the largest water level (ea5.mxe) less the largest depth (ea5.max), both printed to a millimetre. The lab's cell (row, column) is compared with Zenodo's cell of the same row and column; the two grids lie 0.16 m and 2.44 m apart.",
+   "cellsZenodoWasEverWet": 3427,
+   "ofThemBlockedInTheLabsGrid": 0,
+   "cellsCompared": 3427,
+   "labLessZenodoM": {
+    "largest": 21.75636,
+    "smallest": -5.566039999999987,
+    "largestSize": 21.75636,
+    "mean": 0.2889537321272285,
+    "meanSize": 0.6687135687189965,
+    "median": 0.04083999999997445,
+    "percentile95OfSize": 1.8955919999999962,
+    "cellsOver10cm": 2673,
+    "cellsOver50cm": 1162,
+    "cellsOver1m": 461
+   },
+   "atTheSevenPoints": [
+    {
+     "id": 1,
+     "row": 176,
+     "col": 57,
+     "labBedM": 171.32156372070312,
+     "zenodoBedM": 171.343,
+     "labLessZenodoM": -0.021
+    },
+    {
+     "id": 2,
+     "row": 148,
+     "col": 87,
+     "labBedM": 162.65611267089844,
+     "zenodoBedM": 162.658,
+     "labLessZenodoM": -0.002
+    },
+    {
+     "id": 3,
+     "row": 120,
+     "col": 109,
+     "labBedM": 150.81167602539062,
+     "zenodoBedM": 150.378,
+     "labLessZenodoM": 0.434
+    },
+    {
+     "id": 4,
+     "row": 64,
+     "col": 141,
+     "labBedM": 146.5947265625,
+     "zenodoBedM": 146.45,
+     "labLessZenodoM": 0.145
+    },
+    {
+     "id": 5,
+     "row": 18,
+     "col": 219,
+     "labBedM": 144.47232055664062,
+     "zenodoBedM": 144.518,
+     "labLessZenodoM": -0.046
+    },
+    {
+     "id": 6,
+     "row": 174,
+     "col": 67,
+     "labBedM": 172.2616729736328,
+     "zenodoBedM": 172.324,
+     "labLessZenodoM": -0.062
+    },
+    {
+     "id": 7,
+     "row": 114,
+     "col": 107,
+     "labBedM": 152.94088745117188,
+     "zenodoBedM": 152.648,
+     "labLessZenodoM": 0.293
+    }
+   ]
+  },
+  "test5OneMoreRun": "if a judged quantity of test 5 fails, one more run on Zenodo's own bed (where the archive gives it; the lab's bed elsewhere) is allowed by ruling 10 of the go-ahead: reported beside the verdict, judging nothing",
+  "tests": {
+   "2": {
+    "grid": {
+     "westE": 0.0,
+     "northN": 2000.0,
+     "cellSize": 20.0,
+     "nx": 100,
+     "ny": 100
+    },
+    "manning": 0.03,
+    "untilSeconds": 172800,
+    "inflow": {
+     "kind": "edge",
+     "edge": "west",
+     "from": 1900.0,
+     "to": 2000.0,
+     "discharge": {
+      "times": [
+       0.0,
+       300.0,
+       600.0,
+       5160.0,
+       5460.0,
+       172800.0
+      ],
+      "values": [
+       0.0,
+       0.0,
+       20.0,
+       20.0,
+       0.0,
+       0.0
+      ]
+     },
+     "volumeM3": 97200.0
+    },
+    "pointCells": [
+     {
+      "id": 1,
+      "x": 250.0,
+      "y": 250.0,
+      "row": 87,
+      "col": 12,
+      "bedM": 8.209914207458496
+     },
+     {
+      "id": 2,
+      "x": 250.0,
+      "y": 750.0,
+      "row": 62,
+      "col": 12,
+      "bedM": 8.542925834655762
+     },
+     {
+      "id": 3,
+      "x": 250.0,
+      "y": 1250.0,
+      "row": 37,
+      "col": 12,
+      "bedM": 8.876225471496582
+     },
+     {
+      "id": 4,
+      "x": 250.0,
+      "y": 1750.0,
+      "row": 12,
+      "col": 12,
+      "bedM": 9.209525108337402
+     },
+     {
+      "id": 5,
+      "x": 750.0,
+      "y": 250.0,
+      "row": 87,
+      "col": 37,
+      "bedM": 7.959914207458496
+     },
+     {
+      "id": 6,
+      "x": 750.0,
+      "y": 750.0,
+      "row": 62,
+      "col": 37,
+      "bedM": 8.292925834655762
+     },
+     {
+      "id": 7,
+      "x": 750.0,
+      "y": 1250.0,
+      "row": 37,
+      "col": 37,
+      "bedM": 8.626225471496582
+     },
+     {
+      "id": 8,
+      "x": 750.0,
+      "y": 1750.0,
+      "row": 12,
+      "col": 37,
+      "bedM": 8.959525108337402
+     },
+     {
+      "id": 9,
+      "x": 1250.0,
+      "y": 250.0,
+      "row": 87,
+      "col": 62,
+      "bedM": 7.709914207458496
+     },
+     {
+      "id": 10,
+      "x": 1250.0,
+      "y": 750.0,
+      "row": 62,
+      "col": 62,
+      "bedM": 8.042925834655762
+     },
+     {
+      "id": 11,
+      "x": 1250.0,
+      "y": 1250.0,
+      "row": 37,
+      "col": 62,
+      "bedM": 8.376225471496582
+     },
+     {
+      "id": 12,
+      "x": 1250.0,
+      "y": 1750.0,
+      "row": 12,
+      "col": 62,
+      "bedM": 8.709525108337402
+     },
+     {
+      "id": 13,
+      "x": 1750.0,
+      "y": 250.0,
+      "row": 87,
+      "col": 87,
+      "bedM": 7.459914207458496
+     },
+     {
+      "id": 14,
+      "x": 1750.0,
+      "y": 750.0,
+      "row": 62,
+      "col": 87,
+      "bedM": 7.792925834655762
+     },
+     {
+      "id": 15,
+      "x": 1750.0,
+      "y": 1250.0,
+      "row": 37,
+      "col": 87,
+      "bedM": 8.126225471496582
+     },
+     {
+      "id": 16,
+      "x": 1750.0,
+      "y": 1750.0,
+      "row": 12,
+      "col": 87,
+      "bedM": 8.459525108337402
+     }
+    ],
+    "choices": {
+     "terrain": "test2DEM.asc, 1201 x 1201 values of 2 m, read as its header says (xllcorner -200): columns 100 to 1099 and rows 101 to 1100 are the 2,000 m square; a 20 m cell is the mean of its 100 values. The count of 1201 suggests values at points 2 m apart; read that way the bed would lie 1 m to the south-west, which is under 3 mm of height anywhere.",
+     "inflow": "the line of Test2BC_polyline.shp runs along the west side from y = 1899.995 to 1999.997: the five cells of the west edge whose centres lie from 1,900 to 2,000 m, the discharge spread evenly over them and added to their depth, as the engine's edge inflow is",
+     "points": "each output point is the centre of the cell that holds it",
+     "edges": "all closed"
+    }
+   },
+   "4": {
+    "grid": {
+     "westE": 0.0,
+     "northN": 2000.0,
+     "cellSize": 5.0,
+     "nx": 200,
+     "ny": 400
+    },
+    "manning": 0.05,
+    "untilSeconds": 18000,
+    "inflow": {
+     "kind": "edge",
+     "edge": "west",
+     "from": 990.0,
+     "to": 1010.0,
+     "discharge": {
+      "times": [
+       0.0,
+       300.0,
+       3600.0,
+       14400.0,
+       18000.0
+      ],
+      "values": [
+       0.0,
+       0.0,
+       20.0,
+       20.0,
+       0.0
+      ]
+     },
+     "volumeM3": 285000.0
+    },
+    "pointCells": [
+     {
+      "id": 1,
+      "x": 50.0,
+      "y": 1000.0,
+      "row": 200,
+      "col": 10,
+      "bedM": 0.0
+     },
+     {
+      "id": 2,
+      "x": 100.0,
+      "y": 1000.0,
+      "row": 200,
+      "col": 20,
+      "bedM": 0.0
+     },
+     {
+      "id": 3,
+      "x": 200.0,
+      "y": 1000.0,
+      "row": 200,
+      "col": 40,
+      "bedM": 0.0
+     },
+     {
+      "id": 4,
+      "x": 300.0,
+      "y": 1000.0,
+      "row": 200,
+      "col": 60,
+      "bedM": 0.0
+     },
+     {
+      "id": 5,
+      "x": 400.0,
+      "y": 1000.0,
+      "row": 200,
+      "col": 80,
+      "bedM": 0.0
+     },
+     {
+      "id": 6,
+      "x": 300.0,
+      "y": 1300.0,
+      "row": 140,
+      "col": 60,
+      "bedM": 0.0
+     }
+    ],
+    "choices": {
+     "terrain": "flat at 0 m, as the specification says; no file",
+     "inflow": "the 20 m in the middle of the west side: the four cells of the west edge whose centres lie from 990 to 1,010 m, the discharge spread evenly over them and added to their depth",
+     "points": "each output point lies on the corner of four cells; it is given the cell that holds it by the rule that a cell owns its west and north edges, which is the cell to its south-east",
+     "edges": "all closed, as the specification says; Zenodo's runs have free outflows on the east, south and north sides",
+     "series": "the specification suggests 20 s; the series is sampled every 60 s, as Zenodo's is"
+    }
+   },
+   "5": {
+    "grid": {
+     "westE": 232325.0,
+     "northN": 841245.0,
+     "cellSize": 50.0,
+     "nx": 255,
+     "ny": 225
+    },
+    "manning": 0.04,
+    "untilSeconds": 108000,
+    "inflow": {
+     "kind": "source",
+     "cells": [
+      {
+       "row": 215,
+       "col": 5,
+       "e": 232600.0,
+       "n": 830470.0,
+       "lineMetres": 39.869,
+       "bed": 200.428955078125
+      },
+      {
+       "row": 215,
+       "col": 6,
+       "e": 232650.0,
+       "n": 830470.0,
+       "lineMetres": 8.942,
+       "bed": 199.32383728027344
+      },
+      {
+       "row": 216,
+       "col": 6,
+       "e": 232650.0,
+       "n": 830420.0,
+       "lineMetres": 61.739,
+       "bed": 199.36288452148438
+      },
+      {
+       "row": 216,
+       "col": 7,
+       "e": 232700.0,
+       "n": 830420.0,
+       "lineMetres": 9.002,
+       "bed": 198.9922332763672
+      },
+      {
+       "row": 217,
+       "col": 7,
+       "e": 232700.0,
+       "n": 830370.0,
+       "lineMetres": 61.679,
+       "bed": 199.38247680664062
+      },
+      {
+       "row": 217,
+       "col": 8,
+       "e": 232750.0,
+       "n": 830370.0,
+       "lineMetres": 9.061,
+       "bed": 199.1178436279297
+      },
+      {
+       "row": 218,
+       "col": 8,
+       "e": 232750.0,
+       "n": 830320.0,
+       "lineMetres": 61.62,
+       "bed": 199.73779296875
+      },
+      {
+       "row": 218,
+       "col": 9,
+       "e": 232800.0,
+       "n": 830320.0,
+       "lineMetres": 9.12,
+       "bed": 199.5184326171875
+      },
+      {
+       "row": 219,
+       "col": 9,
+       "e": 232800.0,
+       "n": 830270.0,
+       "lineMetres": 2.122,
+       "bed": 201.04095458984375
+      }
+     ],
+     "discharge": {
+      "times": [
+       0.0,
+       300.0,
+       600.0,
+       1200.0,
+       6000.0,
+       108000.0
+      ],
+      "values": [
+       0.0,
+       0.0,
+       3000.0,
+       3000.0,
+       0.0,
+       0.0
+      ]
+     },
+     "volumeM3": 9450000.0
+    },
+    "pointCells": [
+     {
+      "id": 1,
+      "x": 235200.0,
+      "y": 832400.0,
+      "row": 176,
+      "col": 57,
+      "bedM": 171.32156372070312
+     },
+     {
+      "id": 2,
+      "x": 236700.0,
+      "y": 833800.0,
+      "row": 148,
+      "col": 87,
+      "bedM": 162.65611267089844
+     },
+     {
+      "id": 3,
+      "x": 237800.0,
+      "y": 835200.0,
+      "row": 120,
+      "col": 109,
+      "bedM": 150.81167602539062
+     },
+     {
+      "id": 4,
+      "x": 239400.0,
+      "y": 838000.0,
+      "row": 64,
+      "col": 141,
+      "bedM": 146.5947265625
+     },
+     {
+      "id": 5,
+      "x": 243300.0,
+      "y": 840300.0,
+      "row": 18,
+      "col": 219,
+      "bedM": 144.47232055664062
+     },
+     {
+      "id": 6,
+      "x": 235700.0,
+      "y": 832500.0,
+      "row": 174,
+      "col": 67,
+      "bedM": 172.2616729736328
+     },
+     {
+      "id": 7,
+      "x": 237700.0,
+      "y": 835500.0,
+      "row": 114,
+      "col": 107,
+      "bedM": 152.94088745117188
+     }
+    ],
+    "choices": {
+     "terrain": "Test5DEM.asc, 1378 x 1224 values of 10 m, read as its header says: columns 99 to 1373 and rows 88 to 1212; a 50 m cell is the mean of its 25 values. The grid's north-west corner is at E 232325.0, N 841245.0; Zenodo's is at E 232324.84375, N 841242.5625, which is not on the file's cells: the lab's grid lies 0.156 m east and 2.438 m north of it.",
+     "modelledArea": "the outline of Test5ActiveArea_region.shp: a 10 m cell is outside when its centre is outside the outline, and a 50 m cell is blocked when 13 or more of its 25 cells are outside",
+     "inflow": "the line of Test5BC_polyline.shp, 263.2 m long, inside the grid: the 9 cells it passes through that are not blocked, the discharge spread evenly over them (ADR-004 amendment 3). 0 cells it passes through are blocked and get nothing.",
+     "points": "each output point is given the cell that holds it",
+     "edges": "all closed: the grid's edges and the blocked cells",
+     "series": "the specification suggests 60 s; the series is sampled every 100 s, as Zenodo's is"
+    }
+   }
+  }
+ }
+}

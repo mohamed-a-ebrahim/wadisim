@@ -1,0 +1,551 @@
+{
+ "what": "experiment 028: the illustrative run of the first site and its barriers, hidden page",
+ "madeBy": {
+  "recordedAt": "2026-12-29T18:35:25.840Z",
+  "node": "24.18.0",
+  "nodePath": "/opt/homebrew/Cellar/node@24/24.18.0/bin/node",
+  "nodePinned": "24.18.0",
+  "v8": "13.6.233.17-node.50",
+  "platform": "darwin arm64",
+  "osRelease": "27.2.0",
+  "cpu": "Apple M4",
+  "commit": "ed28468787a64f591437eb65dd44ae9700d1b59a",
+  "treeClean": false,
+  "changed": [
+   " M .gitignore",
+   " M <a file not published>",
+   " M README.md",
+   " M apps/viewer-giro3d/index.html",
+   " M apps/viewer-giro3d/src/main.ts",
+   " M apps/viewer-giro3d/vite.config.ts",
+   " M apps/viewer/index.html",
+   " M apps/viewer/src/flood.ts",
+   " M apps/viewer/src/main.ts",
+   " M apps/viewer/vite.config.ts",
+   " M data/LICENSES.md",
+   " M docs/DECISIONS.md",
+   " M docs/RESUME.md",
+   " M docs/THIRD-PARTY.md",
+   " M package-lock.json",
+   " M package.json",
+   "?? LICENSE",
+   "?? data/credits/",
+   "?? data/runs/valkenburg-pilot/",
+   "?? docs/pictures/public/"
+  ],
+  "changedCount": 25,
+  "options": {
+   "backend": "webgl2",
+   "limit": "10",
+   "chrome": "installed"
+  }
+ },
+ "checkpoints": [
+  {
+   "time": 1200.0551975071119,
+   "steps": 8490,
+   "wallSeconds": 5.756800000071525,
+   "stopped": [
+    null,
+    null
+   ],
+   "runs": [
+    {
+     "name": "base",
+     "stamp": {
+      "runId": "flood-gpu-1-0",
+      "steps": 8490,
+      "time": 1200.0551975071119
+     },
+     "features": 2113,
+     "statuses": {
+      "buildings: read": 1477,
+      "buildings: read in its outline": 9,
+      "buildings: enclosed": 1,
+      "buildings: no cell": 1,
+      "roads: read": 623,
+      "roads: under solids": 2
+     },
+     "stale": []
+    },
+    {
+     "name": "scenario",
+     "stamp": {
+      "runId": "flood-gpu-2-0",
+      "steps": 8490,
+      "time": 1200.0551975071119
+     },
+     "features": 2116,
+     "statuses": {
+      "buildings: read": 1477,
+      "buildings: read in its outline": 9,
+      "buildings: enclosed": 1,
+      "buildings: no cell": 1,
+      "roads: read": 623,
+      "roads: under solids": 2,
+      "barriers: read": 3
+     },
+     "stale": []
+    }
+   ]
+  },
+  {
+   "time": 2400.1103950146253,
+   "steps": 16980,
+   "wallSeconds": 5.6665,
+   "stopped": [
+    null,
+    null
+   ],
+   "runs": [
+    {
+     "name": "base",
+     "stamp": {
+      "runId": "flood-gpu-1-0",
+      "steps": 16980,
+      "time": 2400.1103950146253
+     },
+     "features": 2113,
+     "statuses": {
+      "buildings: read": 1477,
+      "buildings: read in its outline": 9,
+      "buildings: enclosed": 1,
+      "buildings: no cell": 1,
+      "roads: read": 623,
+      "roads: under solids": 2
+     },
+     "stale": []
+    },
+    {
+     "name": "scenario",
+     "stamp": {
+      "runId": "flood-gpu-2-0",
+      "steps": 16980,
+      "time": 2400.1103950146253
+     },
+     "features": 2116,
+     "statuses": {
+      "buildings: read": 1477,
+      "buildings: read in its outline": 9,
+      "buildings: enclosed": 1,
+      "buildings: no cell": 1,
+      "roads: read": 623,
+      "roads: under solids": 2,
+      "barriers: read": 3
+     },
+     "stale": []
+    }
+   ]
+  },
+  {
+   "time": 3600.0242432658456,
+   "steps": 25469,
+   "wallSeconds": 5.039699999928475,
+   "stopped": [
+    null,
+    null
+   ],
+   "runs": [
+    {
+     "name": "base",
+     "stamp": {
+      "runId": "flood-gpu-1-0",
+      "steps": 25469,
+      "time": 3600.0242432658456
+     },
+     "features": 2113,
+     "statuses": {
+      "buildings: read": 1477,
+      "buildings: read in its outline": 9,
+      "buildings: enclosed": 1,
+      "buildings: no cell": 1,
+      "roads: read": 623,
+      "roads: under solids": 2
+     },
+     "stale": []
+    },
+    {
+     "name": "scenario",
+     "stamp": {
+      "runId": "flood-gpu-2-0",
+      "steps": 25469,
+      "time": 3600.0242432658456
+     },
+     "features": 2116,
+     "statuses": {
+      "buildings: read": 1477,
+      "buildings: read in its outline": 9,
+      "buildings: enclosed": 1,
+      "buildings: no cell": 1,
+      "roads: read": 623,
+      "roads: under solids": 2,
+      "barriers: read": 3
+     },
+     "stale": []
+    }
+   ]
+  },
+  {
+   "time": 4800.079440772458,
+   "steps": 33959,
+   "wallSeconds": 4.613399999976158,
+   "stopped": [
+    null,
+    null
+   ],
+   "runs": [
+    {
+     "name": "base",
+     "stamp": {
+      "runId": "flood-gpu-1-0",
+      "steps": 33959,
+      "time": 4800.079440772458
+     },
+     "features": 2113,
+     "statuses": {
+      "buildings: read": 1477,
+      "buildings: read in its outline": 9,
+      "buildings: enclosed": 1,
+      "buildings: no cell": 1,
+      "roads: read": 623,
+      "roads: under solids": 2
+     },
+     "stale": []
+    },
+    {
+     "name": "scenario",
+     "stamp": {
+      "runId": "flood-gpu-2-0",
+      "steps": 33959,
+      "time": 4800.079440772458
+     },
+     "features": 2116,
+     "statuses": {
+      "buildings: read": 1477,
+      "buildings: read in its outline": 9,
+      "buildings: enclosed": 1,
+      "buildings: no cell": 1,
+      "roads: read": 623,
+      "roads: under solids": 2,
+      "barriers: read": 3
+     },
+     "stale": []
+    }
+   ]
+  },
+  {
+   "time": 6000.134638277475,
+   "steps": 42449,
+   "wallSeconds": 4.558,
+   "stopped": [
+    null,
+    null
+   ],
+   "runs": [
+    {
+     "name": "base",
+     "stamp": {
+      "runId": "flood-gpu-1-0",
+      "steps": 42449,
+      "time": 6000.134638277475
+     },
+     "features": 2113,
+     "statuses": {
+      "buildings: read": 1477,
+      "buildings: read in its outline": 9,
+      "buildings: enclosed": 1,
+      "buildings: no cell": 1,
+      "roads: read": 623,
+      "roads: under solids": 2
+     },
+     "stale": []
+    },
+    {
+     "name": "scenario",
+     "stamp": {
+      "runId": "flood-gpu-2-0",
+      "steps": 42449,
+      "time": 6000.134638277475
+     },
+     "features": 2116,
+     "statuses": {
+      "buildings: read": 1477,
+      "buildings: read in its outline": 9,
+      "buildings: enclosed": 1,
+      "buildings: no cell": 1,
+      "roads: read": 623,
+      "roads: under solids": 2,
+      "barriers: read": 3
+     },
+     "stale": []
+    }
+   ]
+  },
+  {
+   "time": 7200.0484865248345,
+   "steps": 50938,
+   "wallSeconds": 4.613100000023842,
+   "stopped": [
+    null,
+    null
+   ],
+   "runs": [
+    {
+     "name": "base",
+     "stamp": {
+      "runId": "flood-gpu-1-0",
+      "steps": 50938,
+      "time": 7200.0484865248345
+     },
+     "features": 2113,
+     "statuses": {
+      "buildings: read": 1477,
+      "buildings: read in its outline": 9,
+      "buildings: enclosed": 1,
+      "buildings: no cell": 1,
+      "roads: read": 623,
+      "roads: under solids": 2
+     },
+     "stale": []
+    },
+    {
+     "name": "scenario",
+     "stamp": {
+      "runId": "flood-gpu-2-0",
+      "steps": 50938,
+      "time": 7200.0484865248345
+     },
+     "features": 2116,
+     "statuses": {
+      "buildings: read": 1477,
+      "buildings: read in its outline": 9,
+      "buildings: enclosed": 1,
+      "buildings: no cell": 1,
+      "roads: read": 623,
+      "roads: under solids": 2,
+      "barriers: read": 3
+     },
+     "stale": []
+    }
+   ]
+  }
+ ],
+ "browser": "Chrome/159.0.8154.113",
+ "flood": {
+  "runId": "flood-gpu-1-0",
+  "steps": 0,
+  "time": 0,
+  "running": false,
+  "stopped": null,
+  "ratio": 0,
+  "stepsLastFrame": 0,
+  "pace": {
+   "kind": "ratio",
+   "simulatedPerSecond": 60,
+   "maxStepsPerFrame": 30
+  },
+  "timeStep": 0.1413492576569226,
+  "cellSize": 2,
+  "cells": 250000,
+  "blockedCells": 51840,
+  "memoryBytes": 30272232,
+  "intervalReads": 0,
+  "waterTriangles": 125000,
+  "shownRun": "scenario",
+  "waterMeshStep": 2,
+  "backend": "webgl2",
+  "factor": 4,
+  "runs": [
+   {
+    "name": "base",
+    "raisedCells": 0,
+    "timeStep": 0.1413492576569226
+   },
+   {
+    "name": "scenario",
+    "raisedCells": 62,
+    "timeStep": 0.1413492576569226
+   }
+  ]
+ },
+ "comparison": {
+  "noiseM": 0.05,
+  "inBoth": 2113,
+  "overNoise": 119,
+  "overNoiseByLayer": {
+   "buildings": 76,
+   "roads": 43
+  },
+  "reached": {
+   "buildings: neither": 1260,
+   "buildings: b only": 10,
+   "buildings: both": 171,
+   "buildings: a only": 47,
+   "roads: neither": 476,
+   "roads: a only": 21,
+   "roads: both": 116,
+   "roads: b only": 12
+  },
+  "onlyA": [],
+  "onlyB": [
+   {
+    "layer": "barriers",
+    "id": "barrier-square",
+    "status": "read",
+    "largestDepth": 0,
+    "arrival": null,
+    "arrivalMarked": false,
+    "cells": 51,
+    "cellsReached": 0,
+    "length": {
+     "read": 77.45609067968448,
+     "underSolids": 6.639093486830095,
+     "outside": 0,
+     "underWater": 0
+    }
+   },
+   {
+    "layer": "barriers",
+    "id": "barrier-alley",
+    "status": "read",
+    "largestDepth": 0,
+    "arrival": null,
+    "arrivalMarked": false,
+    "cells": 5,
+    "cellsReached": 0,
+    "length": {
+     "read": 10,
+     "underSolids": 6,
+     "outside": 0,
+     "underWater": 0
+    }
+   },
+   {
+    "layer": "barriers",
+    "id": "barrier-street",
+    "status": "read",
+    "largestDepth": 0,
+    "arrival": null,
+    "arrivalMarked": false,
+    "cells": 6,
+    "cellsReached": 0,
+    "length": {
+     "read": 11.999999999999998,
+     "underSolids": 5.000000000000001,
+     "outside": 0,
+     "underWater": 0
+    }
+   }
+  ],
+  "largestChanges": [
+   {
+    "layer": "roads",
+    "id": "767696707",
+    "a": 0,
+    "b": 1.6960346698760986,
+    "change": 1.6960346698760986,
+    "arrivalChange": null,
+    "reached": "b only"
+   },
+   {
+    "layer": "roads",
+    "id": "1486372501",
+    "a": 0,
+    "b": 1.3543869256973267,
+    "change": 1.3543869256973267,
+    "arrivalChange": null,
+    "reached": "b only"
+   },
+   {
+    "layer": "buildings",
+    "id": "NL.IMBAG.Pand.0994100002015970",
+    "a": 1.156822919845581,
+    "b": 0,
+    "change": -1.156822919845581,
+    "arrivalChange": null,
+    "reached": "a only"
+   },
+   {
+    "layer": "buildings",
+    "id": "NL.IMBAG.Pand.0994100002019158",
+    "a": 0.9365003108978271,
+    "b": 0,
+    "change": -0.9365003108978271,
+    "arrivalChange": null,
+    "reached": "a only"
+   },
+   {
+    "layer": "roads",
+    "id": "102017734",
+    "a": 0.73459792137146,
+    "b": 0,
+    "change": -0.73459792137146,
+    "arrivalChange": null,
+    "reached": "a only"
+   },
+   {
+    "layer": "buildings",
+    "id": "NL.IMBAG.Pand.0994100002014073",
+    "a": 0.7339375615119934,
+    "b": 0,
+    "change": -0.7339375615119934,
+    "arrivalChange": null,
+    "reached": "a only"
+   },
+   {
+    "layer": "roads",
+    "id": "651820858",
+    "a": 0.7233951091766357,
+    "b": 0,
+    "change": -0.7233951091766357,
+    "arrivalChange": null,
+    "reached": "a only"
+   },
+   {
+    "layer": "roads",
+    "id": "19733784",
+    "a": 0.6880995631217957,
+    "b": 0,
+    "change": -0.6880995631217957,
+    "arrivalChange": null,
+    "reached": "a only"
+   },
+   {
+    "layer": "buildings",
+    "id": "NL.IMBAG.Pand.0994100002015979",
+    "a": 0.6602399349212646,
+    "b": 0,
+    "change": -0.6602399349212646,
+    "arrivalChange": null,
+    "reached": "a only"
+   },
+   {
+    "layer": "buildings",
+    "id": "NL.IMBAG.Pand.0994100002014072",
+    "a": 0.655790388584137,
+    "b": 0,
+    "change": -0.655790388584137,
+    "arrivalChange": null,
+    "reached": "a only"
+   },
+   {
+    "layer": "roads",
+    "id": "1486372499",
+    "a": 0.007665816694498062,
+    "b": 0.6205196380615234,
+    "change": 0.6128538213670254,
+    "arrivalChange": null,
+    "reached": "b only"
+   },
+   {
+    "layer": "buildings",
+    "id": "NL.IMBAG.Pand.0994100002014071",
+    "a": 0.6015205979347229,
+    "b": 0,
+    "change": -0.6015205979347229,
+    "arrivalChange": null,
+    "reached": "a only"
+   }
+  ]
+ }
+}

@@ -1,0 +1,658 @@
+{
+ "what": "experiment 009, task E: rungs 1 to 4 on the GPU solver of modules/flood, hidden page; tolerances fixed by direction on 2026-11-14",
+ "startedAt": "2026-11-14T07:51:34.510Z",
+ "options": {
+  "backends": "webgpu,webgl2",
+  "only": "rung1,rung2,rung3-south,rung3-east,rung4,basin,parts",
+  "cost-cells": "1000",
+  "limit": "10",
+  "name": "run"
+ },
+ "stoppedAtLimit": false,
+ "backends": {
+  "webgpu": {
+   "complete": true,
+   "host": {
+    "renderer": "WebGPURenderer",
+    "backend": "webgpu",
+    "threeRevision": "187",
+    "canvas": {
+     "cssWidth": 64,
+     "cssHeight": 64,
+     "width": 64,
+     "height": 64
+    },
+    "pixelRatio": 1,
+    "antialias": true,
+    "samples": 4,
+    "gpu": "vendor \"apple\", architecture \"metal-3\"",
+    "cameraNear": 0.04525483399593905,
+    "cameraFar": 905.0966799187809
+   },
+   "pageHidden": "hidden",
+   "rung1": {
+    "case": "rung 1: lake at rest, 64 x 64",
+    "rows": [
+     {
+      "steps": 1000,
+      "largestQ": 0,
+      "depthChange": 0
+     },
+     {
+      "steps": 10000,
+      "largestQ": 0,
+      "depthChange": 0
+     }
+    ],
+    "tolerance": {
+     "largestQ": 0.0001,
+     "depthChange": 0.00001
+    },
+    "within": true,
+    "noGrowth": true,
+    "passed": true,
+    "wallSecondsOfCall": 1.37
+   },
+   "rung2": {
+    "case": "rung 2: closed basin with rain, 64 x 64",
+    "steps": 59428,
+    "simulatedSeconds": 4200.051842015595,
+    "rainReleased": 204.80078125,
+    "stored": 205.09464389492496,
+    "out": 0,
+    "clamped": null,
+    "relativeError": 0.0014348707223252198,
+    "deepest": 1.0267120599746704,
+    "stopped": null,
+    "intervalReads": 58,
+    "tolerance": 0.001,
+    "passed": false,
+    "wallSecondsOfCall": 7.801
+   },
+   "rung3-south": {
+    "case": "rung 3: uniform flow, 2000 x 10, flowing south",
+    "channel": {
+     "length": 2000,
+     "width": 10,
+     "slope": 0.002,
+     "unitDischarge": 1.2778,
+     "manning": 0.035,
+     "reach": [
+      100,
+      500
+     ],
+     "steadyChange": 0.000001,
+     "steadySeconds": 100,
+     "giveUpSeconds": 20000
+    },
+    "steady": false,
+    "steps": 283000,
+    "simulatedSeconds": 20000.919958431215,
+    "lastChange": 0.0000020265579223632812,
+    "normalDepth": 1.0000220087848768,
+    "relativeError": 0.000013515285954319221,
+    "reachDepth": [
+     1.0000149011611938,
+     1.0000355243682861
+    ],
+    "profile": [
+     1.0845277309417725,
+     1.0000331401824951,
+     1.000028371810913,
+     1.0000250339508057,
+     1.000017523765564,
+     1.000015139579773,
+     1.000008225440979,
+     0.999987006187439,
+     0.9999573826789856,
+     0.9998947381973267,
+     0.9997769594192505,
+     0.9995447993278503,
+     0.9990907311439514,
+     0.9982069134712219,
+     0.9964725375175476,
+     0.9930659532546997,
+     0.9863043427467346,
+     0.9725629091262817,
+     0.9432371258735657,
+     0.8721677660942078,
+     0.5500718951225281
+    ],
+    "volumes": {
+     "inflow": 255571.7552280426,
+     "rain": 0,
+     "stored": 19603.841955661774,
+     "out": 235969.41108703613,
+     "clamped": null,
+     "balance": 1.497814655303955
+    },
+    "stopped": null,
+    "wallSeconds": 40.8965,
+    "tolerance": 0.001,
+    "passed": false,
+    "wallSecondsOfCall": 40.907
+   },
+   "rung3-east": {
+    "case": "rung 3: uniform flow, 2000 x 10, flowing east",
+    "channel": {
+     "length": 2000,
+     "width": 10,
+     "slope": 0.002,
+     "unitDischarge": 1.2778,
+     "manning": 0.035,
+     "reach": [
+      100,
+      500
+     ],
+     "steadyChange": 0.000001,
+     "steadySeconds": 100,
+     "giveUpSeconds": 20000
+    },
+    "steady": false,
+    "steps": 283000,
+    "simulatedSeconds": 20000.919958431215,
+    "lastChange": 0.0000020265579223632812,
+    "normalDepth": 1.0000220087848768,
+    "relativeError": 0.000013515285954319221,
+    "reachDepth": [
+     1.0000149011611938,
+     1.0000355243682861
+    ],
+    "profile": [
+     1.0845277309417725,
+     1.0000331401824951,
+     1.000028371810913,
+     1.0000250339508057,
+     1.000017523765564,
+     1.000015139579773,
+     1.000008225440979,
+     0.999987006187439,
+     0.9999573826789856,
+     0.9998947381973267,
+     0.9997769594192505,
+     0.9995447993278503,
+     0.9990907311439514,
+     0.9982069134712219,
+     0.9964725375175476,
+     0.9930659532546997,
+     0.9863043427467346,
+     0.9725629091262817,
+     0.9432371258735657,
+     0.8721677660942078,
+     0.5500718951225281
+    ],
+    "volumes": {
+     "inflow": 255571.7552280426,
+     "rain": 0,
+     "stored": 19603.841955661774,
+     "out": 235969.41108703613,
+     "clamped": null,
+     "balance": 1.497814655303955
+    },
+    "stopped": null,
+    "wallSeconds": 40.082,
+    "tolerance": 0.001,
+    "passed": false,
+    "wallSecondsOfCall": 40.092
+   },
+   "rung4": {
+    "case": "rung 4: small inflow, 64 x 64",
+    "rows": [
+     {
+      "steps": 500,
+      "largest": 4.172325134277344e-7,
+      "meanWet": 7.512264263029654e-8,
+      "meanAll": 1.0420087903639796e-8,
+      "wetCells": 566,
+      "stored": 2.9439210223791237e-8,
+      "storedHere": 150.38107008004954,
+      "storedThere": 150.3810745071496,
+      "volumes": {
+       "inflow": 282.6985092163086,
+       "rain": 0,
+       "stored": 150.38107008004954,
+       "out": 132.3175597563386,
+       "clamped": null,
+       "balance": 0.00012062007954227738
+      },
+      "referenceVolumes": {
+       "inflow": 282.6985092163086,
+       "rain": 0,
+       "stored": 150.38107450585903,
+       "out": 132.31752660975297,
+       "clamped": 0.00009189930357732847,
+       "balance": 0.00009189930341335639
+      }
+     },
+     {
+      "steps": 5000,
+      "largest": 0.00004409259418025613,
+      "meanWet": 2.1924645242136345e-7,
+      "meanAll": 5.8410464021108055e-8,
+      "wetCells": 1009,
+      "stored": 9.45353768024295e-9,
+      "storedHere": 272.6670288638088,
+      "storedThere": 272.66703144147687,
+      "volumes": {
+       "inflow": 2826.9851455688477,
+       "rain": 0,
+       "stored": 272.6670288638088,
+       "out": 2554.311049069278,
+       "clamped": null,
+       "balance": -0.007067635760904523
+      },
+      "referenceVolumes": {
+       "inflow": 2826.9851455688477,
+       "rain": 0,
+       "stored": 272.6670313593654,
+       "out": 2554.318206108787,
+       "clamped": 0.00009189930357732847,
+       "balance": 0.00009189930460706819
+      }
+     }
+    ],
+    "tolerance": {
+     "after500": {
+      "largest": 0.001,
+      "mean": 0.00001,
+      "stored": 0.0001
+     },
+     "after5000": {
+      "largest": 0.005,
+      "stored": 0.001
+     }
+    },
+    "passed500": true,
+    "passed5000": true,
+    "passed": true,
+    "stopped": null,
+    "wallSecondsOfCall": 0.857
+   },
+   "basin": {
+    "case": "rung 2: closed basin with rain, 64 x 64",
+    "steps": 50938,
+    "largest": 0.0007363501936197281,
+    "meanWet": 0.00001117524616644573,
+    "meanAll": 0.00001294205439417162,
+    "wetCells": 3031,
+    "stored": 0.0000021870745446321883,
+    "storedHere": 205.09519621555773,
+    "storedThere": 205.0947476580559,
+    "wallSecondsOfCall": 11.398
+   },
+   "parts": {
+    "readOrder": {
+     "askedAt": 300,
+     "differenceFromAReadAtRest": 0
+    },
+    "guard": {
+     "deepest": 1.2781704664230347,
+     "largestOfDepthRead": 1.2781704664230347,
+     "difference": 0
+    },
+    "splitIntoCalls": {
+     "difference": 0
+    },
+    "reset": {
+     "difference": 0,
+     "newIdentity": true
+    },
+    "outflowOverIntervals": {
+     "steps": 4396,
+     "intervalReads": 4,
+     "volumes": {
+      "inflow": 2485.4853439331055,
+      "rain": 0,
+      "stored": 266.85252977516757,
+      "out": 2218.627006637864,
+      "clamped": null,
+      "balance": -0.0058075200740859145
+     },
+     "referenceVolumes": {
+      "inflow": 2485.4853439331055,
+      "rain": 0,
+      "stored": 266.8525487127667,
+      "out": 2218.632887119643,
+      "clamped": 0.00009189930357732847,
+      "balance": 0.00009189930415232084
+     },
+     "outRelativeDifference": 0.00000265049788687354,
+     "inflowDifference": 0,
+     "balanceShareOfInflow": -0.0000023365738559922156,
+     "secondReadingSame": true
+    },
+    "wallSecondsOfCall": 1.166
+   }
+  },
+  "webgl2": {
+   "complete": true,
+   "host": {
+    "renderer": "WebGPURenderer",
+    "backend": "webgl2",
+    "threeRevision": "187",
+    "canvas": {
+     "cssWidth": 64,
+     "cssHeight": 64,
+     "width": 64,
+     "height": 64
+    },
+    "pixelRatio": 1,
+    "antialias": true,
+    "samples": 4,
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)",
+    "cameraNear": 0.04525483399593905,
+    "cameraFar": 905.0966799187809
+   },
+   "pageHidden": "hidden",
+   "rung1": {
+    "case": "rung 1: lake at rest, 64 x 64",
+    "rows": [
+     {
+      "steps": 1000,
+      "largestQ": 0,
+      "depthChange": 0
+     },
+     {
+      "steps": 10000,
+      "largestQ": 0,
+      "depthChange": 0
+     }
+    ],
+    "tolerance": {
+     "largestQ": 0.0001,
+     "depthChange": 0.00001
+    },
+    "within": true,
+    "noGrowth": true,
+    "passed": true,
+    "wallSecondsOfCall": 0.927
+   },
+   "rung2": {
+    "case": "rung 2: closed basin with rain, 64 x 64",
+    "steps": 59428,
+    "simulatedSeconds": 4200.051842015595,
+    "rainReleased": 204.80078125,
+    "stored": 205.09465217553225,
+    "out": 0,
+    "clamped": null,
+    "relativeError": 0.0014349111548237635,
+    "deepest": 1.0267120599746704,
+    "stopped": null,
+    "intervalReads": 58,
+    "tolerance": 0.001,
+    "passed": false,
+    "wallSecondsOfCall": 5.046
+   },
+   "rung3-south": {
+    "case": "rung 3: uniform flow, 2000 x 10, flowing south",
+    "channel": {
+     "length": 2000,
+     "width": 10,
+     "slope": 0.002,
+     "unitDischarge": 1.2778,
+     "manning": 0.035,
+     "reach": [
+      100,
+      500
+     ],
+     "steadyChange": 0.000001,
+     "steadySeconds": 100,
+     "giveUpSeconds": 20000
+    },
+    "steady": false,
+    "steps": 283000,
+    "simulatedSeconds": 20000.919958431215,
+    "lastChange": 0.0000020265579223632812,
+    "normalDepth": 1.0000220087848768,
+    "relativeError": 0.000013515285954319221,
+    "reachDepth": [
+     1.0000149011611938,
+     1.0000355243682861
+    ],
+    "profile": [
+     1.0845277309417725,
+     1.0000331401824951,
+     1.000028371810913,
+     1.0000250339508057,
+     1.000017523765564,
+     1.000015139579773,
+     1.000008225440979,
+     0.999987006187439,
+     0.9999573826789856,
+     0.9998947381973267,
+     0.9997769594192505,
+     0.9995447993278503,
+     0.9990907311439514,
+     0.9982069134712219,
+     0.9964725375175476,
+     0.9930659532546997,
+     0.9863043427467346,
+     0.9725629091262817,
+     0.9432371258735657,
+     0.8721677660942078,
+     0.5500718951225281
+    ],
+    "volumes": {
+     "inflow": 255571.7552280426,
+     "rain": 0,
+     "stored": 19603.841955661774,
+     "out": 235969.41108703613,
+     "clamped": null,
+     "balance": 1.497814655303955
+    },
+    "stopped": null,
+    "wallSeconds": 26.443800000071526,
+    "tolerance": 0.001,
+    "passed": false,
+    "wallSecondsOfCall": 26.486
+   },
+   "rung3-east": {
+    "case": "rung 3: uniform flow, 2000 x 10, flowing east",
+    "channel": {
+     "length": 2000,
+     "width": 10,
+     "slope": 0.002,
+     "unitDischarge": 1.2778,
+     "manning": 0.035,
+     "reach": [
+      100,
+      500
+     ],
+     "steadyChange": 0.000001,
+     "steadySeconds": 100,
+     "giveUpSeconds": 20000
+    },
+    "steady": false,
+    "steps": 283000,
+    "simulatedSeconds": 20000.919958431215,
+    "lastChange": 0.0000030994415283203125,
+    "normalDepth": 1.0000220087848768,
+    "relativeError": 0.000013038459290491562,
+    "reachDepth": [
+     1.0000139474868774,
+     1.000035047531128
+    ],
+    "profile": [
+     1.084527850151062,
+     1.0000324249267578,
+     1.00002920627594,
+     1.0000253915786743,
+     1.0000176429748535,
+     1.0000145435333252,
+     1.0000078678131104,
+     0.9999874830245972,
+     0.9999578595161438,
+     0.9998950958251953,
+     0.9997768998146057,
+     0.9995449781417847,
+     0.9990912079811096,
+     0.9982062578201294,
+     0.996472179889679,
+     0.9930654764175415,
+     0.9863025546073914,
+     0.9725624322891235,
+     0.9432365894317627,
+     0.8721670508384705,
+     0.5500711798667908
+    ],
+    "volumes": {
+     "inflow": 255571.7552280426,
+     "rain": 0,
+     "stored": 19603.839637041092,
+     "out": 235969.66857910156,
+     "clamped": null,
+     "balance": 1.7529881000518799
+    },
+    "stopped": null,
+    "wallSeconds": 25.971299999952315,
+    "tolerance": 0.001,
+    "passed": false,
+    "wallSecondsOfCall": 26.012
+   },
+   "rung4": {
+    "case": "rung 4: small inflow, 64 x 64",
+    "rows": [
+     {
+      "steps": 500,
+      "largest": 4.172325134277344e-7,
+      "meanWet": 6.915707726939828e-8,
+      "meanAll": 9.596856642701823e-9,
+      "wetCells": 566,
+      "stored": 1.6849154986972776e-8,
+      "storedHere": 150.38107197335557,
+      "storedThere": 150.3810745071496,
+      "volumes": {
+       "inflow": 282.6985092163086,
+       "rain": 0,
+       "stored": 150.38107197335557,
+       "out": 132.31756066530943,
+       "clamped": null,
+       "balance": 0.00012342235640971921
+      },
+      "referenceVolumes": {
+       "inflow": 282.6985092163086,
+       "rain": 0,
+       "stored": 150.38107450585903,
+       "out": 132.31752660975297,
+       "clamped": 0.00009189930357732847,
+       "balance": 0.00009189930341335639
+      }
+     },
+     {
+      "steps": 5000,
+      "largest": 0.000043879670556634665,
+      "meanWet": 2.260774589070775e-7,
+      "meanAll": 6.010708286652289e-8,
+      "wetCells": 1009,
+      "stored": 6.075440051345853e-8,
+      "storedHere": 272.66701487575483,
+      "storedThere": 272.66703144147687,
+      "volumes": {
+       "inflow": 2826.9851455688477,
+       "rain": 0,
+       "stored": 272.66701487575483,
+       "out": 2554.311017712578,
+       "clamped": null,
+       "balance": -0.0071129805146483704
+      },
+      "referenceVolumes": {
+       "inflow": 2826.9851455688477,
+       "rain": 0,
+       "stored": 272.6670313593654,
+       "out": 2554.318206108787,
+       "clamped": 0.00009189930357732847,
+       "balance": 0.00009189930460706819
+      }
+     }
+    ],
+    "tolerance": {
+     "after500": {
+      "largest": 0.001,
+      "mean": 0.00001,
+      "stored": 0.0001
+     },
+     "after5000": {
+      "largest": 0.005,
+      "stored": 0.001
+     }
+    },
+    "passed500": true,
+    "passed5000": true,
+    "passed": true,
+    "stopped": null,
+    "wallSecondsOfCall": 0.516
+   },
+   "basin": {
+    "case": "rung 2: closed basin with rain, 64 x 64",
+    "steps": 50938,
+    "largest": 0.0007390428800135851,
+    "meanWet": 0.000011236675605067264,
+    "meanAll": 0.00001295704781360818,
+    "wetCells": 3031,
+    "stored": 0.0000020763675790699314,
+    "storedHere": 205.09517351014057,
+    "storedThere": 205.0947476580559,
+    "wallSecondsOfCall": 7.486
+   },
+   "parts": {
+    "readOrder": {
+     "askedAt": 300,
+     "differenceFromAReadAtRest": 0
+    },
+    "guard": {
+     "deepest": 1.2781703472137451,
+     "largestOfDepthRead": 1.2781703472137451,
+     "difference": 0
+    },
+    "splitIntoCalls": {
+     "difference": 0
+    },
+    "reset": {
+     "difference": 0,
+     "newIdentity": true
+    },
+    "outflowOverIntervals": {
+     "steps": 4396,
+     "intervalReads": 4,
+     "volumes": {
+      "inflow": 2485.4853439331055,
+      "rain": 0,
+      "stored": 266.85253777407524,
+      "out": 2218.626965491101,
+      "clamped": null,
+      "balance": -0.005840667929078336
+     },
+     "referenceVolumes": {
+      "inflow": 2485.4853439331055,
+      "rain": 0,
+      "stored": 266.8525487127667,
+      "out": 2218.632887119643,
+      "clamped": 0.00009189930357732847,
+      "balance": 0.00009189930415232084
+     },
+     "outRelativeDifference": 0.0000026690438855865157,
+     "inflowDifference": 0,
+     "balanceShareOfInflow": -0.0000023499104282932084,
+     "secondReadingSame": true
+    },
+    "wallSecondsOfCall": 0.654
+   }
+  }
+ },
+ "browser": "Chrome/157.0.8103.38",
+ "betweenBackends": [
+  {
+   "steps": 500,
+   "largest": 4.76837158203125e-7,
+   "meanAll": 5.908045608293833e-9,
+   "stored": 1.2590055607459755e-8
+  },
+  {
+   "steps": 5000,
+   "largest": 2.980232238769531e-7,
+   "meanAll": 1.1411516176451642e-8,
+   "stored": 5.130086331819023e-8
+  }
+ ],
+ "elapsedSeconds": 172.507
+}

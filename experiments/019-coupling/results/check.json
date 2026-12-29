@@ -1,0 +1,336 @@
+{
+ "what": "experiment 019, task E: the independent calculation in Python, against the engine's tables, by the tolerance of D-068",
+ "tolerance": {
+  "largestDepthM": 0.001,
+  "arrivalSteps": 1,
+  "lengthM": 0.01,
+  "lengthShare": 0.001
+ },
+ "madeBy": {
+  "python": "3.14.6",
+  "numpy": "2.5.4",
+  "shapely": "2.2.0",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "commit": "ae42928f64cb83955933dfe553426722fe8d1acc",
+  "script": "4813b9afcbe40feea6af16c6ee7f8760b0c8974b404efb677dd22659500809bf"
+ },
+ "runs": [
+  {
+   "prefix": "gpu-webgpu-f1-base",
+   "siteId": "paiporta-pilot",
+   "scenario": null,
+   "stamp": {
+    "runId": "flood-gpu-1-0",
+    "steps": 42449,
+    "time": 3000.0673191387373
+   },
+   "grid": {
+    "westE": 721600,
+    "northN": 4367900,
+    "cellSize": 1,
+    "nx": 1000,
+    "ny": 1000
+   },
+   "factor": 1,
+   "timeStep": 0.0706746288284613,
+   "arrivalDepth": 0.1,
+   "underWaterDepth": 0.3,
+   "theRuleAgainstTheEnginesMask": {
+    "cellsThatDiffer": 1,
+    "first": [
+     547695
+    ]
+   },
+   "features": 2279,
+   "statuses": {
+    "buildings: read": 1635,
+    "buildings: read in its outline": 2,
+    "buildings: enclosed": 1,
+    "roads: read": 640,
+    "roads: under solids": 1
+   },
+   "counts": {
+    "compared": 2279,
+    "statusDiffers": 0,
+    "largestDepthOutside": 0,
+    "arrivalOutside": 0,
+    "lengthOutside": 0,
+    "cellsDiffer": 1
+   },
+   "worst": {
+    "largestDepthM": 0.0,
+    "arrivalS": 0.0,
+    "lengthM": 1.0518732551645371e-09
+   },
+   "missingFromTheEngine": [],
+   "extraInTheEngine": [],
+   "outsideTheTolerance": [],
+   "outsideCount": 0,
+   "passed": true
+  },
+  {
+   "prefix": "gpu-webgpu-f1-scenario",
+   "siteId": "paiporta-pilot",
+   "scenario": "street-barrier",
+   "stamp": {
+    "runId": "flood-gpu-2-0",
+    "steps": 42449,
+    "time": 3000.0673191387373
+   },
+   "grid": {
+    "westE": 721600,
+    "northN": 4367900,
+    "cellSize": 1,
+    "nx": 1000,
+    "ny": 1000
+   },
+   "factor": 1,
+   "timeStep": 0.0706746288284613,
+   "arrivalDepth": 0.1,
+   "underWaterDepth": 0.3,
+   "theRuleAgainstTheEnginesMask": {
+    "cellsThatDiffer": 1,
+    "first": [
+     547695
+    ]
+   },
+   "features": 2280,
+   "statuses": {
+    "buildings: read": 1635,
+    "buildings: read in its outline": 2,
+    "buildings: enclosed": 1,
+    "roads: read": 640,
+    "roads: under solids": 1,
+    "barriers: read": 1
+   },
+   "counts": {
+    "compared": 2280,
+    "statusDiffers": 0,
+    "largestDepthOutside": 0,
+    "arrivalOutside": 0,
+    "lengthOutside": 0,
+    "cellsDiffer": 1
+   },
+   "worst": {
+    "largestDepthM": 0.0,
+    "arrivalS": 0.0,
+    "lengthM": 9.963443403648853e-10
+   },
+   "missingFromTheEngine": [],
+   "extraInTheEngine": [],
+   "outsideTheTolerance": [],
+   "outsideCount": 0,
+   "passed": true
+  },
+  {
+   "prefix": "gpu-webgl2-f2-base",
+   "siteId": "paiporta-pilot",
+   "scenario": null,
+   "stamp": {
+    "runId": "flood-gpu-1-0",
+    "steps": 21225,
+    "time": 3000.137993769064
+   },
+   "grid": {
+    "westE": 721600,
+    "northN": 4367900,
+    "cellSize": 2,
+    "nx": 500,
+    "ny": 500
+   },
+   "factor": 2,
+   "timeStep": 0.1413492576569226,
+   "arrivalDepth": 0.1,
+   "underWaterDepth": 0.3,
+   "theRuleAgainstTheEnginesMask": {
+    "cellsThatDiffer": 1,
+    "first": [
+     136847
+    ]
+   },
+   "features": 2279,
+   "statuses": {
+    "buildings: read": 1635,
+    "buildings: read in its outline": 2,
+    "buildings: enclosed": 1,
+    "roads: read": 640,
+    "roads: under solids": 1
+   },
+   "counts": {
+    "compared": 2279,
+    "statusDiffers": 0,
+    "largestDepthOutside": 0,
+    "arrivalOutside": 0,
+    "lengthOutside": 0,
+    "cellsDiffer": 0
+   },
+   "worst": {
+    "largestDepthM": 0.0,
+    "arrivalS": 0.0,
+    "lengthM": 1.0115286386280786e-09
+   },
+   "missingFromTheEngine": [],
+   "extraInTheEngine": [],
+   "outsideTheTolerance": [],
+   "outsideCount": 0,
+   "passed": true
+  },
+  {
+   "prefix": "gpu-webgl2-f2-scenario",
+   "siteId": "paiporta-pilot",
+   "scenario": "street-barrier",
+   "stamp": {
+    "runId": "flood-gpu-2-0",
+    "steps": 21225,
+    "time": 3000.137993769064
+   },
+   "grid": {
+    "westE": 721600,
+    "northN": 4367900,
+    "cellSize": 2,
+    "nx": 500,
+    "ny": 500
+   },
+   "factor": 2,
+   "timeStep": 0.1413492576569226,
+   "arrivalDepth": 0.1,
+   "underWaterDepth": 0.3,
+   "theRuleAgainstTheEnginesMask": {
+    "cellsThatDiffer": 1,
+    "first": [
+     136847
+    ]
+   },
+   "features": 2280,
+   "statuses": {
+    "buildings: read": 1635,
+    "buildings: read in its outline": 2,
+    "buildings: enclosed": 1,
+    "roads: read": 640,
+    "roads: under solids": 1,
+    "barriers: read": 1
+   },
+   "counts": {
+    "compared": 2280,
+    "statusDiffers": 0,
+    "largestDepthOutside": 0,
+    "arrivalOutside": 0,
+    "lengthOutside": 0,
+    "cellsDiffer": 0
+   },
+   "worst": {
+    "largestDepthM": 0.0,
+    "arrivalS": 0.0,
+    "lengthM": 1.0115286386280786e-09
+   },
+   "missingFromTheEngine": [],
+   "extraInTheEngine": [],
+   "outsideTheTolerance": [],
+   "outsideCount": 0,
+   "passed": true
+  },
+  {
+   "prefix": "node-valkenburg-pilot-f1-madeup",
+   "siteId": "valkenburg-pilot",
+   "scenario": null,
+   "stamp": {
+    "runId": "made-up",
+    "steps": 0,
+    "time": 0
+   },
+   "grid": {
+    "westE": 185800,
+    "northN": 320000,
+    "cellSize": 0.5,
+    "nx": 2000,
+    "ny": 2000
+   },
+   "factor": 1,
+   "timeStep": 0.05,
+   "arrivalDepth": 0.1,
+   "underWaterDepth": 0.3,
+   "theRuleAgainstTheEnginesMask": {
+    "cellsThatDiffer": 0,
+    "first": []
+   },
+   "features": 2113,
+   "statuses": {
+    "buildings: read": 1484,
+    "buildings: read in its outline": 3,
+    "buildings: enclosed": 1,
+    "roads: read": 624,
+    "roads: under solids": 1
+   },
+   "counts": {
+    "compared": 2113,
+    "statusDiffers": 0,
+    "largestDepthOutside": 0,
+    "arrivalOutside": 0,
+    "lengthOutside": 0,
+    "cellsDiffer": 0
+   },
+   "worst": {
+    "largestDepthM": 0.0,
+    "arrivalS": 0.0,
+    "lengthM": 2.433182544336887e-10
+   },
+   "missingFromTheEngine": [],
+   "extraInTheEngine": [],
+   "outsideTheTolerance": [],
+   "outsideCount": 0,
+   "passed": true
+  },
+  {
+   "prefix": "node-valkenburg-pilot-f2-madeup",
+   "siteId": "valkenburg-pilot",
+   "scenario": null,
+   "stamp": {
+    "runId": "made-up",
+    "steps": 0,
+    "time": 0
+   },
+   "grid": {
+    "westE": 185800,
+    "northN": 320000,
+    "cellSize": 1,
+    "nx": 1000,
+    "ny": 1000
+   },
+   "factor": 2,
+   "timeStep": 0.05,
+   "arrivalDepth": 0.1,
+   "underWaterDepth": 0.3,
+   "theRuleAgainstTheEnginesMask": {
+    "cellsThatDiffer": 0,
+    "first": []
+   },
+   "features": 2113,
+   "statuses": {
+    "buildings: read": 1484,
+    "buildings: read in its outline": 2,
+    "buildings: enclosed": 1,
+    "buildings: no cell": 1,
+    "roads: read": 623,
+    "roads: under solids": 2
+   },
+   "counts": {
+    "compared": 2113,
+    "statusDiffers": 0,
+    "largestDepthOutside": 0,
+    "arrivalOutside": 0,
+    "lengthOutside": 0,
+    "cellsDiffer": 0
+   },
+   "worst": {
+    "largestDepthM": 0.0,
+    "arrivalS": 0.0,
+    "lengthM": 2.0406787371030077e-10
+   },
+   "missingFromTheEngine": [],
+   "extraInTheEngine": [],
+   "outsideTheTolerance": [],
+   "outsideCount": 0,
+   "passed": true
+  }
+ ]
+}

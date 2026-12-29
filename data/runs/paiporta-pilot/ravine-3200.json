@@ -1,0 +1,17 @@
+{
+  "comment": "The run step 4 reports from (D-068): experiment 017's run file experiments/017-coupling-design/runs/paiporta-pilot-bed-inflow.json, copied here so that the viewer finds it with no URL (ADR-013, the viewer of step 5). Its own comment: The flood-the-streets run of sessions 2 to 6 with its inflow stretch following the bed (experiment 017, task A.3; open question 25). The inflow takes the unbroken run of cells of the package's north row that contains the row's lowest cell and whose bed lies no more than 3.0 m above it: columns 467 to 529, given here as E from the west edge of the first cell to the east edge of the last. Everything else is the run file of sessions 2 to 6, experiments/009-flood-module/runs/paiporta-pilot.json, which stays as it is: the lines of D-044 are tied to it.",
+  "title": "The ravine overflows: 3,200 m³/s entering from the north edge",
+  "siteId": "paiporta-pilot",
+  "inflow": {
+    "edge": "north",
+    "from": 722067.0,
+    "to": 722130.0,
+    "discharge": 3200,
+    "rampSeconds": 120
+  },
+  "outflow": "all",
+  "depthCap": 10,
+  "stabiliserDepth": 10,
+  "manning": 0.035,
+  "fullExtentSimulatedSeconds": 3000
+}

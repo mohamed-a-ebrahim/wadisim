@@ -1,0 +1,523 @@
+{
+ "folders": [
+  "modules/giro3d",
+  "apps/viewer-giro3d"
+ ],
+ "files": [
+  "modules/giro3d/gpu.ts",
+  "modules/giro3d/index.ts",
+  "modules/giro3d/one-three.test.ts",
+  "modules/giro3d/pins.ts",
+  "modules/giro3d/scene.ts",
+  "modules/giro3d/site.test.ts",
+  "modules/giro3d/site.ts",
+  "apps/viewer-giro3d/index.html",
+  "apps/viewer-giro3d/src/coupling.ts",
+  "apps/viewer-giro3d/src/flood.ts",
+  "apps/viewer-giro3d/src/main.ts",
+  "apps/viewer-giro3d/src/pace.ts",
+  "apps/viewer-giro3d/vite.config.ts"
+ ],
+ "sites": {
+  "valkenburg-pilot": {
+   "site id": {
+    "terms": [
+     "valkenburg-pilot",
+     "valkenburg"
+    ],
+    "inCode": [],
+    "inTests": 0
+   },
+   "layer names": {
+    "terms": [
+     "buildings",
+     "building_parts",
+     "roads"
+    ],
+    "inCode": [],
+    "inTests": 0
+   },
+   "column and relation names": {
+    "terms": [
+     "area",
+     "building",
+     "closedRing",
+     "constructionYear",
+     "crossesBoxEdge",
+     "cut",
+     "hBase",
+     "hGround",
+     "hRoof70p",
+     "hRoofMax",
+     "hRoofMin",
+     "hTop",
+     "highway",
+     "name",
+     "pointCloudSource",
+     "pointCloudYear",
+     "status"
+    ],
+    "inCode": [
+     {
+      "term": "name",
+      "where": "apps/viewer-giro3d/src/flood.ts:203",
+      "line": "readonly shownRun: FloodRun['name'];"
+     },
+     {
+      "term": "name",
+      "where": "apps/viewer-giro3d/src/flood.ts:229",
+      "line": "readonly shownRun: FloodRun['name'];"
+     },
+     {
+      "term": "name",
+      "where": "apps/viewer-giro3d/src/flood.ts:243",
+      "line": "const runOn = (name: FloodRun['name'], view: StoreView, barriers: readonly BarrierDeclaration[]): FloodRun => {"
+     },
+     {
+      "term": "name",
+      "where": "apps/viewer-giro3d/src/flood.ts:272",
+      "line": "const show = (name: FloodRun['name']): void => {"
+     },
+     {
+      "term": "status",
+      "where": "apps/viewer-giro3d/index.html:284",
+      "line": "<div id=\"status\" class=\"box\">"
+     }
+    ],
+    "inTests": 1
+   },
+   "mask class labels": {
+    "terms": [
+     "measured",
+     "filled, cell centre under a building part footprint",
+     "filled, elsewhere"
+    ],
+    "inCode": [
+     {
+      "term": "measured",
+      "where": "apps/viewer-giro3d/src/pace.ts:73",
+      "line": "* simulated seconds, `measured` the simulated seconds a second over about the"
+     }
+    ],
+    "inTests": 0
+   },
+   "source field names and identities": {
+    "terms": [
+     "identificatie",
+     "osmWayId",
+     "partId",
+     "idField",
+     "NL.IMBAG",
+     "b3_h",
+     "oorspronkelijkbouwjaar",
+     "maaiveld",
+     "3DBAG",
+     "AHN",
+     "OpenStreetMap",
+     "OSM",
+     "buildingIndex"
+    ],
+    "inCode": [],
+    "inTests": 0
+   },
+   "CRS and datum codes": {
+    "terms": [
+     "28992",
+     "5709",
+     "EPSG",
+     "NAP"
+    ],
+    "inCode": [],
+    "inTests": 0
+   },
+   "coordinates and box": {
+    "terms": [
+     "185800",
+     "186800",
+     "319000",
+     "320000",
+     "186300",
+     "319500"
+    ],
+    "inCode": [],
+    "inTests": 0
+   },
+   "feature counts and grid": {
+    "terms": [
+     "1488",
+     "1492",
+     "625",
+     "2000",
+     "4000000"
+    ],
+    "inCode": [],
+    "inTests": 0
+   },
+   "mask and terrain constants": {
+    "terms": [
+     "MASK_MEASURED",
+     "MASK_FILLED",
+     "filled under",
+     "filled elsewhere",
+     "DEFAULT_TERRAIN_FACTOR",
+     "TERRAIN_FACTOR"
+    ],
+    "inCode": [],
+    "inTests": 0
+   }
+  },
+  "paiporta-pilot": {
+   "site id": {
+    "terms": [
+     "paiporta-pilot",
+     "paiporta"
+    ],
+    "inCode": [
+     {
+      "term": "paiporta-pilot",
+      "where": "apps/viewer-giro3d/src/main.ts:45",
+      "line": "const DEFAULT_SITE = 'paiporta-pilot';"
+     },
+     {
+      "term": "paiporta",
+      "where": "apps/viewer-giro3d/src/main.ts:45",
+      "line": "const DEFAULT_SITE = 'paiporta-pilot';"
+     }
+    ],
+    "inTests": 0
+   },
+   "layer names": {
+    "terms": [
+     "buildings",
+     "building_parts",
+     "parcels",
+     "roads"
+    ],
+    "inCode": [],
+    "inTests": 0
+   },
+   "column and relation names": {
+    "terms": [
+     "area",
+     "building",
+     "buildingUnits",
+     "closedRing",
+     "condition",
+     "constructionYear",
+     "crossesBoxEdge",
+     "currentUse",
+     "cut",
+     "dwellings",
+     "floorsAboveGround",
+     "floorsBelowGround",
+     "grossFloorArea",
+     "hBase",
+     "hBaseAssumed",
+     "hGround",
+     "hGroundFromCells",
+     "hGroundFromInteriorPoint",
+     "hTop",
+     "hTopAssumed",
+     "heightBelowGround",
+     "highway",
+     "name",
+     "parcel",
+     "pieces",
+     "polygons"
+    ],
+    "inCode": [
+     {
+      "term": "name",
+      "where": "apps/viewer-giro3d/src/flood.ts:203",
+      "line": "readonly shownRun: FloodRun['name'];"
+     },
+     {
+      "term": "name",
+      "where": "apps/viewer-giro3d/src/flood.ts:229",
+      "line": "readonly shownRun: FloodRun['name'];"
+     },
+     {
+      "term": "name",
+      "where": "apps/viewer-giro3d/src/flood.ts:243",
+      "line": "const runOn = (name: FloodRun['name'], view: StoreView, barriers: readonly BarrierDeclaration[]): FloodRun => {"
+     },
+     {
+      "term": "name",
+      "where": "apps/viewer-giro3d/src/flood.ts:272",
+      "line": "const show = (name: FloodRun['name']): void => {"
+     }
+    ],
+    "inTests": 1
+   },
+   "mask class labels": {
+    "terms": [
+     "as published",
+     "as published, cell centre under a building part footprint: interpolated by the publisher (reasoned, not known)"
+    ],
+    "inCode": [],
+    "inTests": 0
+   },
+   "source field names and identities": {
+    "terms": [
+     "localId",
+     "inspireId",
+     "numberOfFloorsAboveGround",
+     "numberOfFloorsBelowGround",
+     "conditionOfConstruction",
+     "currentUse",
+     "areaValue",
+     "nationalCadastralReference",
+     "_part",
+     "Catastro",
+     "Cadastre",
+     "cadastral",
+     "INSPIRE",
+     "ICV",
+     "storeyHeight",
+     "floors"
+    ],
+    "inCode": [],
+    "inTests": 0
+   },
+   "CRS and datum codes": {
+    "terms": [
+     "25830",
+     "UTM",
+     "ETRS89",
+     "EGM08"
+    ],
+    "inCode": [],
+    "inTests": 0
+   },
+   "coordinates and box": {
+    "terms": [
+     "721600",
+     "722600",
+     "4366900",
+     "4367900",
+     "722100",
+     "4367400"
+    ],
+    "inCode": [],
+    "inTests": 0
+   },
+   "feature counts and grid": {
+    "terms": [
+     "1638",
+     "7137",
+     "1745",
+     "641",
+     "1000",
+     "1000000"
+    ],
+    "inCode": [
+     {
+      "term": "1000",
+      "where": "apps/viewer-giro3d/src/coupling.ts:44",
+      "line": "const READ_EVERY_MS = 1000;"
+     },
+     {
+      "term": "1000",
+      "where": "apps/viewer-giro3d/src/flood.ts:154",
+      "line": "rain: rainText === null ? null : constantTable(numberOf(rainText, 'rain') / 1000 / 3600),"
+     },
+     {
+      "term": "1000",
+      "where": "apps/viewer-giro3d/src/flood.ts:290",
+      "line": "const frameSeconds = previousMs === null ? 0 : (now - previousMs) / 1000;"
+     },
+     {
+      "term": "1000",
+      "where": "apps/viewer-giro3d/src/flood.ts:303",
+      "line": "while (recent.length > 2 && now - (recent[0] as { ms: number }).ms > 1000) recent.shift();"
+     },
+     {
+      "term": "1000",
+      "where": "apps/viewer-giro3d/src/flood.ts:310",
+      "line": "return (last.time - first.time) / ((last.ms - first.ms) / 1000);"
+     },
+     {
+      "term": "1000",
+      "where": "apps/viewer-giro3d/src/main.ts:815",
+      "line": "await new Promise((done) => window.setTimeout(done, (skip + seconds) * 1000));"
+     },
+     {
+      "term": "1000",
+      "where": "apps/viewer-giro3d/src/main.ts:820",
+      "line": "const from = (frameTimes[0] ?? 0) + skip * 1000;"
+     }
+    ],
+    "inTests": 0
+   },
+   "mask and terrain constants": {
+    "terms": [
+     "MASK_AS_PUBLISHED",
+     "MASK_UNDER_PART",
+     "as published",
+     "interpolated by the publisher"
+    ],
+    "inCode": [],
+    "inTests": 0
+   }
+  },
+  "paiporta-domain": {
+   "site id": {
+    "terms": [
+     "paiporta-domain",
+     "paiporta"
+    ],
+    "inCode": [
+     {
+      "term": "paiporta",
+      "where": "apps/viewer-giro3d/src/main.ts:45",
+      "line": "const DEFAULT_SITE = 'paiporta-pilot';"
+     }
+    ],
+    "inTests": 0
+   },
+   "layer names": {
+    "terms": [
+     "buildings",
+     "building_parts",
+     "parcels",
+     "roads"
+    ],
+    "inCode": [],
+    "inTests": 0
+   },
+   "column and relation names": {
+    "terms": [
+     "area",
+     "building",
+     "buildingUnits",
+     "closedRing",
+     "condition",
+     "constructionYear",
+     "crossesBoxEdge",
+     "currentUse",
+     "cut",
+     "dwellings",
+     "floorsAboveGround",
+     "floorsBelowGround",
+     "grossFloorArea",
+     "hBase",
+     "hBaseAssumed",
+     "hGround",
+     "hGroundFromCells",
+     "hGroundFromInteriorPoint",
+     "hTop",
+     "hTopAssumed",
+     "heightBelowGround",
+     "highway",
+     "name",
+     "parcel",
+     "pieces",
+     "polygons"
+    ],
+    "inCode": [
+     {
+      "term": "name",
+      "where": "apps/viewer-giro3d/src/flood.ts:203",
+      "line": "readonly shownRun: FloodRun['name'];"
+     },
+     {
+      "term": "name",
+      "where": "apps/viewer-giro3d/src/flood.ts:229",
+      "line": "readonly shownRun: FloodRun['name'];"
+     },
+     {
+      "term": "name",
+      "where": "apps/viewer-giro3d/src/flood.ts:243",
+      "line": "const runOn = (name: FloodRun['name'], view: StoreView, barriers: readonly BarrierDeclaration[]): FloodRun => {"
+     },
+     {
+      "term": "name",
+      "where": "apps/viewer-giro3d/src/flood.ts:272",
+      "line": "const show = (name: FloodRun['name']): void => {"
+     }
+    ],
+    "inTests": 1
+   },
+   "mask class labels": {
+    "terms": [
+     "as published",
+     "as published, cell centre under a building part footprint: interpolated by the publisher (reasoned, not known)"
+    ],
+    "inCode": [],
+    "inTests": 0
+   },
+   "source field names and identities": {
+    "terms": [
+     "localId",
+     "inspireId",
+     "numberOfFloorsAboveGround",
+     "numberOfFloorsBelowGround",
+     "conditionOfConstruction",
+     "currentUse",
+     "areaValue",
+     "nationalCadastralReference",
+     "_part",
+     "Catastro",
+     "Cadastre",
+     "cadastral",
+     "INSPIRE",
+     "ICV",
+     "storeyHeight",
+     "floors"
+    ],
+    "inCode": [],
+    "inTests": 0
+   },
+   "CRS and datum codes": {
+    "terms": [
+     "25830",
+     "UTM",
+     "ETRS89",
+     "EGM08"
+    ],
+    "inCode": [],
+    "inTests": 0
+   },
+   "coordinates and box": {
+    "terms": [
+     "717000",
+     "723000",
+     "4365500",
+     "4369500",
+     "720000",
+     "4367500",
+     "4368547",
+     "4368577"
+    ],
+    "inCode": [],
+    "inTests": 0
+   },
+   "feature counts and grid": {
+    "terms": [
+     "8972",
+     "36231",
+     "36029",
+     "5816",
+     "14788",
+     "6000",
+     "4000",
+     "1200",
+     "960000",
+     "10750"
+    ],
+    "inCode": [],
+    "inTests": 0
+   },
+   "mask and terrain constants": {
+    "terms": [
+     "MASK_AS_PUBLISHED",
+     "MASK_UNDER_PART",
+     "as published",
+     "interpolated by the publisher"
+    ],
+    "inCode": [],
+    "inTests": 0
+   }
+  }
+ }
+}

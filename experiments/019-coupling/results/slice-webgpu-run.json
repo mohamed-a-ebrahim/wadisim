@@ -1,0 +1,448 @@
+{
+ "what": "experiment 019: block \"slice\" on webgpu, hidden page; times indicative",
+ "startedAt": "2026-11-22T08:02:03.844Z",
+ "madeBy": {
+  "recordedAt": "2026-11-22T08:02:03.845Z",
+  "node": "24.18.0",
+  "nodePath": "/opt/homebrew/Cellar/node@24/24.18.0/bin/node",
+  "nodePinned": "24.18.0",
+  "v8": "13.6.233.17-node.50",
+  "platform": "darwin arm64",
+  "osRelease": "27.2.0",
+  "cpu": "Apple M4",
+  "commit": "ae42928f64cb83955933dfe553426722fe8d1acc",
+  "treeClean": false,
+  "changed": [
+   "?? experiments/019-coupling/results/node-link.json"
+  ],
+  "changedCount": 1,
+  "options": {
+   "backend": "webgpu",
+   "factor": "",
+   "limit": "10",
+   "name": "run",
+   "results": "experiments/019-coupling/results",
+   "keep": ".scratch/019",
+   "block": "slice"
+  },
+  "browser": "Chrome/157.0.8103.38"
+ },
+ "options": {
+  "backend": "webgpu",
+  "factor": "",
+  "limit": "10",
+  "name": "run",
+  "results": "experiments/019-coupling/results",
+  "keep": ".scratch/019",
+  "block": "slice"
+ },
+ "run": {
+  "comment": "The flood-the-streets run of sessions 2 to 6 with its inflow stretch following the bed (experiment 017, task A.3; open question 25). The inflow takes the unbroken run of cells of the package's north row that contains the row's lowest cell and whose bed lies no more than 3.0 m above it: columns 467 to 529, given here as E from the west edge of the first cell to the east edge of the last. Everything else is the run file of sessions 2 to 6, experiments/009-flood-module/runs/paiporta-pilot.json, which stays as it is: the lines of D-044 are tied to it.",
+  "siteId": "paiporta-pilot",
+  "inflow": {
+   "edge": "north",
+   "from": 722067,
+   "to": 722130,
+   "discharge": 3200,
+   "rampSeconds": 120
+  },
+  "outflow": "all",
+  "depthCap": 10,
+  "stabiliserDepth": 10,
+  "manning": 0.035,
+  "fullExtentSimulatedSeconds": 3000
+ },
+ "runFile": "experiments/017-coupling-design/runs/paiporta-pilot-bed-inflow.json",
+ "scenarioFile": "street-barrier.json",
+ "factor": 1,
+ "arrivalDepth": 0.1,
+ "underWaterDepth": 0.3,
+ "stoppedAtLimit": false,
+ "browser": "Chrome/157.0.8103.38",
+ "loadSeconds": 0.867,
+ "pageHidden": "hidden",
+ "described": {
+  "backend": "webgpu",
+  "factor": 1,
+  "runs": [
+   {
+    "name": "base",
+    "scenario": null,
+    "version": 0,
+    "runId": "flood-gpu-1-0",
+    "identity": "60d15be58c2d4fad929fe4d88a2d422a8913312ebc9c5f926ea8905cc811f813",
+    "description": {
+     "solver": "gpu-webgpu",
+     "package": {
+      "siteId": "paiporta-pilot",
+      "inputsSha256": "146170dd0b688acc45c66b4b6f3d5525ae906f7a5d5bb295bf6d89324d846156"
+     },
+     "inputsSha256": "22743092214fa441e62eb605fb684323d81fe62ad31c8515cbbd1beb17aa4a40",
+     "scenario": null,
+     "grid": {
+      "westE": 721600,
+      "northN": 4367900,
+      "cellSize": 1,
+      "nx": 1000,
+      "ny": 1000
+     },
+     "stabiliserDepth": 10,
+     "depthCap": 10,
+     "arrivalDepth": 0.1
+    },
+    "linkMs": 79.8999999994412,
+    "linkLayers": [
+     {
+      "layer": "buildings",
+      "kind": "solids",
+      "features": 1638,
+      "entries": 56673
+     },
+     {
+      "layer": "roads",
+      "kind": "lines",
+      "features": 641,
+      "entries": 52189
+     }
+    ],
+    "raisedCells": 0,
+    "memoryBytes": 60302740,
+    "timeStep": 0.0706746288284613
+   },
+   {
+    "name": "scenario",
+    "scenario": "street-barrier",
+    "version": 1,
+    "runId": "flood-gpu-2-0",
+    "identity": "02ce0e4470c12fe35c696f92d035b2a2cc1e0073cd2c88d6c1089e3dd4c64ad8",
+    "description": {
+     "solver": "gpu-webgpu",
+     "package": {
+      "siteId": "paiporta-pilot",
+      "inputsSha256": "146170dd0b688acc45c66b4b6f3d5525ae906f7a5d5bb295bf6d89324d846156"
+     },
+     "inputsSha256": "22743092214fa441e62eb605fb684323d81fe62ad31c8515cbbd1beb17aa4a40",
+     "scenario": {
+      "id": "street-barrier",
+      "version": 1
+     },
+     "grid": {
+      "westE": 721600,
+      "northN": 4367900,
+      "cellSize": 1,
+      "nx": 1000,
+      "ny": 1000
+     },
+     "stabiliserDepth": 10,
+     "depthCap": 10,
+     "arrivalDepth": 0.1
+    },
+    "linkMs": 76,
+    "linkLayers": [
+     {
+      "layer": "buildings",
+      "kind": "solids",
+      "features": 1638,
+      "entries": 56673
+     },
+     {
+      "layer": "roads",
+      "kind": "lines",
+      "features": 641,
+      "entries": 52189
+     },
+     {
+      "layer": "barriers",
+      "kind": "lines",
+      "features": 1,
+      "entries": 17
+     }
+    ],
+    "raisedCells": 17,
+    "memoryBytes": 60302740,
+    "timeStep": 0.0706746288284613
+   }
+  ],
+  "walls": [
+   {
+    "walls": 1,
+    "skipped": 0,
+    "triangles": 4
+   }
+  ]
+ },
+ "ranTo": {
+  "time": 3000.0673191387373,
+  "steps": 42449,
+  "wallSeconds": 36.84440000000037,
+  "stopped": [
+   null,
+   null
+  ]
+ },
+ "read": {
+  "readMs": 221.59999999962747,
+  "runs": [
+   {
+    "name": "base",
+    "stamp": {
+     "runId": "flood-gpu-1-0",
+     "steps": 42449,
+     "time": 3000.0673191387373
+    },
+    "features": 2279,
+    "statuses": {
+     "buildings: read": 1635,
+     "buildings: read in its outline": 2,
+     "buildings: enclosed": 1,
+     "roads: read": 640,
+     "roads: under solids": 1
+    },
+    "stale": []
+   },
+   {
+    "name": "scenario",
+    "stamp": {
+     "runId": "flood-gpu-2-0",
+     "steps": 42449,
+     "time": 3000.0673191387373
+    },
+    "features": 2280,
+    "statuses": {
+     "buildings: read": 1635,
+     "buildings: read in its outline": 2,
+     "buildings: enclosed": 1,
+     "roads: read": 640,
+     "roads: under solids": 1,
+     "barriers: read": 1
+    },
+    "stale": []
+   }
+  ]
+ },
+ "comparison": {
+  "noiseM": 0.05,
+  "inBoth": 2279,
+  "overNoise": 671,
+  "overNoiseByLayer": {
+   "buildings": 524,
+   "roads": 147
+  },
+  "reached": {
+   "buildings: neither": 695,
+   "buildings: both": 719,
+   "buildings: b only": 7,
+   "buildings: a only": 217,
+   "roads: both": 224,
+   "roads: neither": 341,
+   "roads: a only": 74,
+   "roads: b only": 2
+  },
+  "onlyA": [],
+  "onlyB": [
+   {
+    "layer": "barriers",
+    "id": "barrier-1",
+    "status": "read",
+    "largestDepth": 0.06029100343585014,
+    "arrival": null,
+    "cells": 17,
+    "cellsReached": 0,
+    "length": {
+     "read": 16.499999999999996,
+     "underSolids": 1.5,
+     "outside": 0,
+     "underWater": 0
+    }
+   }
+  ],
+  "largestChanges": [
+   {
+    "layer": "buildings",
+    "id": "2376237YJ2627N",
+    "a": 1.1442716121673584,
+    "b": 0.02422667294740677,
+    "change": -1.1200449392199516,
+    "arrivalChange": null,
+    "reached": "a only"
+   },
+   {
+    "layer": "buildings",
+    "id": "2277918YJ2627N",
+    "a": 1.1767280101776123,
+    "b": 0.15066291391849518,
+    "change": -1.0260650962591171,
+    "arrivalChange": 307.4346466064453,
+    "reached": "both"
+   },
+   {
+    "layer": "buildings",
+    "id": "2376236YJ2627N",
+    "a": 1.1023306846618652,
+    "b": 0.0769401267170906,
+    "change": -1.0253905579447746,
+    "arrivalChange": null,
+    "reached": "a only"
+   },
+   {
+    "layer": "buildings",
+    "id": "2376234YJ2627N",
+    "a": 1.0863077640533447,
+    "b": 0.08944181352853775,
+    "change": -0.996865950524807,
+    "arrivalChange": null,
+    "reached": "a only"
+   },
+   {
+    "layer": "buildings",
+    "id": "2271602YJ2627S",
+    "a": 0.9542618989944458,
+    "b": 0,
+    "change": -0.9542618989944458,
+    "arrivalChange": null,
+    "reached": "a only"
+   },
+   {
+    "layer": "buildings",
+    "id": "2276113YJ2627N",
+    "a": 0.9989647269248962,
+    "b": 0.10699139535427094,
+    "change": -0.8919733315706253,
+    "arrivalChange": 282.76918029785156,
+    "reached": "both"
+   },
+   {
+    "layer": "buildings",
+    "id": "2271605YJ2627S",
+    "a": 0.8361049890518188,
+    "b": 0,
+    "change": -0.8361049890518188,
+    "arrivalChange": null,
+    "reached": "a only"
+   },
+   {
+    "layer": "buildings",
+    "id": "2171636YJ2627S",
+    "a": 0.779727041721344,
+    "b": 0,
+    "change": -0.779727041721344,
+    "arrivalChange": null,
+    "reached": "a only"
+   },
+   {
+    "layer": "buildings",
+    "id": "2276305YJ2627N",
+    "a": 0.883280336856842,
+    "b": 0.1065889298915863,
+    "change": -0.7766914069652557,
+    "arrivalChange": 540.9436340332031,
+    "reached": "both"
+   },
+   {
+    "layer": "buildings",
+    "id": "2472201YJ2627S",
+    "a": 0.9407488107681274,
+    "b": 0.17832118272781372,
+    "change": -0.7624276280403137,
+    "arrivalChange": 891.631103515625,
+    "reached": "both"
+   },
+   {
+    "layer": "buildings",
+    "id": "2471301YJ2627S",
+    "a": 0.7520648837089539,
+    "b": 0,
+    "change": -0.7520648837089539,
+    "arrivalChange": null,
+    "reached": "a only"
+   },
+   {
+    "layer": "buildings",
+    "id": "2276304YJ2627N",
+    "a": 0.8458360433578491,
+    "b": 0.11441472172737122,
+    "change": -0.7314213216304779,
+    "arrivalChange": 493.9449768066406,
+    "reached": "both"
+   }
+  ]
+ },
+ "kept": [
+  {
+   "prefix": "gpu-webgpu-f1-base",
+   "stamp": {
+    "runId": "flood-gpu-1-0",
+    "steps": 42449,
+    "time": 3000.0673191387373
+   },
+   "features": 2279
+  },
+  {
+   "prefix": "gpu-webgpu-f1-scenario",
+   "stamp": {
+    "runId": "flood-gpu-2-0",
+    "steps": 42449,
+    "time": 3000.0673191387373
+   },
+   "features": 2280
+  }
+ ],
+ "clicks": {
+  "building": {
+   "id": "2376237YJ2627N",
+   "picked": {
+    "layer": "buildings",
+    "id": "2376237YJ2627N"
+   },
+   "missing": [],
+   "panel": "2376237YJ2627N\nlayer\tbuildings\nhGround\t23.272 m, on the terrain's own heights; the vertical datum is unknown\nhGroundFromCells\tyes\nhGroundFromInteriorPoint\tno\ncondition\tfunctional\nconstructionYear\t1971 year\ncurrentUse\t1_residential\ndwellings\t3\nbuildingUnits\t8\ngrossFloorArea\t614 m2\npolygons\t1\ncrossesBoxEdge\tno\nparcel\t2376237YJ2627N\nsolids\t3\nthe flood\t\nbase run\tat 3000.1 s simulated\nstatus\tread\nlargest depth\t1.144 m\narrival\t170.3 s (2 min 50 s) at 0.1 m\ncells reached\t11 of 14\nscenario street-barrier\tat 3000.1 s simulated\nstatus\tread\nlargest depth\t0.024 m\narrival\tnot reached at 0.1 m\ncells reached\t0 of 14\nchange, scenario less base\t\nlargest depth\t-1.120 m\narrival\treached: a only\nrun identity\t60d15be58c2d, 02ce0e4470c1\npicked E\t722184.971\npicked N\t4367522.806\npicked H\t41.272 (vertical datum unknown)\nframe\tEPSG:25830, vertical datum unknown"
+  },
+  "barrier": {
+   "picked": {
+    "layer": "barriers",
+    "id": "barrier-1"
+   },
+   "missing": [],
+   "panel": "barrier-1\nlayer\tbarriers\nheightAboveGround\t1.5 m\nthe flood\t\nbase run\tat 3000.1 s simulated\nstatus\tnot in this run\nscenario street-barrier\tat 3000.1 s simulated\nstatus\tread\nlargest depth\t0.060 m\narrival\tnot reached at 0.1 m\ncells reached\t0 of 17\nlength read\t16.5 m; 1.5 m under solids, 0.0 m outside\nunder 0.3 m of water\t0.0 m\nrun identity\t60d15be58c2d, 02ce0e4470c1\npicked E\t722179.500\npicked N\t4367533.500\npicked H\t23.917 (vertical datum unknown)\nframe\tEPSG:25830, vertical datum unknown"
+  },
+  "roadFromList": {
+   "list": [
+    "lines under 0.3 m of water or more",
+    "1330137343\t744 of 744 m, 8.52 m deepest",
+    "44172059\t255 of 310 m, 0.61 m deepest",
+    "44178290\t201 of 201 m, 1.66 m deepest",
+    "44157851\t184 of 184 m, 1.88 m deepest",
+    "44178293\t160 of 160 m, 1.42 m deepest"
+   ],
+   "id": "1330137343",
+   "missing": [],
+   "panel": "1330137343\nlayer\troads\nhighway\ttrack\nname\tmissing\ncut\tyes\nclosedRing\tno\narea\tmissing\nthe flood\t\nbase run\tat 3000.1 s simulated\nstatus\tread\nlargest depth\t8.522 m\narrival\t26.1 s (0 min 26 s) at 0.1 m\ncells reached\t979 of 979\nlength read\t744.2 m; 0.0 m under solids, 0.0 m outside\nunder 0.3 m of water\t744.2 m\nscenario street-barrier\tat 3000.1 s simulated\nstatus\tread\nlargest depth\t8.522 m\narrival\t26.1 s (0 min 26 s) at 0.1 m\ncells reached\t979 of 979\nlength read\t744.2 m; 0.0 m under solids, 0.0 m outside\nunder 0.3 m of water\t744.2 m\nchange, scenario less base\t\nlargest depth\t+0.000 m (under 5 cm: not read as the scenario's effect)\narrival\t+0.0 s\nlength under water\t+0.0 m\nrun identity\t60d15be58c2d, 02ce0e4470c1"
+  },
+  "roadAtCell": {
+   "tries": [
+    {
+     "e": 722597.2295,
+     "n": 4367357.021,
+     "picked": null,
+     "found": true
+    }
+   ],
+   "panel": "terrain\nmask class\t0 (as published)\npicked E\t722597.230\npicked N\t4367357.021\npicked H\t18.383 (vertical datum unknown)\nframe\tEPSG:25830, vertical datum unknown\n\t\nroads read here\t1330137343\nthe flood\t\nbase run\tat 3000.1 s simulated\nstatus\tread\nlargest depth\t8.522 m\narrival\t26.1 s (0 min 26 s) at 0.1 m\ncells reached\t979 of 979\nlength read\t744.2 m; 0.0 m under solids, 0.0 m outside\nunder 0.3 m of water\t744.2 m\nscenario street-barrier\tat 3000.1 s simulated\nstatus\tread\nlargest depth\t8.522 m\narrival\t26.1 s (0 min 26 s) at 0.1 m\ncells reached\t979 of 979\nlength read\t744.2 m; 0.0 m under solids, 0.0 m outside\nunder 0.3 m of water\t744.2 m\nchange, scenario less base\t\nlargest depth\t+0.000 m (under 5 cm: not read as the scenario's effect)\narrival\t+0.0 s\nlength under water\t+0.0 m\nrun identity\t60d15be58c2d, 02ce0e4470c1"
+  },
+  "staleAfterReset": {
+   "stale": true,
+   "lines": [
+    "base run\tat 3000.1 s simulated; STALE: its run flood-gpu-1-0 is not the current run flood-gpu-1-1",
+    "scenario street-barrier\tat 3000.1 s simulated; STALE: its run flood-gpu-2-0 is not the current run flood-gpu-2-1"
+   ]
+  }
+ },
+ "sliceWorks": {
+  "building": true,
+  "barrier": true,
+  "roadFromList": true,
+  "roadAtCell": true,
+  "staleAfterReset": true
+ },
+ "elapsedSeconds": 40.409
+}

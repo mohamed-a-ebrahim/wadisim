@@ -1,0 +1,2090 @@
+{
+ "what": "experiment 025: block \"check\", hidden page; times indicative",
+ "startedAt": "2026-11-25T08:49:13.764Z",
+ "madeBy": {
+  "recordedAt": "2026-11-25T08:49:13.765Z",
+  "node": "24.18.0",
+  "nodePath": "/opt/homebrew/Cellar/node@24/24.18.0/bin/node",
+  "nodePinned": "24.18.0",
+  "v8": "13.6.233.17-node.50",
+  "platform": "darwin arm64",
+  "osRelease": "27.2.0",
+  "cpu": "Apple M4",
+  "commit": "be194cd36af643e75e4c5d0781d56c3bce81ce94",
+  "treeClean": false,
+  "changed": [
+   " M <a file not published>",
+   " M data/LICENSES.md",
+   "?? experiments/025-extent/",
+   "?? tools/sites/paiporta-domain/"
+  ],
+  "changedCount": 4,
+  "options": {
+   "limit": "10",
+   "name": "cap16-1",
+   "factor": "5",
+   "run": "cap16",
+   "water": "lab",
+   "terrain": "raw",
+   "level": "0",
+   "steps": "25",
+   "until": "3000",
+   "results": "experiments/025-extent/results",
+   "shots-folder": ".scratch/qa/025",
+   "block": "check"
+  }
+ },
+ "options": {
+  "limit": "10",
+  "name": "cap16-1",
+  "factor": "5",
+  "run": "cap16",
+  "water": "lab",
+  "terrain": "raw",
+  "level": "0",
+  "steps": "25",
+  "until": "3000",
+  "results": "experiments/025-extent/results",
+  "shots-folder": ".scratch/qa/025",
+  "block": "check"
+ },
+ "loadAtStart": {
+  "loadAverage1m5m15m": [
+   2.7138671875,
+   3.3525390625,
+   6.912109375
+  ],
+  "logicalCpus": 10,
+  "at": "2026-11-25T08:49:13.789Z"
+ },
+ "stoppedAtLimit": false,
+ "console": [
+  "warn: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.",
+  "warn: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.",
+  "warn: Invalid near plane distance: -2854.41649173853",
+  "warn: Invalid near plane distance: -2854.41649173853",
+  "warn: Invalid near plane distance: -2854.41649173853",
+  "warn: Invalid near plane distance: -2854.41649173853",
+  "warn: Invalid near plane distance: -2854.41649173853",
+  "warn: Invalid near plane distance: -2854.41649173853",
+  "warn: Invalid near plane distance: -2854.41649173853",
+  "warn: Invalid near plane distance: -2854.41649173853",
+  "warn: Invalid near plane distance: -2963.438029987747",
+  "warn: Invalid near plane distance: -2963.438029987747",
+  "warn: Invalid near plane distance: -2963.438029987747",
+  "warn: Invalid near plane distance: -2963.438029987747",
+  "warn: Invalid near plane distance: -2963.438029987747",
+  "warn: Invalid near plane distance: -2963.438029987747",
+  "warn: Invalid near plane distance: -2963.438029987747",
+  "warn: Invalid near plane distance: -2963.438029987747",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288",
+  "warn: Invalid near plane distance: -3627.707475424288"
+ ],
+ "browser": {
+  "version": "Chrome/157.0.8103.38",
+  "launchedAs": "open",
+  "flags": [
+   "--user-data-dir=<repo>/.scratch/browser-profile-9335",
+   "--remote-debugging-port=9335",
+   "--no-first-run",
+   "--no-default-browser-check",
+   "--window-size=1400,1000",
+   "--use-mock-keychain",
+   "--disable-background-timer-throttling",
+   "--disable-renderer-backgrounding"
+  ]
+ },
+ "readySeconds": 3.014,
+ "mapIdleAfterReadySeconds": 2.676,
+ "loadSeconds": 5.691,
+ "page": {
+  "status": "ready: paiporta-domain in EPSG:25830; 36029 parts, 5816 roads; flood 1200 x 800 cells of 5 m on WebGL 2; three r187; water lab",
+  "three": "187",
+  "site": {
+   "id": "paiporta-domain",
+   "crs": "EPSG:25830",
+   "parts": 36029,
+   "roads": 5816,
+   "heights": {
+    "minTerrain": 10.765201568603516,
+    "maxTop": 119.946
+   },
+   "terrainUrl": "/raw/icv/030201_MDT_2015PVAL0100_hoja_0722_window_717000_4365500_723000_4369500.tif",
+   "level": 0,
+   "packageCells": 24000000
+  },
+  "flood": {
+   "factor": 5,
+   "way": "lab",
+   "grid": {
+    "westE": 717000,
+    "northN": 4369500,
+    "cellSize": 5,
+    "nx": 1200,
+    "ny": 800
+   },
+   "cells": 960000,
+   "blockedCells": 108919,
+   "blockedSha256": "1b2e5535975738b76483d578f35bfb2c8fa7eb09c770f1a8332d8d1bf17368bb",
+   "inputsSha256": "77bf2049ecb8c04cadcc865c3f2668f97f0e40de574ace178b31e0905780c2f4",
+   "packageInputsSha256": "b8e06cf2b3d3ede333cf43cdc8570aec8e10fd4948717f2452ca69467c6ece2f",
+   "identity": "fa40fb8e10715817d2f8cb673a20dcc8bf1229714d79e50863c7f43afdc89127",
+   "timeStep": 0.27936599985616917,
+   "inflow": {
+    "edge": "west",
+    "from": 4368547,
+    "to": 4368577,
+    "discharge": 3200,
+    "rampSeconds": 120
+   },
+   "run": "cap16",
+   "depthCap": 16
+  },
+  "linkCounts": {
+   "buildings": {
+    "read": 8890,
+    "read in its outline": 67,
+    "no cell": 2,
+    "enclosed": 13
+   },
+   "roads": {
+    "read": 5805,
+    "under solids": 11
+   }
+  },
+  "timings": {
+   "loadSite": 397.90000000596046,
+   "item1": 740.4000000059605,
+   "item3": 218.30000001192093,
+   "item4": 322.39999997615814,
+   "pageToReady": 1898.699999988079
+  },
+  "floodTimings": {
+   "blockMean": 28.19999998807907,
+   "solids": 5.800000011920929,
+   "blockedCells": 67.09999999403954,
+   "coarsenBlocked": 29.600000023841858,
+   "createGpuFlood": 60.39999997615814,
+   "waterGeometry": 24.200000017881393
+  },
+  "heap": {
+   "afterPackage": {
+    "usedJSHeapSize": 375246221,
+    "totalJSHeapSize": 433075705,
+    "jsHeapSizeLimit": 4395630592
+   },
+   "atReady": {
+    "usedJSHeapSize": 979629287,
+    "totalJSHeapSize": 1043119627,
+    "jsHeapSizeLimit": 4395630592
+   }
+  }
+ },
+ "memoryAtLoad": {
+  "heap": {
+   "usedJSHeapSize": 1754855001,
+   "totalJSHeapSize": 1825832381,
+   "jsHeapSizeLimit": 4395630592
+  },
+  "giro3d": {
+   "gpuMemory": 52924872,
+   "cpuMemory": 52924872
+  },
+  "giroRenderer": {
+   "geometries": 33610,
+   "textures": 41
+  },
+  "labRenderer": {
+   "attributes": 2,
+   "attributesSize": 15360000,
+   "geometries": 2,
+   "indexAttributes": 1,
+   "indexAttributesSize": 22992024,
+   "indirectStorageAttributes": 0,
+   "indirectStorageAttributesSize": 0,
+   "programs": 10,
+   "programsSize": 44688,
+   "readbackBuffers": 0,
+   "readbackBuffersSize": 0,
+   "renderTargets": 7,
+   "storageAttributes": 0,
+   "storageAttributesSize": 0,
+   "textures": 8,
+   "texturesSize": 42476176,
+   "uniformBuffers": 16,
+   "uniformBuffersSize": 912,
+   "total": 80873800
+  }
+ },
+ "heapUsageAtLoad": {
+  "usedSize": 396113932,
+  "totalSize": 463634432,
+  "embedderHeapUsedSize": 135483088,
+  "backingStorageSize": 1364032957
+ },
+ "canvas": {
+  "devicePixelRatio": 2,
+  "width": 1280,
+  "height": 720
+ },
+ "performanceMetricsAtLoad": {
+  "Documents": 1,
+  "Frames": 1,
+  "Nodes": 37,
+  "LayoutCount": 4,
+  "ScriptDuration": 1.365081,
+  "TaskDuration": 4.329473,
+  "JSHeapUsedSize": 396115448,
+  "JSHeapTotalSize": 463634432
+ },
+ "pickTargets": {
+  "emptyCells": [],
+  "partsPerCell": [
+   408,
+   1362,
+   30,
+   29,
+   94,
+   69,
+   5316,
+   5149,
+   38,
+   3120,
+   2001,
+   421,
+   3259,
+   1014,
+   15,
+   160,
+   2370,
+   5160,
+   1988,
+   185,
+   36,
+   96,
+   119,
+   1993,
+   1135,
+   73,
+   16,
+   24,
+   46,
+   46
+  ]
+ },
+ "picks": [
+  {
+   "cell": 0,
+   "aimedAt": {
+    "part": "8089613YJ1688N_part5",
+    "building": "8089613YJ1688N",
+    "e": 717924.219,
+    "n": 4368702.609833333,
+    "hTop": 67.533
+   },
+   "waitedSeconds": 0.018,
+   "pixel": {
+    "x": 640.0000000016189,
+    "y": 360.00000000161884
+   },
+   "picked": {
+    "partId": "8089613YJ1688N_part5",
+    "buildingId": "8089613YJ1688N",
+    "attributes": {
+     "hGround": 46.533,
+     "hGroundFromCells": true,
+     "hGroundFromInteriorPoint": false,
+     "condition": "functional",
+     "constructionYear": 1975,
+     "currentUse": "1_residential",
+     "dwellings": 6,
+     "buildingUnits": 6,
+     "grossFloorArea": 617,
+     "polygons": 1,
+     "crossesBoxEdge": false
+    },
+    "point": {
+     "x": 717924.2189988593,
+     "y": 4368702.609830214,
+     "z": 67.53300476074219
+    }
+   },
+   "samePart": true,
+   "sameBuilding": true,
+   "attributesAsPackage": true
+  },
+  {
+   "cell": 1,
+   "aimedAt": {
+    "part": "8390614YJ1689S_part3",
+    "building": "8390614YJ1689S",
+    "e": 718206.4152222222,
+    "n": 4368801.928888889,
+    "hTop": 67.374
+   },
+   "waitedSeconds": 0.01,
+   "pixel": {
+    "x": 640.0000000004047,
+    "y": 359.99999999838116
+   },
+   "picked": {
+    "partId": "8390614YJ1689S_part3",
+    "buildingId": "8390614YJ1689S",
+    "attributes": {
+     "hGround": 46.374,
+     "hGroundFromCells": true,
+     "hGroundFromInteriorPoint": false,
+     "condition": "functional",
+     "constructionYear": 1982,
+     "currentUse": "1_residential",
+     "dwellings": 24,
+     "buildingUnits": 25,
+     "grossFloorArea": 3172,
+     "polygons": 1,
+     "crossesBoxEdge": false
+    },
+    "point": {
+     "x": 718206.4152220902,
+     "y": 4368801.928888542,
+     "z": 67.3740005493164
+    }
+   },
+   "samePart": true,
+   "sameBuilding": true,
+   "attributesAsPackage": true
+  },
+  {
+   "cell": 2,
+   "aimedAt": {
+    "part": "000540100YJ16H_part2",
+    "building": "000540100YJ16H",
+    "e": 719778.5339999999,
+    "n": 4369424.038,
+    "hTop": 42.285
+   },
+   "waitedSeconds": 0.01,
+   "pixel": {
+    "x": 640.0000000004047,
+    "y": 360
+   },
+   "picked": {
+    "partId": "000540100YJ16H_part2",
+    "buildingId": "000540100YJ16H",
+    "attributes": {
+     "hGround": 36.285,
+     "hGroundFromCells": true,
+     "hGroundFromInteriorPoint": false,
+     "condition": "functional",
+     "constructionYear": 1940,
+     "currentUse": "3_industrial",
+     "dwellings": 0,
+     "buildingUnits": 1,
+     "grossFloorArea": 148,
+     "polygons": 1,
+     "crossesBoxEdge": false
+    },
+    "point": {
+     "x": 719778.534000036,
+     "y": 4369424.038000113,
+     "z": 42.28499984741211
+    }
+   },
+   "samePart": true,
+   "sameBuilding": true,
+   "attributesAsPackage": true
+  },
+  {
+   "cell": 3,
+   "aimedAt": {
+    "part": "2295908YJ2629N_part10",
+    "building": "2295908YJ2629N",
+    "e": 720013.49,
+    "n": 4369279.508909091,
+    "hTop": 41.253
+   },
+   "waitedSeconds": 0.01,
+   "pixel": {
+    "x": 640.0000000004047,
+    "y": 360
+   },
+   "picked": {
+    "partId": "2295908YJ2629N_part10",
+    "buildingId": "2295908YJ2629N",
+    "attributes": {
+     "hGround": 35.253,
+     "hGroundFromCells": true,
+     "hGroundFromInteriorPoint": false,
+     "condition": "functional",
+     "constructionYear": 1981,
+     "currentUse": "4_3_publicServices",
+     "dwellings": 0,
+     "buildingUnits": 1,
+     "grossFloorArea": 5626,
+     "polygons": 4,
+     "crossesBoxEdge": false
+    },
+    "point": {
+     "x": 720013.4900003942,
+     "y": 4369279.508910189,
+     "z": 41.25299835205078
+    }
+   },
+   "samePart": true,
+   "sameBuilding": true,
+   "attributesAsPackage": true
+  },
+  {
+   "cell": 4,
+   "aimedAt": {
+    "part": "1488901YJ2618N_part2",
+    "building": "1488901YJ2618N",
+    "e": 721313.9043333331,
+    "n": 4368713.952999999,
+    "hTop": 40.662
+   },
+   "waitedSeconds": 0.009,
+   "pixel": {
+    "x": 640.0000000004047,
+    "y": 360
+   },
+   "picked": {
+    "partId": "1488901YJ2618N_part2",
+    "buildingId": "1488901YJ2618N",
+    "attributes": {
+     "hGround": 28.662,
+     "hGroundFromCells": true,
+     "hGroundFromInteriorPoint": false,
+     "condition": "functional",
+     "constructionYear": 2005,
+     "currentUse": "3_industrial",
+     "dwellings": 0,
+     "buildingUnits": 1,
+     "grossFloorArea": 1187,
+     "polygons": 1,
+     "crossesBoxEdge": false
+    },
+    "point": {
+     "x": 721313.9043327187,
+     "y": 4368713.952998325,
+     "z": 40.66200256347656
+    }
+   },
+   "samePart": true,
+   "sameBuilding": true,
+   "attributesAsPackage": true
+  },
+  {
+   "cell": 5,
+   "aimedAt": {
+    "part": "2890601YJ2629B_part14",
+    "building": "2890601YJ2629B",
+    "e": 722729.1159615386,
+    "n": 4368909.958826924,
+    "hTop": 30.626
+   },
+   "waitedSeconds": 0.012,
+   "pixel": {
+    "x": 640.0000000008095,
+    "y": 360
+   },
+   "picked": {
+    "partId": "2890601YJ2629B_part14",
+    "buildingId": "2890601YJ2629B",
+    "attributes": {
+     "hGround": 18.626,
+     "hGroundFromCells": true,
+     "hGroundFromInteriorPoint": false,
+     "condition": "functional",
+     "constructionYear": 2000,
+     "currentUse": "4_1_office",
+     "dwellings": 0,
+     "buildingUnits": 2,
+     "grossFloorArea": 59480,
+     "polygons": 18,
+     "crossesBoxEdge": false
+    },
+    "point": {
+     "x": 722729.1159616697,
+     "y": 4368909.958827299,
+     "z": 30.625999450683565
+    }
+   },
+   "samePart": true,
+   "sameBuilding": true,
+   "attributesAsPackage": true
+  },
+  {
+   "cell": 6,
+   "aimedAt": {
+    "part": "7781310YJ1678S_part11",
+    "building": "7781310YJ1678S",
+    "e": 717713.8498000001,
+    "n": 4367972.2171,
+    "hTop": 85.723
+   },
+   "waitedSeconds": 0.524,
+   "pixel": {
+    "x": 640,
+    "y": 360
+   },
+   "picked": {
+    "partId": "7781310YJ1678S_part11",
+    "buildingId": "7781310YJ1678S",
+    "attributes": {
+     "hGround": 49.723,
+     "hGroundFromCells": true,
+     "hGroundFromInteriorPoint": false,
+     "condition": "functional",
+     "constructionYear": 1967,
+     "currentUse": "1_residential",
+     "dwellings": 46,
+     "buildingUnits": 54,
+     "grossFloorArea": 6174,
+     "polygons": 1,
+     "crossesBoxEdge": false
+    },
+    "point": {
+     "x": 717713.849800102,
+     "y": 4367972.217100294,
+     "z": 85.72299957275388
+    }
+   },
+   "samePart": true,
+   "sameBuilding": true,
+   "attributesAsPackage": true
+  },
+  {
+   "cell": 7,
+   "aimedAt": {
+    "part": "8184217YJ1688S_part6",
+    "building": "8184217YJ1688S",
+    "e": 718028.139,
+    "n": 4368250.2924,
+    "hTop": 76.797
+   },
+   "waitedSeconds": 0.01,
+   "pixel": {
+    "x": 639.9999999995953,
+    "y": 359.99999999838116
+   },
+   "picked": {
+    "partId": "8184217YJ1688S_part6",
+    "buildingId": "8184217YJ1688S",
+    "attributes": {
+     "hGround": 46.797,
+     "hGroundFromCells": true,
+     "hGroundFromInteriorPoint": false,
+     "condition": "functional",
+     "constructionYear": 1980,
+     "currentUse": "1_residential",
+     "dwellings": 7,
+     "buildingUnits": 8,
+     "grossFloorArea": 1584,
+     "polygons": 1,
+     "crossesBoxEdge": false
+    },
+    "point": {
+     "x": 718028.1390007011,
+     "y": 4368250.292401941,
+     "z": 76.79699707031253
+    }
+   },
+   "samePart": true,
+   "sameBuilding": true,
+   "attributesAsPackage": true
+  },
+  {
+   "cell": 8,
+   "aimedAt": {
+    "part": "46246A01100033_part1",
+    "building": "46246A01100033",
+    "e": 719297.0968,
+    "n": 4368499.3076,
+    "hTop": 44.813
+   },
+   "waitedSeconds": 0.01,
+   "pixel": {
+    "x": 640,
+    "y": 360.00000000161884
+   },
+   "picked": {
+    "partId": "46246A01100033_part1",
+    "buildingId": "46246A01100033",
+    "attributes": {
+     "hGround": 38.813,
+     "hGroundFromCells": true,
+     "hGroundFromInteriorPoint": false,
+     "condition": "functional",
+     "constructionYear": 1987,
+     "currentUse": "3_industrial",
+     "dwellings": 0,
+     "buildingUnits": 1,
+     "grossFloorArea": 833,
+     "polygons": 1,
+     "crossesBoxEdge": false
+    },
+    "point": {
+     "x": 719297.0968000653,
+     "y": 4368499.307600194,
+     "z": 44.812999725341825
+    }
+   },
+   "samePart": true,
+   "sameBuilding": true,
+   "attributesAsPackage": true
+  },
+  {
+   "cell": 9,
+   "aimedAt": {
+    "part": "0583803YJ2608S_part3",
+    "building": "0583803YJ2608S",
+    "e": 720436.1406249999,
+    "n": 4368155.297375,
+    "hTop": 56.23
+   },
+   "waitedSeconds": 0.01,
+   "pixel": {
+    "x": 640,
+    "y": 359.99999999838116
+   },
+   "picked": {
+    "partId": "0583803YJ2608S_part3",
+    "buildingId": "0583803YJ2608S",
+    "attributes": {
+     "hGround": 32.23,
+     "hGroundFromCells": true,
+     "hGroundFromInteriorPoint": false,
+     "condition": "functional",
+     "constructionYear": 1975,
+     "currentUse": "1_residential",
+     "dwellings": 30,
+     "buildingUnits": 63,
+     "grossFloorArea": 4782,
+     "polygons": 1,
+     "crossesBoxEdge": false
+    },
+    "point": {
+     "x": 720436.1406251091,
+     "y": 4368155.297375315,
+     "z": 56.22999954223633
+    }
+   },
+   "samePart": true,
+   "sameBuilding": true,
+   "attributesAsPackage": true
+  },
+  {
+   "cell": 10,
+   "aimedAt": {
+    "part": "1183601YJ2618S_part2",
+    "building": "1183601YJ2618S",
+    "e": 721002.5554444444,
+    "n": 4368120.242888888,
+    "hTop": 51.282
+   },
+   "waitedSeconds": 0.011,
+   "pixel": {
+    "x": 640.0000000004047,
+    "y": 360
+   },
+   "picked": {
+    "partId": "1183601YJ2618S_part2",
+    "buildingId": "1183601YJ2618S",
+    "attributes": {
+     "hGround": 30.282,
+     "hGroundFromCells": true,
+     "hGroundFromInteriorPoint": false,
+     "condition": "functional",
+     "constructionYear": 1972,
+     "currentUse": "1_residential",
+     "dwellings": 20,
+     "buildingUnits": 26,
+     "grossFloorArea": 2566,
+     "polygons": 1,
+     "crossesBoxEdge": false
+    },
+    "point": {
+     "x": 721002.5554449994,
+     "y": 4368120.242890428,
+     "z": 51.281997680664034
+    }
+   },
+   "samePart": true,
+   "sameBuilding": true,
+   "attributesAsPackage": true
+  },
+  {
+   "cell": 11,
+   "aimedAt": {
+    "part": "2581902YJ2628S_part2",
+    "building": "2581902YJ2628S",
+    "e": 722463.537,
+    "n": 4367995.624999999,
+    "hTop": 41.247
+   },
+   "waitedSeconds": 0.01,
+   "pixel": {
+    "x": 640.0000000004047,
+    "y": 360
+   },
+   "picked": {
+    "partId": "2581902YJ2628S_part2",
+    "buildingId": "2581902YJ2628S",
+    "attributes": {
+     "hGround": 23.247,
+     "hGroundFromCells": true,
+     "hGroundFromInteriorPoint": false,
+     "condition": "functional",
+     "constructionYear": 1993,
+     "currentUse": "1_residential",
+     "dwellings": 12,
+     "buildingUnits": 16,
+     "grossFloorArea": 2042,
+     "polygons": 1,
+     "crossesBoxEdge": false
+    },
+    "point": {
+     "x": 722463.5369996049,
+     "y": 4367995.624998928,
+     "z": 41.24700164794925
+    }
+   },
+   "samePart": true,
+   "sameBuilding": true,
+   "attributesAsPackage": true
+  },
+  {
+   "cell": 12,
+   "aimedAt": {
+    "part": "7777701YJ1677N_part5",
+    "building": "7777701YJ1677N",
+    "e": 717683.8044444444,
+    "n": 4367499.068888889,
+    "hTop": 119.946
+   },
+   "waitedSeconds": 0.009,
+   "pixel": {
+    "x": 640.0000000008095,
+    "y": 360.00000000161884
+   },
+   "picked": {
+    "partId": "7777701YJ1677N_part5",
+    "buildingId": "7777701YJ1677N",
+    "attributes": {
+     "hGround": 47.946,
+     "hGroundFromCells": true,
+     "hGroundFromInteriorPoint": false,
+     "condition": "functional",
+     "constructionYear": 2002,
+     "currentUse": "1_residential",
+     "dwellings": 88,
+     "buildingUnits": 164,
+     "grossFloorArea": 19823,
+     "polygons": 2,
+     "crossesBoxEdge": false
+    },
+    "point": {
+     "x": 717683.8044446484,
+     "y": 4367499.068889464,
+     "z": 119.94599914550784
+    }
+   },
+   "samePart": true,
+   "sameBuilding": true,
+   "attributesAsPackage": true
+  },
+  {
+   "cell": 13,
+   "aimedAt": {
+    "part": "8379602YJ1687N_part4",
+    "building": "8379602YJ1687N",
+    "e": 718228.947142857,
+    "n": 4367705.9028571425,
+    "hTop": 74.215
+   },
+   "waitedSeconds": 0.01,
+   "pixel": {
+    "x": 640.0000000004047,
+    "y": 360
+   },
+   "picked": {
+    "partId": "8379602YJ1687N_part4",
+    "buildingId": "8379602YJ1687N",
+    "attributes": {
+     "hGround": 53.215,
+     "hGroundFromCells": true,
+     "hGroundFromInteriorPoint": false,
+     "condition": "functional",
+     "constructionYear": 1970,
+     "currentUse": "1_residential",
+     "dwellings": 15,
+     "buildingUnits": 20,
+     "grossFloorArea": 1445,
+     "polygons": 1,
+     "crossesBoxEdge": false
+    },
+    "point": {
+     "x": 718228.9471437335,
+     "y": 4367705.902859566,
+     "z": 74.21499633789062
+    }
+   },
+   "samePart": true,
+   "sameBuilding": true,
+   "attributesAsPackage": true
+  },
+  {
+   "cell": 14,
+   "aimedAt": {
+    "part": "46246A01300097_part1",
+    "building": "46246A01300097",
+    "e": 719167.6784,
+    "n": 4367690.4654,
+    "hTop": 41.957
+   },
+   "waitedSeconds": 0.017,
+   "pixel": {
+    "x": 640.0000000004047,
+    "y": 360
+   },
+   "picked": {
+    "partId": "46246A01300097_part1",
+    "buildingId": "46246A01300097",
+    "attributes": {
+     "hGround": 38.957,
+     "hGroundFromCells": true,
+     "hGroundFromInteriorPoint": false,
+     "condition": "functional",
+     "constructionYear": 1995,
+     "currentUse": "2_agriculture",
+     "dwellings": 0,
+     "buildingUnits": 1,
+     "grossFloorArea": 77,
+     "polygons": 2,
+     "crossesBoxEdge": false
+    },
+    "point": {
+     "x": 719167.6783998241,
+     "y": 4367690.465399532,
+     "z": 41.9570007324219
+    }
+   },
+   "samePart": true,
+   "sameBuilding": true,
+   "attributesAsPackage": true
+  },
+  {
+   "cell": 15,
+   "aimedAt": {
+    "part": "0780801YJ2608S_part1",
+    "building": "0780801YJ2608S",
+    "e": 720604.612,
+    "n": 4367831.309,
+    "hTop": 43.644
+   },
+   "waitedSeconds": 0.019,
+   "pixel": {
+    "x": 639.9999999995953,
+    "y": 360.00000000161884
+   },
+   "picked": {
+    "partId": "0780801YJ2608S_part1",
+    "buildingId": "0780801YJ2608S",
+    "attributes": {
+     "hGround": 31.644,
+     "hGroundFromCells": true,
+     "hGroundFromInteriorPoint": false,
+     "condition": "functional",
+     "constructionYear": 1940,
+     "currentUse": "1_residential",
+     "dwellings": 3,
+     "buildingUnits": 3,
+     "grossFloorArea": 366,
+     "polygons": 1,
+     "crossesBoxEdge": false
+    },
+    "point": {
+     "x": 720604.6120006718,
+     "y": 4367831.309001861,
+     "z": 43.64399719238281
+    }
+   },
+   "samePart": true,
+   "sameBuilding": true,
+   "attributesAsPackage": true
+  },
+  {
+   "cell": 16,
+   "aimedAt": {
+    "part": "1978801YJ2617N_part4",
+    "building": "1978801YJ2617N",
+    "e": 721827.0936666667,
+    "n": 4367630.665166667,
+    "hTop": 48.223
+   },
+   "waitedSeconds": 0.011,
+   "pixel": {
+    "x": 640.0000000004047,
+    "y": 360
+   },
+   "picked": {
+    "partId": "1978801YJ2617N_part4",
+    "buildingId": "1978801YJ2617N",
+    "attributes": {
+     "hGround": 24.223,
+     "hGroundFromCells": true,
+     "hGroundFromInteriorPoint": false,
+     "condition": "functional",
+     "constructionYear": 1984,
+     "currentUse": "1_residential",
+     "dwellings": 18,
+     "buildingUnits": 24,
+     "grossFloorArea": 2680,
+     "polygons": 1,
+     "crossesBoxEdge": false
+    },
+    "point": {
+     "x": 721827.0936667685,
+     "y": 4367630.665166961,
+     "z": 48.222999572753906
+    }
+   },
+   "samePart": true,
+   "sameBuilding": true,
+   "attributesAsPackage": true
+  },
+  {
+   "cell": 17,
+   "aimedAt": {
+    "part": "2480108YJ2628S_part5",
+    "building": "2480108YJ2628S",
+    "e": 722273.6768333333,
+    "n": 4367836.870499999,
+    "hTop": 51.754
+   },
+   "waitedSeconds": 0.009,
+   "pixel": {
+    "x": 640,
+    "y": 360
+   },
+   "picked": {
+    "partId": "2480108YJ2628S_part5",
+    "buildingId": "2480108YJ2628S",
+    "attributes": {
+     "hGround": 24.754,
+     "hGroundFromCells": true,
+     "hGroundFromInteriorPoint": false,
+     "condition": "functional",
+     "constructionYear": 1970,
+     "currentUse": "1_residential",
+     "dwellings": 12,
+     "buildingUnits": 14,
+     "grossFloorArea": 2004,
+     "polygons": 1,
+     "crossesBoxEdge": false
+    },
+    "point": {
+     "x": 722273.6768338591,
+     "y": 4367836.870501459,
+     "z": 51.753997802734375
+    }
+   },
+   "samePart": true,
+   "sameBuilding": true,
+   "attributesAsPackage": true
+  },
+  {
+   "cell": 18,
+   "aimedAt": {
+    "part": "7167710YJ1676N_part4",
+    "building": "7167710YJ1676N",
+    "e": 717112.2244444445,
+    "n": 4366473.604444444,
+    "hTop": 95.954
+   },
+   "waitedSeconds": 0.022,
+   "pixel": {
+    "x": 640.0000000004047,
+    "y": 360
+   },
+   "picked": {
+    "partId": "7167710YJ1676N_part4",
+    "buildingId": "7167710YJ1676N",
+    "attributes": {
+     "hGround": 86.954,
+     "hGroundFromCells": true,
+     "hGroundFromInteriorPoint": false,
+     "condition": "functional",
+     "constructionYear": 1970,
+     "currentUse": "1_residential",
+     "dwellings": 1,
+     "buildingUnits": 1,
+     "grossFloorArea": 245,
+     "polygons": 3,
+     "crossesBoxEdge": false
+    },
+    "point": {
+     "x": 717112.224443874,
+     "y": 4366473.604442892,
+     "z": 95.9540023803711
+    }
+   },
+   "samePart": true,
+   "sameBuilding": true,
+   "attributesAsPackage": true
+  },
+  {
+   "cell": 19,
+   "aimedAt": {
+    "part": "8170501YJ1687S_part21",
+    "building": "8170501YJ1687S",
+    "e": 718043.29,
+    "n": 4366901.4147499995,
+    "hTop": 69.841
+   },
+   "waitedSeconds": 0.009,
+   "pixel": {
+    "x": 640,
+    "y": 360
+   },
+   "picked": {
+    "partId": "8170501YJ1687S_part21",
+    "buildingId": "8170501YJ1687S",
+    "attributes": {
+     "hGround": 45.841,
+     "hGroundFromCells": true,
+     "hGroundFromInteriorPoint": false,
+     "condition": "functional",
+     "constructionYear": 2002,
+     "currentUse": "1_residential",
+     "dwellings": 50,
+     "buildingUnits": 170,
+     "grossFloorArea": 8803,
+     "polygons": 2,
+     "crossesBoxEdge": false
+    },
+    "point": {
+     "x": 718043.2899991809,
+     "y": 4366901.414747764,
+     "z": 69.84100341796875
+    }
+   },
+   "samePart": true,
+   "sameBuilding": true,
+   "attributesAsPackage": true
+  },
+  {
+   "cell": 20,
+   "aimedAt": {
+    "part": "46246A01400033_part21",
+    "building": "46246A01400033",
+    "e": 719230.902,
+    "n": 4366925.615999999,
+    "hTop": 46.699
+   },
+   "waitedSeconds": 0.008,
+   "pixel": {
+    "x": 640.0000000004047,
+    "y": 360
+   },
+   "picked": {
+    "partId": "46246A01400033_part21",
+    "buildingId": "46246A01400033",
+    "attributes": {
+     "hGround": 37.699,
+     "hGroundFromCells": true,
+     "hGroundFromInteriorPoint": false,
+     "condition": "functional",
+     "constructionYear": 1960,
+     "currentUse": "3_industrial",
+     "dwellings": 0,
+     "buildingUnits": 1,
+     "grossFloorArea": 79746,
+     "polygons": 20,
+     "crossesBoxEdge": false
+    },
+    "point": {
+     "x": 719230.9019996852,
+     "y": 4366925.615999149,
+     "z": 46.69900131225586
+    }
+   },
+   "samePart": true,
+   "sameBuilding": true,
+   "attributesAsPackage": true
+  },
+  {
+   "cell": 21,
+   "aimedAt": {
+    "part": "46195A01200004_part6",
+    "building": "46195A01200004",
+    "e": 720329.7671428573,
+    "n": 4366691.484285715,
+    "hTop": 43.146
+   },
+   "waitedSeconds": 0.514,
+   "pixel": {
+    "x": 640,
+    "y": 360.00000000161884
+   },
+   "picked": {
+    "partId": "46195A01200004_part6",
+    "buildingId": "46195A01200004",
+    "attributes": {
+     "hGround": 31.146,
+     "hGroundFromCells": true,
+     "hGroundFromInteriorPoint": false,
+     "condition": "functional",
+     "constructionYear": 1940,
+     "currentUse": "2_agriculture",
+     "dwellings": 0,
+     "buildingUnits": 1,
+     "grossFloorArea": 6979,
+     "polygons": 3,
+     "crossesBoxEdge": false
+    },
+    "point": {
+     "x": 720329.7671428786,
+     "y": 4366691.484285789,
+     "z": 43.145999908447266
+    }
+   },
+   "samePart": true,
+   "sameBuilding": true,
+   "attributesAsPackage": true
+  },
+  {
+   "cell": 22,
+   "aimedAt": {
+    "part": "1873923YJ2617S_part24",
+    "building": "1873923YJ2617S",
+    "e": 721825.5524883721,
+    "n": 4367080.695139537,
+    "hTop": 40.889
+   },
+   "waitedSeconds": 0.01,
+   "pixel": {
+    "x": 640.0000000008095,
+    "y": 360.00000000161884
+   },
+   "picked": {
+    "partId": "1873923YJ2617S_part24",
+    "buildingId": "1873923YJ2617S",
+    "attributes": {
+     "hGround": 22.889,
+     "hGroundFromCells": true,
+     "hGroundFromInteriorPoint": false,
+     "condition": "functional",
+     "constructionYear": 2006,
+     "currentUse": "1_residential",
+     "dwellings": 82,
+     "buildingUnits": 99,
+     "grossFloorArea": 14112,
+     "polygons": 1,
+     "crossesBoxEdge": false
+    },
+    "point": {
+     "x": 721825.5524883862,
+     "y": 4367080.69513959,
+     "z": 40.888999938964844
+    }
+   },
+   "samePart": true,
+   "sameBuilding": true,
+   "attributesAsPackage": true
+  },
+  {
+   "cell": 23,
+   "aimedAt": {
+    "part": "2173708YJ2627S_part18",
+    "building": "2173708YJ2627S",
+    "e": 722018.1465087722,
+    "n": 4367064.190421052,
+    "hTop": 39.48
+   },
+   "waitedSeconds": 0.009,
+   "pixel": {
+    "x": 640,
+    "y": 360.00000000323774
+   },
+   "picked": {
+    "partId": "2173708YJ2627S_part8",
+    "buildingId": "2173708YJ2627S",
+    "attributes": {
+     "hGround": 21.48,
+     "hGroundFromCells": true,
+     "hGroundFromInteriorPoint": false,
+     "condition": "functional",
+     "constructionYear": 2006,
+     "currentUse": "1_residential",
+     "dwellings": 78,
+     "buildingUnits": 189,
+     "grossFloorArea": 11724,
+     "polygons": 1,
+     "crossesBoxEdge": false
+    },
+    "point": {
+     "x": 722018.8649641288,
+     "y": 4367066.164360937,
+     "z": 36.47999954223627
+    }
+   },
+   "samePart": false,
+   "sameBuilding": true,
+   "attributesAsPackage": true
+  },
+  {
+   "cell": 24,
+   "aimedAt": {
+    "part": "7258428YJ1675N_part4",
+    "building": "7258428YJ1675N",
+    "e": 717052.01,
+    "n": 4365534.859999999,
+    "hTop": 102.71
+   },
+   "waitedSeconds": 0.011,
+   "pixel": {
+    "x": 640.0000000004047,
+    "y": 360
+   },
+   "picked": {
+    "partId": "7258428YJ1675N_part4",
+    "buildingId": "7258428YJ1675N",
+    "attributes": {
+     "hGround": 90.71,
+     "hGroundFromCells": true,
+     "hGroundFromInteriorPoint": false,
+     "condition": "functional",
+     "constructionYear": 1978,
+     "currentUse": "1_residential",
+     "dwellings": 1,
+     "buildingUnits": 1,
+     "grossFloorArea": 687,
+     "polygons": 1,
+     "crossesBoxEdge": false
+    },
+    "point": {
+     "x": 717052.0100002188,
+     "y": 4365534.860000615,
+     "z": 102.70999908447263
+    }
+   },
+   "samePart": true,
+   "sameBuilding": true,
+   "attributesAsPackage": true
+  },
+  {
+   "cell": 25,
+   "aimedAt": {
+    "part": "8257301YJ1685N_part12",
+    "building": "8257301YJ1685N",
+    "e": 718048.1753333333,
+    "n": 4365503.194000001,
+    "hTop": 66.991
+   },
+   "waitedSeconds": 0.011,
+   "pixel": {
+    "x": 640,
+    "y": 360
+   },
+   "picked": {
+    "partId": "8257301YJ1685N_part12",
+    "buildingId": "8257301YJ1685N",
+    "attributes": {
+     "hGround": 57.991,
+     "hGroundFromCells": true,
+     "hGroundFromInteriorPoint": false,
+     "condition": "functional",
+     "constructionYear": 1967,
+     "currentUse": "4_3_publicServices",
+     "dwellings": 0,
+     "buildingUnits": 1,
+     "grossFloorArea": 28562,
+     "polygons": 4,
+     "crossesBoxEdge": true
+    },
+    "point": {
+     "x": 718048.1753339759,
+     "y": 4365503.194001782,
+     "z": 66.99099731445315
+    }
+   },
+   "samePart": true,
+   "sameBuilding": true,
+   "attributesAsPackage": true
+  },
+  {
+   "cell": 26,
+   "aimedAt": {
+    "part": "46246A01600090_part1",
+    "building": "46246A01600090",
+    "e": 719198.6398000001,
+    "n": 4365866.2984,
+    "hTop": 41.221
+   },
+   "waitedSeconds": 0.515,
+   "pixel": {
+    "x": 640.0000000004047,
+    "y": 359.99999999838116
+   },
+   "picked": {
+    "partId": "46246A01600090_part1",
+    "buildingId": "46246A01600090",
+    "attributes": {
+     "hGround": 38.221,
+     "hGroundFromCells": true,
+     "hGroundFromInteriorPoint": false,
+     "condition": "functional",
+     "constructionYear": 1980,
+     "currentUse": "2_agriculture",
+     "dwellings": 0,
+     "buildingUnits": 1,
+     "grossFloorArea": 1197,
+     "polygons": 3,
+     "crossesBoxEdge": false
+    },
+    "point": {
+     "x": 719198.6397998389,
+     "y": 4365866.298399571,
+     "z": 41.22100067138672
+    }
+   },
+   "samePart": true,
+   "sameBuilding": true,
+   "attributesAsPackage": true
+  },
+  {
+   "cell": 27,
+   "aimedAt": {
+    "part": "46246A06300001_part3",
+    "building": "46246A06300001",
+    "e": 720237.318,
+    "n": 4366210.73,
+    "hTop": 39.847
+   },
+   "waitedSeconds": 0.009,
+   "pixel": {
+    "x": 640,
+    "y": 359.99999999838116
+   },
+   "picked": {
+    "partId": "46246A06300001_part3",
+    "buildingId": "46246A06300001",
+    "attributes": {
+     "hGround": 30.847,
+     "hGroundFromCells": true,
+     "hGroundFromInteriorPoint": false,
+     "condition": "functional",
+     "constructionYear": 1940,
+     "currentUse": "2_agriculture",
+     "dwellings": 0,
+     "buildingUnits": 1,
+     "grossFloorArea": 719,
+     "polygons": 1,
+     "crossesBoxEdge": false
+    },
+    "point": {
+     "x": 720237.3179999703,
+     "y": 4366210.729999933,
+     "z": 39.84700012207031
+    }
+   },
+   "samePart": true,
+   "sameBuilding": true,
+   "attributesAsPackage": true
+  },
+  {
+   "cell": 28,
+   "aimedAt": {
+    "part": "46096A00400022_part6",
+    "building": "46096A00400022",
+    "e": 721210.3630000001,
+    "n": 4365500.5382,
+    "hTop": 29.918
+   },
+   "waitedSeconds": 0.012,
+   "pixel": {
+    "x": 639.9999999995953,
+    "y": 360
+   },
+   "picked": {
+    "partId": "46096A00400022_part6",
+    "buildingId": "46096A00400022",
+    "attributes": {
+     "hGround": 23.918,
+     "hGroundFromCells": true,
+     "hGroundFromInteriorPoint": false,
+     "condition": "functional",
+     "constructionYear": 2008,
+     "currentUse": "4_2_retail",
+     "dwellings": 0,
+     "buildingUnits": 2,
+     "grossFloorArea": 47478,
+     "polygons": 4,
+     "crossesBoxEdge": true
+    },
+    "point": {
+     "x": 721210.363000175,
+     "y": 4365500.538200496,
+     "z": 29.917999267578125
+    }
+   },
+   "samePart": true,
+   "sameBuilding": true,
+   "attributesAsPackage": true
+  },
+  {
+   "cell": 29,
+   "aimedAt": {
+    "part": "001340200YJ26E_part2",
+    "building": "001340200YJ26E",
+    "e": 722077.9845555554,
+    "n": 4366242.964111111,
+    "hTop": 25.761
+   },
+   "waitedSeconds": 0.009,
+   "pixel": {
+    "x": 640.0000000004047,
+    "y": 360
+   },
+   "picked": {
+    "partId": "001340200YJ26E_part2",
+    "buildingId": "001340200YJ26E",
+    "attributes": {
+     "hGround": 19.761,
+     "hGroundFromCells": true,
+     "hGroundFromInteriorPoint": false,
+     "condition": "functional",
+     "constructionYear": 1993,
+     "currentUse": "1_residential",
+     "dwellings": 1,
+     "buildingUnits": 1,
+     "grossFloorArea": 810,
+     "polygons": 1,
+     "crossesBoxEdge": false
+    },
+    "point": {
+     "x": 722077.9845556316,
+     "y": 4366242.964111336,
+     "z": 25.760999679565373
+    }
+   },
+   "samePart": true,
+   "sameBuilding": true,
+   "attributesAsPackage": true
+  }
+ ],
+ "pickSummary": {
+  "aimed": 30,
+  "picked": 30,
+  "samePart": 29,
+  "sameBuilding": 30,
+  "attributesAsPackage": 30,
+  "cellsCovered": 30
+ },
+ "runProgress": [
+  {
+   "steps": 1075,
+   "time": 300.31844984538066,
+   "frames": 300,
+   "wallSeconds": 4.368
+  },
+  {
+   "steps": 2150,
+   "time": 600.6368996907612,
+   "frames": 343,
+   "wallSeconds": 8.632
+  },
+  {
+   "steps": 3225,
+   "time": 900.9553495361417,
+   "frames": 386,
+   "wallSeconds": 12.743
+  },
+  {
+   "steps": 4300,
+   "time": 1201.2737993815945,
+   "frames": 429,
+   "wallSeconds": 16.84
+  },
+  {
+   "steps": 5375,
+   "time": 1501.5922492270972,
+   "frames": 472,
+   "wallSeconds": 21.168
+  },
+  {
+   "steps": 6450,
+   "time": 1801.9106990726,
+   "frames": 515,
+   "wallSeconds": 25.411
+  },
+  {
+   "steps": 7525,
+   "time": 2102.2291489180584,
+   "frames": 558,
+   "wallSeconds": 29.692
+  },
+  {
+   "steps": 8600,
+   "time": 2402.5475987633167,
+   "frames": 601,
+   "wallSeconds": 33.975
+  },
+  {
+   "steps": 9675,
+   "time": 2702.866048608575,
+   "frames": 644,
+   "wallSeconds": 38.465
+  },
+  {
+   "steps": 10750,
+   "time": 3003.1844984538334,
+   "frames": 687,
+   "wallSeconds": 42.774
+  }
+ ],
+ "run": {
+  "runId": "flood-gpu-1-0",
+  "steps": 10750,
+  "time": 3003.1844984538334,
+  "frames": 687,
+  "stopped": null,
+  "ms": 4307.5,
+  "wallSeconds": 42.775
+ },
+ "reads": {
+  "inFrames": 50,
+  "byFrame": [
+   {
+    "frame": 298,
+    "call": "readPixels",
+    "width": 1202,
+    "height": 1
+   },
+   {
+    "frame": 298,
+    "call": "readPixels",
+    "width": 1202,
+    "height": 1
+   },
+   {
+    "frame": 298,
+    "call": "readPixels",
+    "width": 1,
+    "height": 802
+   },
+   {
+    "frame": 298,
+    "call": "readPixels",
+    "width": 1,
+    "height": 802
+   },
+   {
+    "frame": 298,
+    "call": "readPixels",
+    "width": 150,
+    "height": 100
+   },
+   {
+    "frame": 339,
+    "call": "readPixels",
+    "width": 1202,
+    "height": 1
+   },
+   {
+    "frame": 339,
+    "call": "readPixels",
+    "width": 1202,
+    "height": 1
+   },
+   {
+    "frame": 339,
+    "call": "readPixels",
+    "width": 1,
+    "height": 802
+   },
+   {
+    "frame": 339,
+    "call": "readPixels",
+    "width": 1,
+    "height": 802
+   },
+   {
+    "frame": 339,
+    "call": "readPixels",
+    "width": 150,
+    "height": 100
+   },
+   {
+    "frame": 380,
+    "call": "readPixels",
+    "width": 1202,
+    "height": 1
+   },
+   {
+    "frame": 380,
+    "call": "readPixels",
+    "width": 1202,
+    "height": 1
+   },
+   {
+    "frame": 380,
+    "call": "readPixels",
+    "width": 1,
+    "height": 802
+   },
+   {
+    "frame": 380,
+    "call": "readPixels",
+    "width": 1,
+    "height": 802
+   },
+   {
+    "frame": 380,
+    "call": "readPixels",
+    "width": 150,
+    "height": 100
+   },
+   {
+    "frame": 421,
+    "call": "readPixels",
+    "width": 1202,
+    "height": 1
+   },
+   {
+    "frame": 421,
+    "call": "readPixels",
+    "width": 1202,
+    "height": 1
+   },
+   {
+    "frame": 421,
+    "call": "readPixels",
+    "width": 1,
+    "height": 802
+   },
+   {
+    "frame": 421,
+    "call": "readPixels",
+    "width": 1,
+    "height": 802
+   },
+   {
+    "frame": 421,
+    "call": "readPixels",
+    "width": 150,
+    "height": 100
+   },
+   {
+    "frame": 462,
+    "call": "readPixels",
+    "width": 1202,
+    "height": 1
+   },
+   {
+    "frame": 462,
+    "call": "readPixels",
+    "width": 1202,
+    "height": 1
+   },
+   {
+    "frame": 462,
+    "call": "readPixels",
+    "width": 1,
+    "height": 802
+   },
+   {
+    "frame": 462,
+    "call": "readPixels",
+    "width": 1,
+    "height": 802
+   },
+   {
+    "frame": 462,
+    "call": "readPixels",
+    "width": 150,
+    "height": 100
+   },
+   {
+    "frame": 503,
+    "call": "readPixels",
+    "width": 1202,
+    "height": 1
+   },
+   {
+    "frame": 503,
+    "call": "readPixels",
+    "width": 1202,
+    "height": 1
+   },
+   {
+    "frame": 503,
+    "call": "readPixels",
+    "width": 1,
+    "height": 802
+   },
+   {
+    "frame": 503,
+    "call": "readPixels",
+    "width": 1,
+    "height": 802
+   },
+   {
+    "frame": 503,
+    "call": "readPixels",
+    "width": 150,
+    "height": 100
+   },
+   {
+    "frame": 544,
+    "call": "readPixels",
+    "width": 1202,
+    "height": 1
+   },
+   {
+    "frame": 544,
+    "call": "readPixels",
+    "width": 1202,
+    "height": 1
+   },
+   {
+    "frame": 544,
+    "call": "readPixels",
+    "width": 1,
+    "height": 802
+   },
+   {
+    "frame": 544,
+    "call": "readPixels",
+    "width": 1,
+    "height": 802
+   },
+   {
+    "frame": 544,
+    "call": "readPixels",
+    "width": 150,
+    "height": 100
+   },
+   {
+    "frame": 585,
+    "call": "readPixels",
+    "width": 1202,
+    "height": 1
+   },
+   {
+    "frame": 585,
+    "call": "readPixels",
+    "width": 1202,
+    "height": 1
+   },
+   {
+    "frame": 585,
+    "call": "readPixels",
+    "width": 1,
+    "height": 802
+   },
+   {
+    "frame": 585,
+    "call": "readPixels",
+    "width": 1,
+    "height": 802
+   },
+   {
+    "frame": 585,
+    "call": "readPixels",
+    "width": 150,
+    "height": 100
+   },
+   {
+    "frame": 626,
+    "call": "readPixels",
+    "width": 1202,
+    "height": 1
+   },
+   {
+    "frame": 626,
+    "call": "readPixels",
+    "width": 1202,
+    "height": 1
+   },
+   {
+    "frame": 626,
+    "call": "readPixels",
+    "width": 1,
+    "height": 802
+   },
+   {
+    "frame": 626,
+    "call": "readPixels",
+    "width": 1,
+    "height": 802
+   },
+   {
+    "frame": 626,
+    "call": "readPixels",
+    "width": 150,
+    "height": 100
+   },
+   {
+    "frame": 667,
+    "call": "readPixels",
+    "width": 1202,
+    "height": 1
+   },
+   {
+    "frame": 667,
+    "call": "readPixels",
+    "width": 1202,
+    "height": 1
+   },
+   {
+    "frame": 667,
+    "call": "readPixels",
+    "width": 1,
+    "height": 802
+   },
+   {
+    "frame": 667,
+    "call": "readPixels",
+    "width": 1,
+    "height": 802
+   },
+   {
+    "frame": 667,
+    "call": "readPixels",
+    "width": 150,
+    "height": 100
+   }
+  ],
+  "outside": 51,
+  "intervalReads": 10
+ },
+ "mapping": {
+  "stamp": {
+   "runId": "flood-gpu-1-0",
+   "steps": 10750,
+   "time": 3003.1844984538334
+  },
+  "cells": 960000,
+  "differ": 0,
+  "wet": 42702,
+  "drawnWet": 42702,
+  "firstDiffer": -1,
+  "sample": null,
+  "glError": 0
+ },
+ "occlusion": {
+  "overview": {
+   "pixels": 921600,
+   "waterWithBuildings": 15376,
+   "waterWithoutBuildings": 15602,
+   "hiddenByBuildings": 851
+  },
+  "street": {
+   "pixels": 921600,
+   "waterWithBuildings": 28374,
+   "waterWithoutBuildings": 106778,
+   "hiddenByBuildings": 78412
+  }
+ },
+ "pictureOverview": {
+  "file": ".scratch/qa/025/overview-cap16-1.png",
+  "bytes": 2200392,
+  "sha256": "5ab14ccd2719f3295a7395e6c479891764d1edf24b868ca7980bc1418d7ddf90"
+ },
+ "pictureStreet": {
+  "file": ".scratch/qa/025/street-cap16-1.png",
+  "bytes": 861587,
+  "sha256": "f9343d8878423a60d5820612a59ba49a5a792612f621c7205fab13fb3a3e11f3"
+ },
+ "results": {
+  "run": {
+   "solver": "gpu-webgl2",
+   "package": {
+    "siteId": "paiporta-domain",
+    "inputsSha256": "b8e06cf2b3d3ede333cf43cdc8570aec8e10fd4948717f2452ca69467c6ece2f"
+   },
+   "inputsSha256": "77bf2049ecb8c04cadcc865c3f2668f97f0e40de574ace178b31e0905780c2f4",
+   "scenario": null,
+   "grid": {
+    "westE": 717000,
+    "northN": 4369500,
+    "cellSize": 5,
+    "nx": 1200,
+    "ny": 800
+   },
+   "stabiliserDepth": 10,
+   "depthCap": 16,
+   "arrivalDepth": 0.1,
+   "runId": "flood-gpu-1-0",
+   "identity": "fa40fb8e10715817d2f8cb673a20dcc8bf1229714d79e50863c7f43afdc89127",
+   "stamp": {
+    "runId": "flood-gpu-1-0",
+    "steps": 10750,
+    "time": 3003.1844984538334
+   }
+  },
+  "features": 14788,
+  "ms": 29.5,
+  "sha256": "83c88aa8f70aa8f6855fdea9ed994d63f60bfe9070f5088c8b99241b6f26f811"
+ },
+ "tableCounts": {
+  "features": 14788,
+  "byLayerAndStatus": {
+   "buildings": {
+    "read": 8890,
+    "read in its outline": 67,
+    "no cell": 2,
+    "enclosed": 13
+   },
+   "roads": {
+    "read": 5805,
+    "under solids": 11
+   }
+  },
+  "withALargestDepth": 14762
+ },
+ "fields": {
+  "stamp": {
+   "runId": "flood-gpu-1-0",
+   "steps": 10750,
+   "time": 3003.1844984538334
+  },
+  "largest": "6d7e961544e74952608e76f440a3722edb1baad5ef3f09c1699901769a48d475",
+  "arrival": "4b44a8cb74ca34db7f5a41a65b2867a40fbfa0949506112ac5e79efcac5e048c"
+ },
+ "memoryAtEnd": {
+  "heap": {
+   "usedJSHeapSize": 1557223498,
+   "totalJSHeapSize": 1663846886,
+   "jsHeapSizeLimit": 4395630592
+  },
+  "giro3d": {
+   "gpuMemory": 55941576,
+   "cpuMemory": 55941576
+  },
+  "giroRenderer": {
+   "geometries": 34243,
+   "textures": 165
+  },
+  "labRenderer": {
+   "attributes": 2,
+   "attributesSize": 15360000,
+   "geometries": 2,
+   "indexAttributes": 1,
+   "indexAttributesSize": 22992024,
+   "indirectStorageAttributes": 0,
+   "indirectStorageAttributesSize": 0,
+   "programs": 17,
+   "programsSize": 78511,
+   "readbackBuffers": 0,
+   "readbackBuffersSize": 0,
+   "renderTargets": 8,
+   "storageAttributes": 0,
+   "storageAttributesSize": 0,
+   "textures": 10,
+   "texturesSize": 57900240,
+   "uniformBuffers": 30,
+   "uniformBuffersSize": 1488,
+   "total": 96332263
+  }
+ },
+ "heapUsageAtEnd": {
+  "usedSize": 421238072,
+  "totalSize": 526925824,
+  "embedderHeapUsedSize": 46754648,
+  "backingStorageSize": 1140885990
+ },
+ "status": "ready: paiporta-domain in EPSG:25830; 36029 parts, 5816 roads; flood 1200 x 800 cells of 5 m on WebGL 2; three r187; water lab",
+ "loadAtEnd": {
+  "loadAverage1m5m15m": [
+   4.46435546875,
+   4.01171875,
+   6.810546875
+  ],
+  "logicalCpus": 10,
+  "at": "2026-11-25T08:50:45.115Z"
+ },
+ "blockSeconds": 91.326
+}

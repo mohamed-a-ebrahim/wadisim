@@ -1,0 +1,65 @@
+{
+  "comment": "Expected values of the site valkenburg-pilot for the verification driver (bench/verify.mjs). The driver, the viewer and the modules name no site; what is specific to this site is here, and bench/expected.mjs derives the rest from the package files, independently of the engine code. Moved from experiments/004-scene/expected.json in step 2b session 2; the values are unchanged.",
+  "siteId": "valkenburg-pilot",
+  "counts": {
+    "buildings": 1488,
+    "building_parts": 1492,
+    "roads": 625
+  },
+  "knownFeatures": [
+    {
+      "id": "NL.IMBAG.Pand.0994100002010693",
+      "note": "one part",
+      "solids": [
+        {
+          "base": 67.904,
+          "top": 71.824
+        }
+      ]
+    },
+    {
+      "id": "NL.IMBAG.Pand.0994100002043517",
+      "note": "three parts",
+      "solids": [
+        {
+          "base": 74.393,
+          "top": 85.58
+        },
+        {
+          "base": 74.393,
+          "top": 78.913
+        },
+        {
+          "base": 74.393,
+          "top": 85.844
+        }
+      ]
+    },
+    {
+      "id": "NL.IMBAG.Pand.0994100002018502",
+      "note": "published roof values missing; drawn from its part like any other",
+      "solids": [
+        {
+          "base": 85.588,
+          "top": 89.284
+        }
+      ]
+    }
+  ],
+  "sampleEvery": 5,
+  "pointerSampleEvery": 6,
+  "controlPoints": {
+    "terrainCells": 200,
+    "minDistanceFromSolidsM": 5,
+    "solidVertices": 50,
+    "seed": 20261113
+  },
+  "toleranceM": 0.0001,
+  "views": {
+    "close": {
+      "e": 186330,
+      "n": 319560,
+      "note": "the middle of the old town, for the close oblique screenshot"
+    }
+  }
+}

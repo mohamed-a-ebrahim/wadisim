@@ -1,0 +1,152 @@
+{
+ "what": "experiment 019: block \"cost\" on webgpu, hidden page; times indicative",
+ "startedAt": "2026-11-22T08:03:12.639Z",
+ "madeBy": {
+  "recordedAt": "2026-11-22T08:03:12.640Z",
+  "node": "24.18.0",
+  "nodePath": "/opt/homebrew/Cellar/node@24/24.18.0/bin/node",
+  "nodePinned": "24.18.0",
+  "v8": "13.6.233.17-node.50",
+  "platform": "darwin arm64",
+  "osRelease": "27.2.0",
+  "cpu": "Apple M4",
+  "commit": "ae42928f64cb83955933dfe553426722fe8d1acc",
+  "treeClean": false,
+  "changed": [
+   "?? experiments/019-coupling/results/node-link.json",
+   "?? experiments/019-coupling/results/slice-webgl2-run.json",
+   "?? experiments/019-coupling/results/slice-webgpu-run.json"
+  ],
+  "changedCount": 3,
+  "options": {
+   "backend": "webgpu",
+   "factor": "1",
+   "limit": "10",
+   "name": "run",
+   "results": "experiments/019-coupling/results",
+   "keep": ".scratch/019",
+   "block": "cost"
+  },
+  "browser": "Chrome/157.0.8103.38"
+ },
+ "options": {
+  "backend": "webgpu",
+  "factor": "1",
+  "limit": "10",
+  "name": "run",
+  "results": "experiments/019-coupling/results",
+  "keep": ".scratch/019",
+  "block": "cost"
+ },
+ "run": {
+  "comment": "The flood-the-streets run of sessions 2 to 6 with its inflow stretch following the bed (experiment 017, task A.3; open question 25). The inflow takes the unbroken run of cells of the package's north row that contains the row's lowest cell and whose bed lies no more than 3.0 m above it: columns 467 to 529, given here as E from the west edge of the first cell to the east edge of the last. Everything else is the run file of sessions 2 to 6, experiments/009-flood-module/runs/paiporta-pilot.json, which stays as it is: the lines of D-044 are tied to it.",
+  "siteId": "paiporta-pilot",
+  "inflow": {
+   "edge": "north",
+   "from": 722067,
+   "to": 722130,
+   "discharge": 3200,
+   "rampSeconds": 120
+  },
+  "outflow": "all",
+  "depthCap": 10,
+  "stabiliserDepth": 10,
+  "manning": 0.035,
+  "fullExtentSimulatedSeconds": 3000
+ },
+ "runFile": "experiments/017-coupling-design/runs/paiporta-pilot-bed-inflow.json",
+ "scenarioFile": "street-barrier.json",
+ "factor": 1,
+ "arrivalDepth": 0.1,
+ "underWaterDepth": 0.3,
+ "stoppedAtLimit": false,
+ "browser": "Chrome/157.0.8103.38",
+ "cases": [
+  {
+   "fourthPass": false,
+   "hostLoop": "stopped",
+   "pageHidden": "hidden",
+   "state": {
+    "runId": "flood-gpu-1-0",
+    "steps": 0,
+    "time": 0,
+    "running": false,
+    "stopped": null,
+    "ratio": null,
+    "stepsLastFrame": 0,
+    "pace": {
+     "kind": "ratio",
+     "simulatedPerSecond": 60,
+     "maxStepsPerFrame": 30
+    },
+    "timeStep": 0.0706746288284613,
+    "cellSize": 1,
+    "cells": 1000000,
+    "blockedCells": 406558,
+    "memoryBytes": 44238676,
+    "intervalReads": 0,
+    "waterTriangles": 1996002
+   },
+   "warmUpWallSeconds": 1.403,
+   "msPerStep": [
+    0.259765625,
+    0.2646484375,
+    0.2682617187492724,
+    0.2600585937507276,
+    0.2699218750003638
+   ],
+   "medianMsPerStep": 0.2646484375,
+   "memoryBytes": 44238676
+  },
+  {
+   "fourthPass": true,
+   "hostLoop": "stopped",
+   "pageHidden": "hidden",
+   "state": {
+    "runId": "flood-gpu-1-0",
+    "steps": 0,
+    "time": 0,
+    "running": false,
+    "stopped": null,
+    "ratio": null,
+    "stepsLastFrame": 0,
+    "pace": {
+     "kind": "ratio",
+     "simulatedPerSecond": 60,
+     "maxStepsPerFrame": 30
+    },
+    "timeStep": 0.0706746288284613,
+    "cellSize": 1,
+    "cells": 1000000,
+    "blockedCells": 406558,
+    "memoryBytes": 60302740,
+    "intervalReads": 0,
+    "waterTriangles": 1996002
+   },
+   "warmUpWallSeconds": 2.002,
+   "msPerStep": [
+    0.39892578125,
+    0.3838867187505457,
+    0.36767578125,
+    0.3848632812505457,
+    0.3908203125001819
+   ],
+   "medianMsPerStep": 0.3848632812505457,
+   "readMs": [
+    11.5,
+    6.5,
+    5.8999999994412065,
+    6.5,
+    7.1000000005587935
+   ],
+   "medianReadMs": 6.5,
+   "memoryBytes": 60302740
+  }
+ ],
+ "fourthPassAdds": {
+  "msPerStep": 0.1202148437505457,
+  "share": 0.4542435424374862,
+  "memoryBytes": 16064064
+ },
+ "elapsedSeconds": 9.331
+}

@@ -1,0 +1,11 @@
+{
+  // The kernel is type-checked on its own, with no DOM lib and no ambient type
+  // packages. `document`, `window`, `navigator.gpu`, `process` and `Buffer` do not
+  // exist here, so using them is a compile error (hard rule 2).
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2022"],
+    "types": []
+  },
+  "include": ["**/*.ts"]
+}

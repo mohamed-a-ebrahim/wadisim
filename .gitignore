@@ -1,0 +1,30 @@
+# Raw data is large and does not go into git
+data/raw/*
+!data/raw/.gitkeep
+
+# Site packages are rebuilt from raw data by the pipeline, not committed
+data/processed/*
+!data/processed/.gitkeep
+
+# Temporary files and review layers (hard rule 1)
+.scratch/
+
+# The lab's own environment (ADR-006 amendment 2): npm cache, uv cache and the
+# pinned Chrome for Testing. Rebuilt by npm, uv and bench/get_chrome.mjs.
+.lab/
+
+node_modules/
+dist/
+.DS_Store
+
+# Python environment for tools/ (rebuilt from tools/uv.lock)
+.venv/
+__pycache__/
+*.pyc
+
+# Written by tools/demo.py for the package it built: it names that package
+# (ADR-012), so it is right on one machine only.
+data/scenarios/valkenburg-pilot/
+
+# The public copy, made by tools/export_public.py (D-092); it has its own history
+release/

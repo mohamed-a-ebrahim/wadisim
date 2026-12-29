@@ -1,0 +1,500 @@
+{
+  "siteId": "paiporta-pilot",
+  "packageVersion": 1,
+  "files": {
+    "building_parts.json": {
+      "bytes": 3302002,
+      "sha256": "3d75893fcb748ccd5bff83a1f42c9169406c3f409f8ee1c44156b7d05573c7a6"
+    },
+    "buildings.json": {
+      "bytes": 1331937,
+      "sha256": "eb23d3fe945f63e8f13e8182638737c5c53845971ca877fdf9e9516c71ab8066"
+    },
+    "network.json": {
+      "bytes": 302639,
+      "sha256": "8b7e23d82e63ee3e1c0e1e3d3cb3404a95cdd250c950cc1613cb0e01fd0ff83f"
+    },
+    "parcels.json": {
+      "bytes": 880416,
+      "sha256": "f00861736c72cbfafb6dff042b3dc725fd8fc09a139251f74a04413ef143df22"
+    },
+    "roads.json": {
+      "bytes": 160457,
+      "sha256": "f348d223b118e7a554452dcfe7217b85479362bad1e3bba3d5a36750e5caa03c"
+    },
+    "site.json": {
+      "bytes": 22839,
+      "sha256": "072248538b5b63df1034b8d7b875d72076e672c880d19dfd58488f879ed423f8"
+    },
+    "terrain-cog.tif": {
+      "bytes": 2577029,
+      "sha256": "9e05cafc99284c1e8e62f7a95dd5c1613319db1517bcf2f529ff50c57d3847cb"
+    },
+    "terrain-mask.u8": {
+      "bytes": 1000000,
+      "sha256": "fb8b96e4c007e2a1f5ba555cce7d1f7d644de5d8cc35d5c22f5dba5a742429d2"
+    },
+    "terrain.f32": {
+      "bytes": 4000000,
+      "sha256": "cf6ca59f9b16015ace171395d13ddad6913375dbf9299fceec878df992d5fdb5"
+    }
+  },
+  "terrainCog": {
+    "file": "terrain-cog.tif",
+    "problems": [],
+    "tileSize": [
+      512,
+      512
+    ],
+    "overviews": {
+      "factors": [
+        2
+      ],
+      "resampling": "the mean of the cells"
+    }
+  },
+  "contractErrors": [],
+  "terrain": {
+    "grid": {
+      "nx": 1000,
+      "ny": 1000,
+      "cellSize": 1.0
+    },
+    "extentEqualsTheBox": true,
+    "minHeight": 14.263168334960938,
+    "maxHeight": 28.568025588989258,
+    "maskClasses": [
+      {
+        "value": 0,
+        "label": "as published"
+      },
+      {
+        "value": 1,
+        "label": "as published, cell centre under a building part footprint: interpolated by the publisher (reasoned, not known)"
+      }
+    ],
+    "maskCellCounts": {
+      "0": 592791,
+      "1": 407209
+    },
+    "maskCountsMatchTheManifest": true,
+    "originInsideTheBox": true
+  },
+  "layers": {
+    "buildings": {
+      "count": 1638,
+      "geometry": "multipolygon",
+      "sortedByIdentity": true,
+      "coordinatesOnMillimetre": true,
+      "invalidPolygons": [],
+      "ringsWithWrongDirection": 0,
+      "withHoles": 196,
+      "polygons": 1808,
+      "featuresOfSeveralPolygons": {
+        "count": 163,
+        "mostPolygonsInOneFeature": 3,
+        "identities": [
+          "1776918YJ2617N",
+          "1777205YJ2617N",
+          "1777209YJ2617N",
+          "1877907YJ2617N",
+          "1974901YJ2617S",
+          "2074909YJ2627S",
+          "2075904YJ2627N",
+          "2075907YJ2627N",
+          "2076604YJ2627N",
+          "2076606YJ2627N",
+          "2076612YJ2627N",
+          "2076617YJ2627N",
+          "2076910YJ2627N",
+          "2076925YJ2627N",
+          "2077810YJ2627N",
+          "2077812YJ2627N",
+          "2077813YJ2627N",
+          "2077913YJ2627N",
+          "2077914YJ2627N",
+          "2077916YJ2627N",
+          "2077917YJ2627N",
+          "2077919YJ2627N",
+          "2077921YJ2627N",
+          "2077924YJ2627N",
+          "2077926YJ2627N",
+          "2171602YJ2627S",
+          "2172303YJ2627S",
+          "2174606YJ2627S",
+          "2175903YJ2627N",
+          "2175904YJ2627N",
+          "2175905YJ2627N",
+          "2175908YJ2627N",
+          "2175914YJ2627N",
+          "2176802YJ2627N",
+          "2176805YJ2627N",
+          "2176810YJ2627N",
+          "2176811YJ2627N",
+          "2176812YJ2627N",
+          "2176815YJ2627N",
+          "2176904YJ2627N",
+          "2176906YJ2627N",
+          "2176919YJ2627N",
+          "2176932YJ2627N",
+          "2176934YJ2627N",
+          "2177606YJ2627N",
+          "2177616YJ2627N",
+          "2177617YJ2627N",
+          "2177621YJ2627N",
+          "2177904YJ2627N",
+          "2177905YJ2627N",
+          "2177908YJ2627N",
+          "2177916YJ2627N",
+          "2177918YJ2627N",
+          "2177920YJ2627N",
+          "2177921YJ2627N",
+          "2177928YJ2627N",
+          "2177929YJ2627N",
+          "2177936YJ2627N",
+          "2178803YJ2627N",
+          "2178804YJ2627N"
+        ]
+      },
+      "featuresWhosePolygonsOverlap": {
+        "count": 0,
+        "list": []
+      },
+      "featuresWhosePolygonsShareABoundaryLine": {
+        "count": 0,
+        "list": []
+      },
+      "entirelyInsideTheBox": 1609,
+      "crossingTheBoxEdge": 29,
+      "entirelyOutsideTheBox": 0,
+      "missingValues": {
+        "constructionYear": 1,
+        "currentUse": 2
+      },
+      "relations": {
+        "parcel": {
+          "to": "parcels",
+          "withATarget": 1638,
+          "distinctTargets": 1638
+        }
+      }
+    },
+    "building_parts": {
+      "count": 7137,
+      "geometry": "polygon",
+      "sortedByIdentity": true,
+      "coordinatesOnMillimetre": true,
+      "invalidPolygons": [],
+      "ringsWithWrongDirection": 0,
+      "withHoles": 342,
+      "entirelyInsideTheBox": 7033,
+      "crossingTheBoxEdge": 66,
+      "entirelyOutsideTheBox": 38,
+      "relations": {
+        "building": {
+          "to": "buildings",
+          "withATarget": 7137,
+          "distinctTargets": 1638
+        }
+      }
+    },
+    "parcels": {
+      "count": 1745,
+      "geometry": "multipolygon",
+      "sortedByIdentity": true,
+      "coordinatesOnMillimetre": true,
+      "invalidPolygons": [],
+      "ringsWithWrongDirection": 0,
+      "withHoles": 0,
+      "polygons": 1746,
+      "featuresOfSeveralPolygons": {
+        "count": 1,
+        "mostPolygonsInOneFeature": 2,
+        "identities": [
+          "2479910YJ2627N"
+        ]
+      },
+      "featuresWhosePolygonsOverlap": {
+        "count": 0,
+        "list": []
+      },
+      "featuresWhosePolygonsShareABoundaryLine": {
+        "count": 0,
+        "list": []
+      },
+      "entirelyInsideTheBox": 1680,
+      "crossingTheBoxEdge": 65,
+      "entirelyOutsideTheBox": 0
+    },
+    "roads": {
+      "count": 641,
+      "geometry": "lines",
+      "sortedByIdentity": true,
+      "coordinatesOnMillimetre": true,
+      "entirelyInsideTheBox": 641,
+      "crossingTheBoxEdge": 0,
+      "entirelyOutsideTheBox": 0,
+      "missingValues": {
+        "name": 352,
+        "area": 641
+      }
+    }
+  },
+  "solids": [
+    {
+      "layer": "building_parts",
+      "base": "hBase",
+      "top": "hTop",
+      "feature": "building",
+      "solids": 7137,
+      "features": 1638,
+      "withAMissingBaseOrTop": {
+        "count": 0,
+        "identities": []
+      },
+      "withATopEqualToTheBase": {
+        "count": 38,
+        "identities": [
+          "1777304YJ2617N_part19",
+          "1777304YJ2617N_part3",
+          "1777304YJ2617N_part4",
+          "1777304YJ2617N_part8",
+          "1972004YJ2617S_part1",
+          "1976501YJ2617N_part8",
+          "1977702YJ2617N_part10",
+          "1977702YJ2617N_part11",
+          "2171617YJ2627S_part1",
+          "2174605YJ2627S_part1",
+          "2178912YJ2627N_part3",
+          "2273818YJ2627S_part1",
+          "2274808YJ2627S_part3",
+          "2274822YJ2627S_part8",
+          "2371304YJ2627S_part4",
+          "2375120YJ2627N_part2",
+          "2375406YJ2627N_part1",
+          "2375615YJ2627N_part6",
+          "2379103YJ2627N_part4",
+          "2379911YJ2627N_part1",
+          "2379919YJ2627N_part2",
+          "2571401YJ2627S_part1",
+          "2571402YJ2627S_part1",
+          "2571403YJ2627S_part1",
+          "2571404YJ2627S_part1",
+          "2573101YJ2627S_part2",
+          "2573106YJ2627S_part5",
+          "2573119YJ2627S_part1",
+          "2671201YJ2627S_part16",
+          "2672906YJ2627S_part1",
+          "2672912YJ2627S_part1",
+          "2672920YJ2627S_part1",
+          "2672921YJ2627S_part1",
+          "2672925YJ2627S_part1",
+          "2672928YJ2627S_part1",
+          "2673409YJ2627S_part1",
+          "2673414YJ2627S_part1",
+          "2678804YJ2627N_part3"
+        ]
+      },
+      "withATopBelowTheBase": {
+        "count": 0,
+        "identities": []
+      },
+      "drawn": 7099,
+      "overlapInPlan": {
+        "minAreaM2": 0.01,
+        "pairs": 3,
+        "pairsOfDifferentFeatures": 3,
+        "pairsThatAlsoOverlapInHeight": 3,
+        "largestAreaM2": 0.026,
+        "list": [
+          {
+            "solids": [
+              "1777302YJ2617N_part5",
+              "1777303YJ2617N_part18"
+            ],
+            "features": [
+              "1777302YJ2617N",
+              "1777303YJ2617N"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.026,
+            "shareOfTheSmaller": 0.0008,
+            "overlapInHeightM": 6.0
+          },
+          {
+            "solids": [
+              "2374615YJ2627S_part1",
+              "2374616YJ2627S_part3"
+            ],
+            "features": [
+              "2374615YJ2627S",
+              "2374616YJ2627S"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.019,
+            "shareOfTheSmaller": 0.0004,
+            "overlapInHeightM": 5.931
+          },
+          {
+            "solids": [
+              "2374121YJ2627S_part3",
+              "2374122YJ2627S_part3"
+            ],
+            "features": [
+              "2374121YJ2627S",
+              "2374122YJ2627S"
+            ],
+            "sameFeature": false,
+            "areaM2": 0.012,
+            "shareOfTheSmaller": 0.0007,
+            "overlapInHeightM": 3.0
+          }
+        ]
+      },
+      "terrainAboveTheTop": {
+        "solids": 12,
+        "features": 6,
+        "wholeSolidUnderTheTerrain": 3,
+        "largestM": 0.86,
+        "solidsWithNoCellCentreInside": 131,
+        "list": [
+          {
+            "solid": "2476908YJ2627N_part2",
+            "feature": "2476908YJ2627N",
+            "cellsAboveTheTop": 7,
+            "cellsUnderTheSolid": 27,
+            "terrainAboveTheTopByM": 0.86,
+            "wholeSolidUnderTheTerrain": false
+          },
+          {
+            "solid": "2476905YJ2627N_part9",
+            "feature": "2476905YJ2627N",
+            "cellsAboveTheTop": 21,
+            "cellsUnderTheSolid": 21,
+            "terrainAboveTheTopByM": 0.838,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "2476905YJ2627N_part7",
+            "feature": "2476905YJ2627N",
+            "cellsAboveTheTop": 14,
+            "cellsUnderTheSolid": 14,
+            "terrainAboveTheTopByM": 0.785,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "2476905YJ2627N_part4",
+            "feature": "2476905YJ2627N",
+            "cellsAboveTheTop": 5,
+            "cellsUnderTheSolid": 14,
+            "terrainAboveTheTopByM": 0.674,
+            "wholeSolidUnderTheTerrain": false
+          },
+          {
+            "solid": "2476913YJ2627N_part1",
+            "feature": "2476913YJ2627N",
+            "cellsAboveTheTop": 6,
+            "cellsUnderTheSolid": 6,
+            "terrainAboveTheTopByM": 0.493,
+            "wholeSolidUnderTheTerrain": true
+          },
+          {
+            "solid": "2476913YJ2627N_part3",
+            "feature": "2476913YJ2627N",
+            "cellsAboveTheTop": 2,
+            "cellsUnderTheSolid": 18,
+            "terrainAboveTheTopByM": 0.404,
+            "wholeSolidUnderTheTerrain": false
+          },
+          {
+            "solid": "2476905YJ2627N_part2",
+            "feature": "2476905YJ2627N",
+            "cellsAboveTheTop": 2,
+            "cellsUnderTheSolid": 25,
+            "terrainAboveTheTopByM": 0.306,
+            "wholeSolidUnderTheTerrain": false
+          },
+          {
+            "solid": "2280402YJ2628S_part1",
+            "feature": "2280402YJ2628S",
+            "cellsAboveTheTop": 6,
+            "cellsUnderTheSolid": 12,
+            "terrainAboveTheTopByM": 0.162,
+            "wholeSolidUnderTheTerrain": false
+          },
+          {
+            "solid": "2280402YJ2628S_part3",
+            "feature": "2280402YJ2628S",
+            "cellsAboveTheTop": 6,
+            "cellsUnderTheSolid": 57,
+            "terrainAboveTheTopByM": 0.151,
+            "wholeSolidUnderTheTerrain": false
+          },
+          {
+            "solid": "2476905YJ2627N_part6",
+            "feature": "2476905YJ2627N",
+            "cellsAboveTheTop": 1,
+            "cellsUnderTheSolid": 9,
+            "terrainAboveTheTopByM": 0.08,
+            "wholeSolidUnderTheTerrain": false
+          },
+          {
+            "solid": "2773805YJ2627S_part10",
+            "feature": "2773805YJ2627S",
+            "cellsAboveTheTop": 1,
+            "cellsUnderTheSolid": 116,
+            "terrainAboveTheTopByM": 0.059,
+            "wholeSolidUnderTheTerrain": false
+          },
+          {
+            "solid": "2476914YJ2627N_part3",
+            "feature": "2476914YJ2627N",
+            "cellsAboveTheTop": 3,
+            "cellsUnderTheSolid": 4,
+            "terrainAboveTheTopByM": 0.054,
+            "wholeSolidUnderTheTerrain": false
+          }
+        ]
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "layer": "buildings",
+      "columns": [
+        "hGround"
+      ],
+      "marker": "hGroundFromCells",
+      "featuresMarked": 1637,
+      "features": 1638
+    },
+    {
+      "layer": "buildings",
+      "columns": [
+        "hGround"
+      ],
+      "marker": "hGroundFromInteriorPoint",
+      "featuresMarked": 1,
+      "features": 1638
+    },
+    {
+      "layer": "building_parts",
+      "columns": [
+        "hBase"
+      ],
+      "marker": "hBaseAssumed",
+      "featuresMarked": 7137,
+      "features": 7137
+    },
+    {
+      "layer": "building_parts",
+      "columns": [
+        "hTop"
+      ],
+      "marker": "hTopAssumed",
+      "featuresMarked": 7137,
+      "features": 7137
+    }
+  ],
+  "failures": []
+}

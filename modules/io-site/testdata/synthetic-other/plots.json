@@ -1,0 +1,11 @@
+{
+"layer":"plots",
+"packageVersion":1,
+"crs":"LOCAL:other",
+"count":3,
+"features":[
+{"id":"A","values":{"floors":2,"use":"home","ground":3.0,"roof":9.0,"roofAssumed":true},"geometry":[[[500002,4000012],[500008,4000012],[500008,4000018],[500002,4000018],[500002,4000012]]]},
+{"id":"B","values":{"floors":0,"use":"yard","ground":2.5,"roof":2.5,"roofAssumed":true},"geometry":[[[500012,4000002],[500018,4000002],[500018,4000008],[500012,4000008],[500012,4000002]]]},
+{"id":"C","values":{"floors":null,"use":null,"ground":3.0,"roof":null,"roofAssumed":false},"geometry":[[[500022,4000012],[500028,4000012],[500028,4000018],[500022,4000018],[500022,4000012]]]}
+]
+}

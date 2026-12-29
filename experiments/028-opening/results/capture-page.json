@@ -1,0 +1,268 @@
+{
+ "site": "valkenburg-pilot",
+ "run": "geul-50.json",
+ "scenario": "street-barriers.json",
+ "sun": "2026-06-21T13:30:00Z",
+ "views": {
+  "town": {
+   "target": {
+    "e": 186380,
+    "n": 319390,
+    "h": 69
+   },
+   "azimuthDeg": 150,
+   "elevationDeg": 35,
+   "distance": 430
+  },
+  "square": {
+   "target": {
+    "e": 186425,
+    "n": 319385,
+    "h": 69
+   },
+   "azimuthDeg": 160,
+   "elevationDeg": 42,
+   "distance": 270
+  }
+ },
+ "everySeconds": 45,
+ "lastSeconds": 2700,
+ "madeBy": {
+  "recordedAt": "2026-12-29T18:33:40.225Z",
+  "node": "24.18.0",
+  "nodePath": "/opt/homebrew/Cellar/node@24/24.18.0/bin/node",
+  "nodePinned": "24.18.0",
+  "v8": "13.6.233.17-node.50",
+  "platform": "darwin arm64",
+  "osRelease": "27.2.0",
+  "cpu": "Apple M4",
+  "commit": "ed28468787a64f591437eb65dd44ae9700d1b59a",
+  "treeClean": false,
+  "changed": [
+   " M .gitignore",
+   " M <a file not published>",
+   " M README.md",
+   " M apps/viewer-giro3d/index.html",
+   " M apps/viewer-giro3d/src/main.ts",
+   " M apps/viewer-giro3d/vite.config.ts",
+   " M apps/viewer/index.html",
+   " M apps/viewer/src/flood.ts",
+   " M apps/viewer/src/main.ts",
+   " M apps/viewer/vite.config.ts",
+   " M data/LICENSES.md",
+   " M docs/DECISIONS.md",
+   " M docs/RESUME.md",
+   " M docs/THIRD-PARTY.md",
+   " M package-lock.json",
+   " M package.json",
+   "?? LICENSE",
+   "?? data/credits/",
+   "?? data/runs/valkenburg-pilot/",
+   "?? docs/pictures/public/"
+  ],
+  "changedCount": 25,
+  "options": {
+   "what": "page"
+  }
+ },
+ "moments": [],
+ "road": {
+  "picked": {
+   "layer": "roads",
+   "id": "636364842"
+  },
+  "panel": "636364842\n\na road or path (layer roads)\n\nTHE FLOOD\n\tAs it is\tWith street-barriers\nResults at\t20 min 0 s of the flood\t20 min 0 s of the flood\nHighest water on it\t0.19 m\t0.20 m\nWater first 10 cm deep\tafter 7 min 23 s\tafter 7 min 23 s\nLength under 30 cm of water or more\t0 of 11 m\t0 of 11 m\nHow it is measured\tmeasured in the open ground along it\tmeasured in the open ground along it\n\nstreet-barriers changes its highest water by under 5 cm (+0.002 m): too small to be read as its effect.\n\nThe water reaches 10 cm at the same time.\n\nTHE TRAFFIC\n\tAs it is\tWith street-barriers\nVehicles that drove on it\t4\t4\nClosed to vehicles\tfrom 7 min 23 s, when the water first reached 10 cm on it\tfrom 7 min 23 s, when the water first reached 10 cm on it\nVehicles standing on it\t0\t0\n\nThe traffic at 20 min 0 s. It moves only as far as the flood's results have been read, so it runs a little behind the water. A road closes whole, at the first moment the water reaches it anywhere.\n\nWhat the data says about it\nWHERE YOU CLICKED\nClicked point E\t186705.223\nClicked point N\t319340.382\nClicked point height\t69.366\nCoordinates\tEPSG:28992, EPSG:5709"
+ },
+ "comparison": {
+  "noiseM": 0.05,
+  "inBoth": 2113,
+  "overNoise": 179,
+  "overNoiseByLayer": {
+   "buildings": 109,
+   "roads": 70
+  },
+  "reached": {
+   "buildings: neither": 1341,
+   "buildings: a only": 36,
+   "buildings: b only": 25,
+   "buildings: both": 86,
+   "roads: neither": 526,
+   "roads: a only": 19,
+   "roads: b only": 28,
+   "roads: both": 52
+  },
+  "onlyA": [],
+  "onlyB": [
+   {
+    "layer": "barriers",
+    "id": "barrier-square",
+    "status": "read",
+    "largestDepth": 0,
+    "arrival": null,
+    "arrivalMarked": false,
+    "cells": 99,
+    "cellsReached": 0,
+    "length": {
+     "read": 77.45609067968446,
+     "underSolids": 6.639093486830095,
+     "outside": 0,
+     "underWater": 0
+    }
+   },
+   {
+    "layer": "barriers",
+    "id": "barrier-alley",
+    "status": "read",
+    "largestDepth": 0,
+    "arrival": null,
+    "arrivalMarked": false,
+    "cells": 10,
+    "cellsReached": 0,
+    "length": {
+     "read": 10,
+     "underSolids": 6,
+     "outside": 0,
+     "underWater": 0
+    }
+   },
+   {
+    "layer": "barriers",
+    "id": "barrier-street",
+    "status": "read",
+    "largestDepth": 0,
+    "arrival": null,
+    "arrivalMarked": false,
+    "cells": 12,
+    "cellsReached": 0,
+    "length": {
+     "read": 11.999999999999998,
+     "underSolids": 5,
+     "outside": 0,
+     "underWater": 0
+    }
+   }
+  ],
+  "largestChanges": [
+   {
+    "layer": "roads",
+    "id": "445169292",
+    "a": 0,
+    "b": 1.7244359254837036,
+    "change": 1.7244359254837036,
+    "arrivalChange": null,
+    "reached": "b only"
+   },
+   {
+    "layer": "buildings",
+    "id": "NL.IMBAG.Pand.0994100002018240",
+    "a": 0.08045002073049545,
+    "b": 1.5664796829223633,
+    "change": 1.4860296621918678,
+    "arrivalChange": null,
+    "reached": "b only"
+   },
+   {
+    "layer": "buildings",
+    "id": "NL.IMBAG.Pand.0994100002012022",
+    "a": 0.6103438138961792,
+    "b": 2.0935182571411133,
+    "change": 1.483174443244934,
+    "arrivalChange": -641.0189208984375,
+    "reached": "both"
+   },
+   {
+    "layer": "buildings",
+    "id": "NL.IMBAG.Pand.0994100002019416",
+    "a": 0.32763534784317017,
+    "b": 1.8104690313339233,
+    "change": 1.4828336834907532,
+    "arrivalChange": -657.6273193359375,
+    "reached": "both"
+   },
+   {
+    "layer": "roads",
+    "id": "635724449",
+    "a": 0.5293214917182922,
+    "b": 2.0121095180511475,
+    "change": 1.4827880263328552,
+    "arrivalChange": -645.1181640625,
+    "reached": "both"
+   },
+   {
+    "layer": "buildings",
+    "id": "NL.IMBAG.Pand.0994100002012020",
+    "a": 0.4902186989784241,
+    "b": 1.9729769229888916,
+    "change": 1.4827582240104675,
+    "arrivalChange": -647.3089599609375,
+    "reached": "both"
+   },
+   {
+    "layer": "buildings",
+    "id": "NL.IMBAG.Pand.0994100002020518",
+    "a": 1.7142386436462402,
+    "b": 3.185790538787842,
+    "change": 1.4715518951416016,
+    "arrivalChange": -609.2860107421875,
+    "reached": "both"
+   },
+   {
+    "layer": "roads",
+    "id": "102295982",
+    "a": 1.0449614524841309,
+    "b": 2.448392629623413,
+    "change": 1.4034311771392822,
+    "arrivalChange": -599.1795654296875,
+    "reached": "both"
+   },
+   {
+    "layer": "buildings",
+    "id": "NL.IMBAG.Pand.0994100002018267",
+    "a": 0,
+    "b": 1.3856077194213867,
+    "change": 1.3856077194213867,
+    "arrivalChange": null,
+    "reached": "b only"
+   },
+   {
+    "layer": "roads",
+    "id": "635724481",
+    "a": 0,
+    "b": 1.1633057594299316,
+    "change": 1.1633057594299316,
+    "arrivalChange": null,
+    "reached": "b only"
+   },
+   {
+    "layer": "buildings",
+    "id": "NL.IMBAG.Pand.0994100002015970",
+    "a": 1.0582802295684814,
+    "b": 0,
+    "change": -1.0582802295684814,
+    "arrivalChange": null,
+    "reached": "a only"
+   },
+   {
+    "layer": "roads",
+    "id": "635781333",
+    "a": 0.05989355966448784,
+    "b": 1.073299765586853,
+    "change": 1.0134062059223652,
+    "arrivalChange": null,
+    "reached": "b only"
+   }
+  ]
+ },
+ "building": {
+  "feature": {
+   "layer": "buildings",
+   "id": "NL.IMBAG.Pand.0994100002018240"
+  },
+  "position": {
+   "e": 186222.069,
+   "n": 319567.12766666664,
+   "h": 77.75700378417969
+  },
+  "panel": "NL.IMBAG.Pand.0994100002018240\n\na building (layer buildings)\n\nTHE FLOOD\n\tAs it is\tWith street-barriers\nResults at\t45 min 0 s of the flood\t45 min 0 s of the flood\nHighest water beside it\t0.08 m\t1.57 m\nWater first 10 cm deep\tnot reached\tafter 33 min 49 s\nHow it is measured\tmeasured in the open ground along it\tmeasured in the open ground along it\n\nstreet-barriers changes its highest water by +1.49 m.\n\nThe water reaches 10 cm only with street-barriers.\n\nHighest water beside a building: the deepest water in the flood grid's cells along its walls during the flood. It is not the depth at its door or inside it.\n\nWhat the data says about it\nWHERE YOU CLICKED\nClicked point E\t186222.069\nClicked point N\t319567.128\nClicked point height\t77.757\nCoordinates\tEPSG:28992, EPSG:5709"
+ }
+}

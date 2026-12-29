@@ -1,0 +1,176 @@
+{
+  "packageVersion": 1,
+  "siteId": "synthetic",
+  "frame": {
+    "horizontalCrs": "LOCAL:synthetic",
+    "verticalDatum": "LOCAL:synthetic-height",
+    "units": "metre",
+    "origin": {
+      "e": 1000,
+      "n": 2000,
+      "h": 0
+    },
+    "bbox": {
+      "minE": 990,
+      "minN": 1990,
+      "maxE": 1010,
+      "maxN": 2010
+    }
+  },
+  "terrain": {
+    "file": "terrain.f32",
+    "maskFile": "terrain-mask.u8",
+    "westE": 990,
+    "northN": 2010,
+    "cellSize": 5,
+    "nx": 4,
+    "ny": 4,
+    "source": "made by hand: height = 10 + row + 0.25 * column",
+    "fill": {
+      "method": "none",
+      "parameters": {}
+    },
+    "maskClasses": [
+      {
+        "value": 0,
+        "label": "measured"
+      },
+      {
+        "value": 1,
+        "label": "filled under a part"
+      },
+      {
+        "value": 2,
+        "label": "filled elsewhere"
+      }
+    ],
+    "encoding": "Float32, little-endian, row-major, row 0 northernmost, column 0 westernmost, no header, metres on the frame's vertical datum",
+    "maskEncoding": "Uint8, row-major, same grid as the terrain, no header",
+    "maskCellCounts": {
+      "0": 8,
+      "1": 4,
+      "2": 4
+    }
+  },
+  "layers": [
+    {
+      "name": "buildings",
+      "file": "buildings.json",
+      "geometry": "polygon",
+      "count": 2,
+      "identity": {
+        "source": "identificatie"
+      },
+      "columns": [
+        {
+          "name": "hGround",
+          "kind": "number"
+        },
+        {
+          "name": "hRoof70p",
+          "kind": "number"
+        },
+        {
+          "name": "hRoofMin",
+          "kind": "number"
+        },
+        {
+          "name": "hRoofMax",
+          "kind": "number"
+        },
+        {
+          "name": "pointCloudSource",
+          "kind": "category"
+        },
+        {
+          "name": "pointCloudYear",
+          "kind": "number"
+        },
+        {
+          "name": "constructionYear",
+          "kind": "number"
+        },
+        {
+          "name": "status",
+          "kind": "category"
+        },
+        {
+          "name": "crossesBoxEdge",
+          "kind": "boolean"
+        }
+      ]
+    },
+    {
+      "name": "building_parts",
+      "file": "building_parts.json",
+      "geometry": "polygon",
+      "count": 3,
+      "identity": {
+        "source": "part id"
+      },
+      "columns": [
+        {
+          "name": "hBase",
+          "kind": "number",
+          "unit": "m"
+        },
+        {
+          "name": "hTop",
+          "kind": "number",
+          "unit": "m"
+        }
+      ],
+      "relations": [
+        {
+          "name": "building",
+          "to": "buildings"
+        }
+      ]
+    },
+    {
+      "name": "roads",
+      "file": "roads.json",
+      "geometry": "lines",
+      "count": 1,
+      "identity": {
+        "source": "way id"
+      },
+      "columns": [
+        {
+          "name": "highway",
+          "kind": "category"
+        },
+        {
+          "name": "name",
+          "kind": "category"
+        },
+        {
+          "name": "cut",
+          "kind": "boolean"
+        },
+        {
+          "name": "closedRing",
+          "kind": "boolean"
+        },
+        {
+          "name": "area",
+          "kind": "category"
+        }
+      ]
+    }
+  ],
+  "solids": [
+    {
+      "layer": "building_parts",
+      "base": "hBase",
+      "top": "hTop",
+      "feature": "building"
+    }
+  ],
+  "assumptions": [],
+  "provenance": {
+    "toolVersion": "made by hand",
+    "inputs": [],
+    "licensesRef": "none: made by hand for the tests of modules/io-site"
+  }
+}

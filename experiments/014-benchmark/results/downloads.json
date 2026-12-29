@@ -1,0 +1,30 @@
+{
+ "what": "experiment 014, task C.1: the benchmark's raw files",
+ "files": [
+  {
+   "path": "data/raw/benchmark-ea2d/Benchmarking_Model_Data.zip",
+   "url": "https://assets.publishing.service.gov.uk/media/6033a9bbd3bf7f72182e99ca/Benchmarking_Model_Data.zip",
+   "how": "copied from .lab/docs-012/data/Benchmarking_Model_Data.zip, SHA-256 checked first",
+   "bytes": 52456734,
+   "sha256": "388c2789570e5975fe909033e34bedbe5d7bde5e6d7f9b7d7c1eaf04e58bc732"
+  },
+  {
+   "path": "data/raw/benchmark-ea2d/lisflood-fp-8.0/ea4.zip",
+   "url": "https://zenodo.org/api/records/4661888/files/ea4.zip/content",
+   "status": 200,
+   "how": "fetched whole",
+   "fetchedAt": "2026-11-18T17:49:03+00:00",
+   "bytes": 16849162,
+   "sha256": "ea6d2cd7599beafbfcec1db37ff3129e71850f61e724e5b148c8bc153da18bf2"
+  },
+  {
+   "path": "data/raw/benchmark-ea2d/lisflood-fp-8.0/ea5.zip",
+   "url": "https://zenodo.org/api/records/4661888/files/ea5.zip/content",
+   "status": 200,
+   "how": "fetched whole",
+   "fetchedAt": "2026-11-18T17:49:35+00:00",
+   "bytes": 73741528,
+   "sha256": "039ba8ef155e1b6ccd8066ac7f81e4a743c05cbb5742640912b5774551c4e140"
+  }
+ ]
+}

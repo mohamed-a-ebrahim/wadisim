@@ -1,0 +1,88 @@
+{
+ "what": "experiment 011, task B.4: the runs side by side. Stations 10 to 74 only: the first ten hold the inflow row and a side cut in the right bank, the last three the outflow edge",
+ "sectionBelowTheLowerBankM2": {
+  "smallest": 262.6599225997925,
+  "median": 385.0057096481323,
+  "largest": 434.9839401245117
+ },
+ "runs": {
+  "b4-q800-free": {
+   "dischargeM3S": 800,
+   "outflow": "critical flow, relaxed",
+   "manning": 0.035,
+   "largestChangeOfDepthOverTheLast100SecondsM": 0.020289833210830055,
+   "wetCells10cm": 46072,
+   "outsideTheChannel": 46,
+   "againstABuilding": 28,
+   "outsideTheChannelFromStation10": 0,
+   "freeboardM": {
+    "least": 1.5978677868843079,
+    "atStation": 40,
+    "atChainageM": 400.0,
+    "median": 2.6928278878331184,
+    "largest": 3.569725513458252
+   },
+   "stationsOvertopped": [],
+   "largestDepthM": {
+    "median": 4.1436309814453125,
+    "largest": 4.631241321563721
+   },
+   "meanSpeedMS": {
+    "median": 3.8807736547510627,
+    "smallest": 3.2006205650624766,
+    "largest": 4.580343211121851
+   },
+   "largestSpeedMS": 5.9366735338608665,
+   "wettedSectionM2": {
+    "median": 194.46179515123367,
+    "smallest": 159.19721618294716,
+    "largest": 233.52052474021912
+   },
+   "dischargeOverMedianSectionMS": 4.113918620250507,
+   "freeboardAtTheLastStationM": 2.518247210420668
+  },
+  "b4-q1600-free": {
+   "dischargeM3S": 1600,
+   "outflow": "critical flow, relaxed",
+   "manning": 0.035,
+   "largestChangeOfDepthOverTheLast100SecondsM": 0.017878397602087343,
+   "wetCells10cm": 50141,
+   "outsideTheChannel": 711,
+   "againstABuilding": 141,
+   "outsideTheChannelFromStation10": 389,
+   "freeboardM": {
+    "least": -0.12429918348789215,
+    "atStation": 44,
+    "atChainageM": 440.0,
+    "median": 0.940558671951294,
+    "largest": 1.942868947982788
+   },
+   "stationsOvertopped": [
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+   ],
+   "largestDepthM": {
+    "median": 5.900920391082764,
+    "largest": 6.315102577209473
+   },
+   "meanSpeedMS": {
+    "median": 4.92761684498058,
+    "smallest": 4.162102032891972,
+    "largest": 5.948970628813648
+   },
+   "largestSpeedMS": 10.005130704623149,
+   "wettedSectionM2": {
+    "median": 301.48370385169983,
+    "smallest": 244.44540852308273,
+    "largest": 352.3418502211571
+   },
+   "dischargeOverMedianSectionMS": 5.307086185948683,
+   "freeboardAtTheLastStationM": 0.8847190840169787
+  }
+ }
+}

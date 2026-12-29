@@ -1,0 +1,23 @@
+{
+  "comment": "Whose data the site is drawn from, as the viewers show it on the screen. The wording of each credit is data/LICENSES.md's, rows 9 to 12.",
+  "credits": [
+    {
+      "what": "Buildings",
+      "credit": "Dirección General del Catastro (Ministerio de Hacienda), author and owner of the information",
+      "licence": "the Cadastre's own INSPIRE licence",
+      "url": "https://www.catastro.hacienda.gob.es/webinspire/documentos/Licencia.pdf"
+    },
+    {
+      "what": "Roads",
+      "credit": "© OpenStreetMap contributors",
+      "licence": "ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "what": "Terrain",
+      "credit": "MDT 1 m 2015 CC BY 4.0 © Institut Cartogràfic Valencià, Generalitat. Producto derivado de LIDAR-PNOA 2015 CC-BY 4.0 scne.es",
+      "licence": "CC BY 4.0",
+      "url": "https://icv.gva.es/es/condiciones-de-uso-de-la-geoinformacion-icv"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+ "what": "experiment 025: the domain on the flood Float64 reference, and its link, in Node",
+ "madeBy": {
+  "recordedAt": "2026-11-25T08:46:32.606Z",
+  "node": "24.18.0",
+  "nodePath": "/opt/homebrew/Cellar/node@24/24.18.0/bin/node",
+  "nodePinned": "24.18.0",
+  "v8": "13.6.233.17-node.50",
+  "platform": "darwin arm64",
+  "osRelease": "27.2.0",
+  "cpu": "Apple M4",
+  "commit": "be194cd36af643e75e4c5d0781d56c3bce81ce94",
+  "treeClean": false,
+  "changed": [
+   " M <a file not published>",
+   " M data/LICENSES.md",
+   "?? experiments/025-extent/",
+   "?? tools/sites/paiporta-domain/"
+  ],
+  "changedCount": 4,
+  "options": {
+   "until": 400,
+   "limitMinutes": 10,
+   "factor": 5,
+   "runPath": "experiments/025-extent/runs/paiporta-domain-ravine-3200.json",
+   "name": "reference"
+  }
+ },
+ "options": {
+  "until": 400,
+  "limitMinutes": 10,
+  "factor": 5,
+  "runPath": "experiments/025-extent/runs/paiporta-domain-ravine-3200.json",
+  "name": "reference"
+ },
+ "loadSeconds": 0.327,
+ "linkSeconds": 0.346,
+ "grid": {
+  "westE": 717000,
+  "northN": 4369500,
+  "cellSize": 5,
+  "nx": 1200,
+  "ny": 800
+ },
+ "blockedCells": 108919,
+ "blockedSha256": "1b2e5535975738b76483d578f35bfb2c8fa7eb09c770f1a8332d8d1bf17368bb",
+ "statuses": {
+  "buildings": {
+   "read": 8890,
+   "read in its outline": 67,
+   "no cell": 2,
+   "enclosed": 13
+  },
+  "roads": {
+   "read": 5805,
+   "under solids": 11
+  }
+ },
+ "firstStep": 0.35337314414230653,
+ "stopped": {
+  "runId": "flood-reference-1-0",
+  "steps": 210,
+  "time": 74.20836026988478,
+  "depth": 10.003511367487736,
+  "depthCap": 10
+ },
+ "stoppedAtLimit": false,
+ "end": {
+  "runId": "flood-reference-1-0",
+  "steps": 210,
+  "time": 74.20836026988478,
+  "deepest": 10.003511367487736,
+  "at": {
+   "col": 0,
+   "row": 188,
+   "e": 717002.5,
+   "n": 4368557.5,
+   "bed": 33.52054214477539
+  },
+  "volumes": {
+   "inflow": 73425.07638931274,
+   "rain": 0,
+   "stored": 63796.05735955259,
+   "out": 9629.019029760097,
+   "clamped": 0,
+   "balance": -5.820766091346741e-11
+  }
+ },
+ "trace": [
+  {
+   "steps": 25,
+   "time": 8.834328603557664,
+   "deepest": 3.9629333818236514,
+   "at": {
+    "col": 0,
+    "row": 188,
+    "e": 717002.5,
+    "n": 4368557.5,
+    "bed": 33.52054214477539
+   },
+   "volumes": {
+    "inflow": 1040.6046867370605,
+    "rain": 0,
+    "stored": 1040.6046867370605,
+    "out": 0,
+    "clamped": 0,
+    "balance": 0
+   }
+  },
+  {
+   "steps": 125,
+   "time": 44.17164301778843,
+   "deepest": 8.391503597374083,
+   "at": {
+    "col": 0,
+    "row": 188,
+    "e": 717002.5,
+    "n": 4368557.5,
+    "bed": 33.52054214477539
+   },
+   "volumes": {
+    "inflow": 26015.120601654053,
+    "rain": 0,
+    "stored": 23820.441387080482,
+    "out": 2194.679214573597,
+    "clamped": 0,
+    "balance": 2.546585164964199e-11
+   }
+  },
+  {
+   "steps": 210,
+   "time": 74.20836026988478,
+   "deepest": 10.003511367487736,
+   "at": {
+    "col": 0,
+    "row": 188,
+    "e": 717002.5,
+    "n": 4368557.5,
+    "bed": 33.52054214477539
+   },
+   "volumes": {
+    "inflow": 73425.07638931274,
+    "rain": 0,
+    "stored": 63796.05735955259,
+    "out": 9629.019029760097,
+    "clamped": 0,
+    "balance": -5.820766091346741e-11
+   }
+  }
+ ],
+ "wallSeconds": 2.042
+}

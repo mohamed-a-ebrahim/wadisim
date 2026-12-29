@@ -1,0 +1,9 @@
+{
+  "comment": "The pinned Chrome for Testing every browser check and measurement runs on (ADR-006 amendment 2). The address is from the official availability data, https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json. Fetch it with: node bench/get_chrome.mjs",
+  "version": "157.0.8103.38",
+  "platform": "mac-arm64",
+  "url": "https://storage.googleapis.com/chrome-for-testing-public/157.0.8103.38/mac-arm64/chrome-mac-arm64.zip",
+  "bytes": 196562867,
+  "sha256": "3406b38b52b7d341d74450eb7b369be038c9fec9894c8b8a9e9e9f97333caf2f",
+  "executable": "chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing"
+}

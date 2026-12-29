@@ -1,0 +1,32 @@
+{
+ "what": "experiment 009, task B.1: the stability limit of an edge cell in a three-number model; reasoned, not measured",
+ "alpha": 0.7,
+ "depthCapM": 10,
+ "rows": [
+  {
+   "what": "an inner cell: 8 faces, no edge term",
+   "s": 0.7069999999999773,
+   "depthAtTheFixedStepM": 10.200999999999345
+  },
+  {
+   "what": "edge cell, experiment 008: critical flow of its own depth at once",
+   "s": 0.6034999999999887,
+   "depthAtTheFixedStepM": 7.432903061224213
+  },
+  {
+   "what": "edge cell, relaxed 0.5",
+   "s": 0.736999999999974,
+   "depthAtTheFixedStepM": 11.085081632652283
+  },
+  {
+   "what": "edge cell, relaxed 0.2",
+   "s": 0.7889999999999683,
+   "depthAtTheFixedStepM": 12.704510204080613
+  },
+  {
+   "what": "edge cell, relaxed 0.1",
+   "s": 0.8029999999999667,
+   "depthAtTheFixedStepM": 13.159367346937687
+  }
+ ]
+}

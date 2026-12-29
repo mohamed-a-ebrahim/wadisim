@@ -1,0 +1,9 @@
+{
+"layer":"roads",
+"packageVersion":1,
+"crs":"LOCAL:synthetic",
+"count":1,
+"features":[
+{"id":"501","values":{"highway":"residential","name":"Teststraat","cut":true,"closedRing":false,"area":null},"geometry":[[[990,1995],[995,1995],[998,1990]],[[1002,1990],[1005,1994],[1010,1994]]]}
+]
+}

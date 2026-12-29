@@ -1,0 +1,18 @@
+[project]
+name = "wadisim-tools"
+version = "0.0.0"
+description = "Data preparation pipeline for WadiSim. Runs outside the browser."
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "affine==3.0.1",
+    "matplotlib==3.11.2",
+    "numpy==2.5.4",
+    "pyogrio==0.13.0",
+    "pyproj==3.8.0",
+    "rasterio==1.5.2",
+    "shapely==2.2.0",
+]
+
+[tool.uv]
+# A set of scripts, not an installable package.
+package = false

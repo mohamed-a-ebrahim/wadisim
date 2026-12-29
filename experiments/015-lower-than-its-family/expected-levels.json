@@ -1,0 +1,401 @@
+{
+ "what": "experiment 015: test 5's peak and end as water levels, for the next run of rung 5 (D-063; the brief of step 3 session 6). Committed before any run of test 5 in this session",
+ "rule": "the engine's depth plus the engine's bed at the point, against the pair's depth plus Zenodo's bed at the point; the pair's range widened by 0.20 m on each side. Depths are reported beside and judge nothing. First water, the run itself, tests 2 and 4 and the backends' tolerances are as experiment 014's expected.json has them (D-061)",
+ "zenodosBed": "Zenodo's archive of test 5 holds no terrain file. Its bed is recovered where its `acc` run at 50 m was ever wet, as the largest water level (ea5.mxe) less the largest depth (ea5.max), both printed to a millimetre. The lab's cell (row, column) is compared with Zenodo's cell of the same row and column; the two grids lie 0.16 m and 2.44 m apart.",
+ "carriedFromExperiment014": {
+  "file": "experiments/014-benchmark/expected.json",
+  "sha256": "e9b2b9485d0f7a50204f27f6e7d58a0b0fb48fa679d7c261fdd0405a869b1381",
+  "test5": {
+   "cellSizeM": 50,
+   "seriesEverySeconds": 100,
+   "endSeconds": 108000.0,
+   "files": {
+    "acc": "ea5/ea5-50m/acc-cpu/ea5.stage",
+    "fv1": "ea5/ea5-50m/fv1-cpu/ea5.stage"
+   },
+   "points": [
+    {
+     "id": 1,
+     "peakDepthM": {
+      "acc": 3.4393,
+      "fv1": 3.5362
+     },
+     "peakAtSeconds": {
+      "acc": 2301.0,
+      "fv1": 2601.513
+     },
+     "firstWaterSeconds": {
+      "acc": 1602.0,
+      "fv1": 1601.104
+     },
+     "depthAtTheEndM": {
+      "acc": 0.9216,
+      "fv1": 0.8909
+     },
+     "peakDepthPassesInM": [
+      3.2392999999999996,
+      3.7362
+     ],
+     "firstWaterPassesInSeconds": [
+      1401.104,
+      1802.0
+     ],
+     "depthAtTheEndPassesInM": [
+      0.6909000000000001,
+      1.1216
+     ]
+    },
+    {
+     "id": 2,
+     "peakDepthM": {
+      "acc": 3.4313,
+      "fv1": 3.6454
+     },
+     "peakAtSeconds": {
+      "acc": 3201.0,
+      "fv1": 3600.485
+     },
+     "firstWaterSeconds": {
+      "acc": 2502.0,
+      "fv1": 2500.692
+     },
+     "depthAtTheEndM": {
+      "acc": 0.0176,
+      "fv1": 0.0019
+     },
+     "peakDepthPassesInM": [
+      3.2312999999999996,
+      3.8454
+     ],
+     "firstWaterPassesInSeconds": [
+      2250.6228,
+      2752.2
+     ],
+     "depthAtTheEndPassesInM": [
+      -0.1981,
+      0.21760000000000002
+     ]
+    },
+    {
+     "id": 3,
+     "peakDepthM": {
+      "acc": 5.5324,
+      "fv1": 5.7332
+     },
+     "peakAtSeconds": {
+      "acc": 4500.0,
+      "fv1": 4901.284
+     },
+     "firstWaterSeconds": {
+      "acc": 3201.0,
+      "fv1": 3301.418
+     },
+     "depthAtTheEndM": {
+      "acc": 2.2895,
+      "fv1": 2.2312
+     },
+     "peakDepthPassesInM": [
+      5.3324,
+      5.9332
+     ],
+     "firstWaterPassesInSeconds": [
+      2880.9,
+      3631.5598
+     ],
+     "depthAtTheEndPassesInM": [
+      2.0311999999999997,
+      2.4895
+     ]
+    },
+    {
+     "id": 4,
+     "peakDepthM": {
+      "acc": 5.9972,
+      "fv1": 6.1299
+     },
+     "peakAtSeconds": {
+      "acc": 9201.0,
+      "fv1": 10001.408
+     },
+     "firstWaterSeconds": {
+      "acc": 5100.0,
+      "fv1": 5301.376
+     },
+     "depthAtTheEndM": {
+      "acc": 3.8591,
+      "fv1": 3.8102
+     },
+     "peakDepthPassesInM": [
+      5.7972,
+      6.3299
+     ],
+     "firstWaterPassesInSeconds": [
+      4590.0,
+      5831.5136
+     ],
+     "depthAtTheEndPassesInM": [
+      3.6102,
+      4.0591
+     ]
+    },
+    {
+     "id": 5,
+     "peakDepthM": {
+      "acc": 4.3842,
+      "fv1": 4.4279
+     },
+     "peakAtSeconds": {
+      "acc": 108000.0,
+      "fv1": 108002.408
+     },
+     "firstWaterSeconds": {
+      "acc": 10902.0,
+      "fv1": 11402.408
+     },
+     "depthAtTheEndM": {
+      "acc": 4.3842,
+      "fv1": 4.4279
+     },
+     "peakDepthPassesInM": [
+      4.1842,
+      4.6279
+     ],
+     "firstWaterPassesInSeconds": [
+      9811.8,
+      12542.648799999999
+     ],
+     "depthAtTheEndPassesInM": [
+      4.1842,
+      4.6279
+     ]
+    },
+    {
+     "id": 6,
+     "peakDepthM": {
+      "acc": 1.4439,
+      "fv1": 1.4571
+     },
+     "peakAtSeconds": {
+      "acc": 2502.0,
+      "fv1": 2802.109
+     },
+     "firstWaterSeconds": {
+      "acc": 1800.0,
+      "fv1": 1802.122
+     },
+     "depthAtTheEndM": {
+      "acc": 0.001,
+      "fv1": 0.0
+     },
+     "peakDepthPassesInM": [
+      1.2439,
+      1.6571
+     ],
+     "firstWaterPassesInSeconds": [
+      1600.0,
+      2002.122
+     ],
+     "depthAtTheEndPassesInM": [
+      -0.2,
+      0.201
+     ]
+    },
+    {
+     "id": 7,
+     "peakDepthM": {
+      "acc": 3.1351,
+      "fv1": 3.2219
+     },
+     "peakAtSeconds": {
+      "acc": 4500.0,
+      "fv1": 4901.284
+     },
+     "firstWaterSeconds": {
+      "acc": 3402.0,
+      "fv1": 3600.485
+     },
+     "depthAtTheEndM": {
+      "acc": 0.0194,
+      "fv1": 0.0
+     },
+     "peakDepthPassesInM": [
+      2.9351,
+      3.4219000000000004
+     ],
+     "firstWaterPassesInSeconds": [
+      3061.8,
+      3960.5335
+     ],
+     "depthAtTheEndPassesInM": [
+      -0.2,
+      0.2194
+     ]
+    }
+   ],
+   "largestDepthAnywhereM": {
+    "acc": 6.137,
+    "fv1": 6.306
+   },
+   "theRunItself": "reaches 30 h, finite and under its cap; if the guard stops it, it is run again at the next D, both are reported and the second is judged"
+  }
+ },
+ "test5Levels": {
+  "widenedByM": 0.2,
+  "points": [
+   {
+    "id": 1,
+    "zenodoBedM": 171.343,
+    "labBedM": 171.32156372070312,
+    "labBedLessZenodoM": -0.021436279296864313,
+    "peakLevelM": {
+     "acc": 174.7823,
+     "fv1": 174.8792
+    },
+    "levelAtTheEndM": {
+     "acc": 172.2646,
+     "fv1": 172.23389999999998
+    },
+    "peakLevelPassesInM": [
+     174.5823,
+     175.0792
+    ],
+    "levelAtTheEndPassesInM": [
+     172.0339,
+     172.4646
+    ]
+   },
+   {
+    "id": 2,
+    "zenodoBedM": 162.658,
+    "labBedM": 162.65611267089844,
+    "labBedLessZenodoM": -0.0018873291015495397,
+    "peakLevelM": {
+     "acc": 166.08929999999998,
+     "fv1": 166.30339999999998
+    },
+    "levelAtTheEndM": {
+     "acc": 162.67559999999997,
+     "fv1": 162.6599
+    },
+    "peakLevelPassesInM": [
+     165.8893,
+     166.50339999999997
+    ],
+    "levelAtTheEndPassesInM": [
+     162.4599,
+     162.87559999999996
+    ]
+   },
+   {
+    "id": 3,
+    "zenodoBedM": 150.378,
+    "labBedM": 150.81167602539062,
+    "labBedLessZenodoM": 0.4336760253906391,
+    "peakLevelM": {
+     "acc": 155.91039999999998,
+     "fv1": 156.1112
+    },
+    "levelAtTheEndM": {
+     "acc": 152.6675,
+     "fv1": 152.6092
+    },
+    "peakLevelPassesInM": [
+     155.7104,
+     156.31119999999999
+    ],
+    "levelAtTheEndPassesInM": [
+     152.4092,
+     152.86749999999998
+    ]
+   },
+   {
+    "id": 4,
+    "zenodoBedM": 146.45,
+    "labBedM": 146.5947265625,
+    "labBedLessZenodoM": 0.14472656250001137,
+    "peakLevelM": {
+     "acc": 152.44719999999998,
+     "fv1": 152.57989999999998
+    },
+    "levelAtTheEndM": {
+     "acc": 150.3091,
+     "fv1": 150.2602
+    },
+    "peakLevelPassesInM": [
+     152.2472,
+     152.77989999999997
+    ],
+    "levelAtTheEndPassesInM": [
+     150.0602,
+     150.5091
+    ]
+   },
+   {
+    "id": 5,
+    "zenodoBedM": 144.518,
+    "labBedM": 144.47232055664062,
+    "labBedLessZenodoM": -0.04567944335937568,
+    "peakLevelM": {
+     "acc": 148.9022,
+     "fv1": 148.9459
+    },
+    "levelAtTheEndM": {
+     "acc": 148.9022,
+     "fv1": 148.9459
+    },
+    "peakLevelPassesInM": [
+     148.7022,
+     149.14589999999998
+    ],
+    "levelAtTheEndPassesInM": [
+     148.7022,
+     149.14589999999998
+    ]
+   },
+   {
+    "id": 6,
+    "zenodoBedM": 172.324,
+    "labBedM": 172.2616729736328,
+    "labBedLessZenodoM": -0.06232702636719978,
+    "peakLevelM": {
+     "acc": 173.76790000000003,
+     "fv1": 173.7811
+    },
+    "levelAtTheEndM": {
+     "acc": 172.32500000000002,
+     "fv1": 172.324
+    },
+    "peakLevelPassesInM": [
+     173.56790000000004,
+     173.9811
+    ],
+    "levelAtTheEndPassesInM": [
+     172.12400000000002,
+     172.525
+    ]
+   },
+   {
+    "id": 7,
+    "zenodoBedM": 152.648,
+    "labBedM": 152.94088745117188,
+    "labBedLessZenodoM": 0.29288745117187887,
+    "peakLevelM": {
+     "acc": 155.7831,
+     "fv1": 155.8699
+    },
+    "levelAtTheEndM": {
+     "acc": 152.6674,
+     "fv1": 152.648
+    },
+    "peakLevelPassesInM": [
+     155.5831,
+     156.0699
+    ],
+    "levelAtTheEndPassesInM": [
+     152.448,
+     152.86739999999998
+    ]
+   }
+  ]
+ }
+}

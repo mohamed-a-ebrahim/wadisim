@@ -1,0 +1,2369 @@
+{
+ "what": "experiment 009, ruling 7: the largest change of depth of a cell in one step, in the 3,200 m3/s run on the second site; the engine's Float64 reference; no tuning",
+ "run": {
+  "comment": "The flood-the-streets run of experiment 008 on the second site, as the measurement of experiment 009 gives it to the viewer. The viewer and the modules name no site: what is of this site is here. The inflow stretch is columns 459 to 539 of the package's north row, in frame coordinates (E): the channel within 8 m of the row's lowest cell, as experiment 008 chose it. Every edge is a free outflow, as it was there.",
+  "siteId": "paiporta-pilot",
+  "inflow": {
+   "edge": "north",
+   "from": 722059,
+   "to": 722140,
+   "discharge": 3200,
+   "rampSeconds": 120
+  },
+  "outflow": "all",
+  "depthCap": 10,
+  "manning": 0.035,
+  "fullExtentSimulatedSeconds": 3000
+ },
+ "grid": {
+  "nx": 1000,
+  "ny": 1000,
+  "cellSize": 1,
+  "blockedCells": 406558
+ },
+ "timeStepS": 0.0706746288284613,
+ "donorLimitSpeedMS": 14.149349159330725,
+ "untilSeconds": 300,
+ "reachedSeconds": 300.0137993768192,
+ "steps": 4245,
+ "stoppedAtLimit": false,
+ "stoppedByTheGuard": null,
+ "wallSeconds": 67.595,
+ "stepsWithAChangeOver": {
+  "over0_5": 2200,
+  "over1": 1570,
+  "over2": 630,
+  "lastOver0_5S": 176.68657207115578
+ },
+ "volumes": {
+  "inflow": 768044.15837574,
+  "rain": 0,
+  "stored": 374130.9471141555,
+  "out": 393959.3650660589,
+  "clamped": 46.153804474733654,
+  "balance": 46.15380447427742
+ },
+ "largest": {
+  "step": 2367,
+  "timeS": 167.2868464369692,
+  "changeM": 3.041101998759782,
+  "rose": true,
+  "siteRow": 488,
+  "siteColumn": 968,
+  "bedM": 0.5820827484130859,
+  "depthBeforeM": 3.0313646874640128,
+  "depthAfterM": 6.072466686223795,
+  "atTheInflow": false,
+  "rowsFromTheInflowEdge": 488,
+  "onTheFront": false,
+  "cellWasDry": false,
+  "dryNeighbours": 0,
+  "largestBedStepToANeighbourM": 0.048625946044921875,
+  "blockedNeighbours": 0,
+  "neighbours": {
+   "west": {
+    "blocked": false,
+    "bedM": 0.5883712768554688,
+    "bedStepM": 0.0062885284423828125,
+    "depthBeforeM": 6.353873834781833,
+    "depthAfterM": 4.459639572549328
+   },
+   "east": {
+    "blocked": false,
+    "bedM": 0.5883426666259766,
+    "bedStepM": 0.006259918212890625,
+    "depthBeforeM": 0.0719857748750899,
+    "depthAfterM": 0.6775601442863531
+   },
+   "north": {
+    "blocked": false,
+    "bedM": 0.6131143569946289,
+    "bedStepM": 0.03103160858154297,
+    "depthBeforeM": 4.467057431948571,
+    "depthAfterM": 5.8141659603028915
+   },
+   "south": {
+    "blocked": false,
+    "bedM": 0.5334568023681641,
+    "bedStepM": -0.048625946044921875,
+    "depthBeforeM": 3.3955474736830595,
+    "depthAfterM": 5.433628812029472
+   }
+  },
+  "faces": {
+   "west": {
+    "dischargeIntoCellM2S": 43.764971378882585,
+    "donorDepthBeforeM": 6.353873834781833,
+    "donorLimitM2S": 89.90317940266382,
+    "atDonorLimit": false
+   },
+   "east": {
+    "dischargeIntoCellM2S": -8.551675521686692,
+    "donorDepthBeforeM": 3.0313646874640128,
+    "donorLimitM2S": 42.89183739219378,
+    "atDonorLimit": false
+   },
+   "north": {
+    "dischargeIntoCellM2S": 6.508826352496574,
+    "donorDepthBeforeM": 4.467057431948571,
+    "donorLimitM2S": 63.20595531942358,
+    "atDonorLimit": false
+   },
+   "south": {
+    "dischargeIntoCellM2S": 1.3074917998982267,
+    "donorDepthBeforeM": 3.3955474736830595,
+    "donorLimitM2S": 48.04478679222497,
+    "atDonorLimit": false
+   }
+  },
+  "donorHitsInTheStep": 44
+ },
+ "windows": [
+  {
+   "step": 141,
+   "timeS": 9.96512266481307,
+   "changeM": 0.29109046288064633,
+   "rose": true,
+   "siteRow": 17,
+   "siteColumn": 485,
+   "bedM": 2.445405960083008,
+   "depthBeforeM": 0.8356422826435344,
+   "depthAfterM": 1.1267327455241807,
+   "atTheInflow": false,
+   "rowsFromTheInflowEdge": 17,
+   "onTheFront": false,
+   "cellWasDry": false,
+   "dryNeighbours": 0,
+   "largestBedStepToANeighbourM": 0.06878852844238281,
+   "blockedNeighbours": 0,
+   "neighbours": {
+    "west": {
+     "blocked": false,
+     "bedM": 2.473926544189453,
+     "bedStepM": 0.028520584106445312,
+     "depthBeforeM": 1.251140675626096,
+     "depthAfterM": 1.4013093446659897
+    },
+    "east": {
+     "blocked": false,
+     "bedM": 2.5141944885253906,
+     "bedStepM": 0.06878852844238281,
+     "depthBeforeM": 0.24257931898969262,
+     "depthAfterM": 0.4366567551458174
+    },
+    "north": {
+     "blocked": false,
+     "bedM": 2.445096969604492,
+     "bedStepM": -0.000308990478515625,
+     "depthBeforeM": 1.4953848679507515,
+     "depthAfterM": 1.458474783812368
+    },
+    "south": {
+     "blocked": false,
+     "bedM": 2.503650665283203,
+     "bedStepM": 0.05824470520019531,
+     "depthBeforeM": 0.06311787666078823,
+     "depthAfterM": 0.13830671400932337
+    }
+   },
+   "faces": {
+    "west": {
+     "dischargeIntoCellM2S": 1.2234428129493422,
+     "donorDepthBeforeM": 1.251140675626096,
+     "donorLimitM2S": 17.702826266874577,
+     "atDonorLimit": false
+    },
+    "east": {
+     "dischargeIntoCellM2S": -0.4943771572719477,
+     "donorDepthBeforeM": 0.8356422826435344,
+     "donorLimitM2S": 11.8237944294235,
+     "atDonorLimit": false
+    },
+    "north": {
+     "dischargeIntoCellM2S": 4.438475011794201,
+     "donorDepthBeforeM": 1.4953848679507515,
+     "donorLimitM2S": 21.158722624214853,
+     "atDonorLimit": false
+    },
+    "south": {
+     "dischargeIntoCellM2S": -1.0488000712221286,
+     "donorDepthBeforeM": 0.8356422826435344,
+     "donorLimitM2S": 11.8237944294235,
+     "atDonorLimit": false
+    }
+   },
+   "donorHitsInTheStep": 11
+  },
+  {
+   "step": 225,
+   "timeS": 15.901791486403848,
+   "changeM": 0.5556725946692758,
+   "rose": true,
+   "siteRow": 32,
+   "siteColumn": 499,
+   "bedM": 2.8966331481933594,
+   "depthBeforeM": 1.0563052572883687,
+   "depthAfterM": 1.6119778519576444,
+   "atTheInflow": false,
+   "rowsFromTheInflowEdge": 32,
+   "onTheFront": false,
+   "cellWasDry": false,
+   "dryNeighbours": 0,
+   "largestBedStepToANeighbourM": 0.04924774169921875,
+   "blockedNeighbours": 0,
+   "neighbours": {
+    "west": {
+     "blocked": false,
+     "bedM": 2.945880889892578,
+     "bedStepM": 0.04924774169921875,
+     "depthBeforeM": 0.987364565275707,
+     "depthAfterM": 1.4105788496325995
+    },
+    "east": {
+     "blocked": false,
+     "bedM": 2.8473854064941406,
+     "bedStepM": -0.04924774169921875,
+     "depthBeforeM": 1.4027527102725745,
+     "depthAfterM": 1.9038651036884324
+    },
+    "north": {
+     "blocked": false,
+     "bedM": 2.8676109313964844,
+     "bedStepM": -0.029022216796875,
+     "depthBeforeM": 2.362591866873877,
+     "depthAfterM": 2.2144072060408737
+    },
+    "south": {
+     "blocked": false,
+     "bedM": 2.9256553649902344,
+     "bedStepM": 0.029022216796875,
+     "depthBeforeM": 0.06493580824138773,
+     "depthAfterM": 0.17602906120812456
+    }
+   },
+   "faces": {
+    "west": {
+     "dischargeIntoCellM2S": 0.07879185425601716,
+     "donorDepthBeforeM": 0.987364565275707,
+     "donorLimitM2S": 13.970565981636772,
+     "atDonorLimit": false
+    },
+    "east": {
+     "dischargeIntoCellM2S": 0.5036736623641421,
+     "donorDepthBeforeM": 1.4027527102725745,
+     "donorLimitM2S": 19.84803788184415,
+     "atDonorLimit": false
+    },
+    "north": {
+     "dischargeIntoCellM2S": 8.877274019211134,
+     "donorDepthBeforeM": 2.362591866873877,
+     "donorLimitM2S": 33.4291372453935,
+     "atDonorLimit": false
+    },
+    "south": {
+     "dischargeIntoCellM2S": -1.5973339755844551,
+     "donorDepthBeforeM": 1.0563052572883687,
+     "donorLimitM2S": 14.946031904209805,
+     "atDonorLimit": false
+    }
+   },
+   "donorHitsInTheStep": 22
+  },
+  {
+   "step": 297,
+   "timeS": 20.990364762052963,
+   "changeM": 0.7104115280992236,
+   "rose": true,
+   "siteRow": 52,
+   "siteColumn": 495,
+   "bedM": 2.0853843688964844,
+   "depthBeforeM": 1.2589764655051967,
+   "depthAfterM": 1.9693879936044203,
+   "atTheInflow": false,
+   "rowsFromTheInflowEdge": 52,
+   "onTheFront": false,
+   "cellWasDry": false,
+   "dryNeighbours": 0,
+   "largestBedStepToANeighbourM": 0.11302566528320312,
+   "blockedNeighbours": 0,
+   "neighbours": {
+    "west": {
+     "blocked": false,
+     "bedM": 2.1511898040771484,
+     "bedStepM": 0.06580543518066406,
+     "depthBeforeM": 1.7291274661892708,
+     "depthAfterM": 2.346388230591964
+    },
+    "east": {
+     "blocked": false,
+     "bedM": 2.1984100341796875,
+     "bedStepM": 0.11302566528320312,
+     "depthBeforeM": 0.679758156038931,
+     "depthAfterM": 1.2457932485329675
+    },
+    "north": {
+     "blocked": false,
+     "bedM": 2.0949668884277344,
+     "bedStepM": 0.00958251953125,
+     "depthBeforeM": 2.7871645321083993,
+     "depthAfterM": 2.7376982913673804
+    },
+    "south": {
+     "blocked": false,
+     "bedM": 2.1027469635009766,
+     "bedStepM": 0.017362594604492188,
+     "depthBeforeM": 0.0776540558657015,
+     "depthAfterM": 0.22746204810789072
+    }
+   },
+   "faces": {
+    "west": {
+     "dischargeIntoCellM2S": 1.0809070104101213,
+     "donorDepthBeforeM": 1.7291274661892708,
+     "donorLimitM2S": 24.466028260100828,
+     "atDonorLimit": false
+    },
+    "east": {
+     "dischargeIntoCellM2S": -0.4842237722780421,
+     "donorDepthBeforeM": 1.2589764655051967,
+     "donorLimitM2S": 17.813697593813124,
+     "atDonorLimit": false
+    },
+    "north": {
+     "dischargeIntoCellM2S": 11.586755747617287,
+     "donorDepthBeforeM": 2.7871645321083993,
+     "donorLimitM2S": 39.436564129304394,
+     "atDonorLimit": false
+    },
+    "south": {
+     "dischargeIntoCellM2S": -2.1315782278597597,
+     "donorDepthBeforeM": 1.2589764655051967,
+     "donorLimitM2S": 17.813697593813124,
+     "atDonorLimit": false
+    }
+   },
+   "donorHitsInTheStep": 22
+  },
+  {
+   "step": 492,
+   "timeS": 34.771917383602776,
+   "changeM": 0.6398583008513158,
+   "rose": true,
+   "siteRow": 77,
+   "siteColumn": 543,
+   "bedM": 2.988039016723633,
+   "depthBeforeM": 0.9880963178935015,
+   "depthAfterM": 1.6279546187448173,
+   "atTheInflow": false,
+   "rowsFromTheInflowEdge": 77,
+   "onTheFront": false,
+   "cellWasDry": false,
+   "dryNeighbours": 0,
+   "largestBedStepToANeighbourM": 0.06840133666992188,
+   "blockedNeighbours": 0,
+   "neighbours": {
+    "west": {
+     "blocked": false,
+     "bedM": 2.9226417541503906,
+     "bedStepM": -0.06539726257324219,
+     "depthBeforeM": 2.0712609663151444,
+     "depthAfterM": 1.8811026266637576
+    },
+    "east": {
+     "blocked": false,
+     "bedM": 3.0564403533935547,
+     "bedStepM": 0.06840133666992188,
+     "depthBeforeM": 0.028815463330818254,
+     "depthAfterM": 0.12343870979950256
+    },
+    "north": {
+     "blocked": false,
+     "bedM": 3.0042858123779297,
+     "bedStepM": 0.016246795654296875,
+     "depthBeforeM": 2.1283857308825493,
+     "depthAfterM": 2.1006289073995505
+    },
+    "south": {
+     "blocked": false,
+     "bedM": 2.9982223510742188,
+     "bedStepM": 0.010183334350585938,
+     "depthBeforeM": 0.074533164581759,
+     "depthAfterM": 0.27601552874535135
+    }
+   },
+   "faces": {
+    "west": {
+     "dischargeIntoCellM2S": 6.216734901780463,
+     "donorDepthBeforeM": 2.0712609663151444,
+     "donorLimitM2S": 29.306994612485735,
+     "atDonorLimit": false
+    },
+    "east": {
+     "dischargeIntoCellM2S": -1.085045948886947,
+     "donorDepthBeforeM": 0.9880963178935015,
+     "donorLimitM2S": 13.9809198049242,
+     "atDonorLimit": false
+    },
+    "north": {
+     "dischargeIntoCellM2S": 4.899391645567264,
+     "donorDepthBeforeM": 2.1283857308825493,
+     "donorLimitM2S": 30.11527285199451,
+     "atDonorLimit": false
+    },
+    "south": {
+     "dischargeIntoCellM2S": -0.97750208721943,
+     "donorDepthBeforeM": 0.9880963178935015,
+     "donorLimitM2S": 13.9809198049242,
+     "atDonorLimit": false
+    }
+   },
+   "donorHitsInTheStep": 29
+  },
+  {
+   "step": 685,
+   "timeS": 48.41212074749622,
+   "changeM": 0.854587694581075,
+   "rose": true,
+   "siteRow": 128,
+   "siteColumn": 563,
+   "bedM": 2.789247512817383,
+   "depthBeforeM": 0.8977052575327457,
+   "depthAfterM": 1.7522929521138206,
+   "atTheInflow": false,
+   "rowsFromTheInflowEdge": 128,
+   "onTheFront": false,
+   "cellWasDry": false,
+   "dryNeighbours": 0,
+   "largestBedStepToANeighbourM": 0.2909660339355469,
+   "blockedNeighbours": 0,
+   "neighbours": {
+    "west": {
+     "blocked": false,
+     "bedM": 2.731008529663086,
+     "bedStepM": -0.058238983154296875,
+     "depthBeforeM": 2.3264217638006413,
+     "depthAfterM": 2.4708952559551536
+    },
+    "east": {
+     "blocked": false,
+     "bedM": 3.0802135467529297,
+     "bedStepM": 0.2909660339355469,
+     "depthBeforeM": 0.0206381197732133,
+     "depthAfterM": 0.1150069236581836
+    },
+    "north": {
+     "blocked": false,
+     "bedM": 2.8224830627441406,
+     "bedStepM": 0.03323554992675781,
+     "depthBeforeM": 2.5776625619784523,
+     "depthAfterM": 2.3204346911418163
+    },
+    "south": {
+     "blocked": false,
+     "bedM": 2.7726707458496094,
+     "bedStepM": -0.016576766967773438,
+     "depthBeforeM": 0.0231063706634068,
+     "depthAfterM": 0.10772607772347058
+    }
+   },
+   "faces": {
+    "west": {
+     "dischargeIntoCellM2S": 4.554287356681148,
+     "donorDepthBeforeM": 2.3264217638006413,
+     "donorLimitM2S": 32.91735382788131,
+     "atDonorLimit": false
+    },
+    "east": {
+     "dischargeIntoCellM2S": -0.3968850448375115,
+     "donorDepthBeforeM": 0.8977052575327457,
+     "donorLimitM2S": 12.701945130997727,
+     "atDonorLimit": false
+    },
+    "north": {
+     "dischargeIntoCellM2S": 9.026068439743286,
+     "donorDepthBeforeM": 2.5776625619784523,
+     "donorLimitM2S": 36.4722476043681,
+     "atDonorLimit": false
+    },
+    "south": {
+     "dischargeIntoCellM2S": -1.0916110736918072,
+     "donorDepthBeforeM": 0.8977052575327457,
+     "donorLimitM2S": 12.701945130997727,
+     "atDonorLimit": false
+    }
+   },
+   "donorHitsInTheStep": 42
+  },
+  {
+   "step": 811,
+   "timeS": 57.31712397988261,
+   "changeM": 0.9953853887360209,
+   "rose": true,
+   "siteRow": 165,
+   "siteColumn": 574,
+   "bedM": 2.6327362060546875,
+   "depthBeforeM": 1.176505772369878,
+   "depthAfterM": 2.171891161105899,
+   "atTheInflow": false,
+   "rowsFromTheInflowEdge": 165,
+   "onTheFront": false,
+   "cellWasDry": false,
+   "dryNeighbours": 0,
+   "largestBedStepToANeighbourM": 0.3158454895019531,
+   "blockedNeighbours": 0,
+   "neighbours": {
+    "west": {
+     "blocked": false,
+     "bedM": 2.5703468322753906,
+     "bedStepM": -0.062389373779296875,
+     "depthBeforeM": 2.642992720292425,
+     "depthAfterM": 2.361402742295122
+    },
+    "east": {
+     "blocked": false,
+     "bedM": 2.9485816955566406,
+     "bedStepM": 0.3158454895019531,
+     "depthBeforeM": 0.0129104369910547,
+     "depthAfterM": 0.10450295415290944
+    },
+    "north": {
+     "blocked": false,
+     "bedM": 2.779865264892578,
+     "bedStepM": 0.14712905883789062,
+     "depthBeforeM": 2.651341062344182,
+     "depthAfterM": 2.2715694024826014
+    },
+    "south": {
+     "blocked": false,
+     "bedM": 2.5600547790527344,
+     "bedStepM": -0.07268142700195312,
+     "depthBeforeM": 0.029031067824258787,
+     "depthAfterM": 0.18063362466682756
+    }
+   },
+   "faces": {
+    "west": {
+     "dischargeIntoCellM2S": 7.218901042003017,
+     "donorDepthBeforeM": 2.642992720292425,
+     "donorLimitM2S": 37.396626824986846,
+     "atDonorLimit": false
+    },
+    "east": {
+     "dischargeIntoCellM2S": -0.8335755547519272,
+     "donorDepthBeforeM": 1.176505772369878,
+     "donorLimitM2S": 16.646790961229478,
+     "atDonorLimit": false
+    },
+    "north": {
+     "dischargeIntoCellM2S": 9.299383213126465,
+     "donorDepthBeforeM": 2.651341062344182,
+     "donorLimitM2S": 37.51475043157869,
+     "atDonorLimit": false
+    },
+    "south": {
+     "dischargeIntoCellM2S": -1.6006532870554482,
+     "donorDepthBeforeM": 1.176505772369878,
+     "donorLimitM2S": 16.646790961229478,
+     "atDonorLimit": false
+    }
+   },
+   "donorHitsInTheStep": 51
+  },
+  {
+   "step": 941,
+   "timeS": 66.5048257275826,
+   "changeM": 1.2765423865016379,
+   "rose": true,
+   "siteRow": 215,
+   "siteColumn": 553,
+   "bedM": 2.1607723236083984,
+   "depthBeforeM": 1.5099010552860404,
+   "depthAfterM": 2.786443441787678,
+   "atTheInflow": false,
+   "rowsFromTheInflowEdge": 215,
+   "onTheFront": false,
+   "cellWasDry": false,
+   "dryNeighbours": 0,
+   "largestBedStepToANeighbourM": 0.07853317260742188,
+   "blockedNeighbours": 0,
+   "neighbours": {
+    "west": {
+     "blocked": false,
+     "bedM": 2.1345062255859375,
+     "bedStepM": -0.026266098022460938,
+     "depthBeforeM": 2.5502681800906943,
+     "depthAfterM": 3.587630741336061
+    },
+    "east": {
+     "blocked": false,
+     "bedM": 2.1583023071289062,
+     "bedStepM": -0.0024700164794921875,
+     "depthBeforeM": 0.6931952177375176,
+     "depthAfterM": 1.7240895333259338
+    },
+    "north": {
+     "blocked": false,
+     "bedM": 2.0822391510009766,
+     "bedStepM": -0.07853317260742188,
+     "depthBeforeM": 3.9206846003547575,
+     "depthAfterM": 3.539209833352264
+    },
+    "south": {
+     "blocked": false,
+     "bedM": 2.1927318572998047,
+     "bedStepM": 0.03195953369140625,
+     "depthBeforeM": 0.04660315839765562,
+     "depthAfterM": 0.23249187751018696
+    }
+   },
+   "faces": {
+    "west": {
+     "dischargeIntoCellM2S": 2.5779909561840926,
+     "donorDepthBeforeM": 2.5502681800906943,
+     "donorLimitM2S": 36.08463493003416,
+     "atDonorLimit": false
+    },
+    "east": {
+     "dischargeIntoCellM2S": -1.0411042682748646,
+     "donorDepthBeforeM": 1.5099010552860404,
+     "donorLimitM2S": 21.364117227284112,
+     "atDonorLimit": false
+    },
+    "north": {
+     "dischargeIntoCellM2S": 19.175081639758513,
+     "donorDepthBeforeM": 3.9206846003547575,
+     "donorLimitM2S": 55.475135354030506,
+     "atDonorLimit": false
+    },
+    "south": {
+     "dischargeIntoCellM2S": -2.6497243843707534,
+     "donorDepthBeforeM": 1.5099010552860404,
+     "donorLimitM2S": 21.364117227284112,
+     "atDonorLimit": false
+    }
+   },
+   "donorHitsInTheStep": 43
+  },
+  {
+   "step": 1050,
+   "timeS": 74.20836026988434,
+   "changeM": 1.4355814007993115,
+   "rose": true,
+   "siteRow": 238,
+   "siteColumn": 595,
+   "bedM": 2.0337085723876953,
+   "depthBeforeM": 1.1957268618349723,
+   "depthAfterM": 2.631308262634284,
+   "atTheInflow": false,
+   "rowsFromTheInflowEdge": 238,
+   "onTheFront": false,
+   "cellWasDry": false,
+   "dryNeighbours": 0,
+   "largestBedStepToANeighbourM": 0.5650463104248047,
+   "blockedNeighbours": 0,
+   "neighbours": {
+    "west": {
+     "blocked": false,
+     "bedM": 1.9804458618164062,
+     "bedStepM": -0.05326271057128906,
+     "depthBeforeM": 3.0849376555321384,
+     "depthAfterM": 3.183139243065568
+    },
+    "east": {
+     "blocked": false,
+     "bedM": 2.5987548828125,
+     "bedStepM": 0.5650463104248047,
+     "depthBeforeM": 0.0018620126270807395,
+     "depthAfterM": 0.055360775515175355
+    },
+    "north": {
+     "blocked": false,
+     "bedM": 2.076263427734375,
+     "bedStepM": 0.04255485534667969,
+     "depthBeforeM": 3.6107312946018735,
+     "depthAfterM": 3.046441280267987
+    },
+    "south": {
+     "blocked": false,
+     "bedM": 1.9722232818603516,
+     "bedStepM": -0.06148529052734375,
+     "depthBeforeM": 0.02252848069139788,
+     "depthAfterM": 0.1575549301940919
+    }
+   },
+   "faces": {
+    "west": {
+     "dischargeIntoCellM2S": 7.246615020497039,
+     "donorDepthBeforeM": 3.0849376555321384,
+     "donorLimitM2S": 43.64986002289136,
+     "atDonorLimit": false
+    },
+    "east": {
+     "dischargeIntoCellM2S": -0.43949546399429484,
+     "donorDepthBeforeM": 1.1957268618349723,
+     "donorLimitM2S": 16.918756867293833,
+     "atDonorLimit": false
+    },
+    "north": {
+     "dischargeIntoCellM2S": 15.246295962501202,
+     "donorDepthBeforeM": 3.6107312946018735,
+     "donorLimitM2S": 51.08949780784416,
+     "atDonorLimit": false
+    },
+    "south": {
+     "dischargeIntoCellM2S": -1.740873032453385,
+     "donorDepthBeforeM": 1.1957268618349723,
+     "donorLimitM2S": 16.918756867293833,
+     "atDonorLimit": false
+    }
+   },
+   "donorHitsInTheStep": 46
+  },
+  {
+   "step": 1210,
+   "timeS": 85.51630088243735,
+   "changeM": 1.6758764128778951,
+   "rose": true,
+   "siteRow": 290,
+   "siteColumn": 612,
+   "bedM": 1.5319643020629883,
+   "depthBeforeM": 1.3190326041976936,
+   "depthAfterM": 2.9949090170755888,
+   "atTheInflow": false,
+   "rowsFromTheInflowEdge": 290,
+   "onTheFront": false,
+   "cellWasDry": false,
+   "dryNeighbours": 0,
+   "largestBedStepToANeighbourM": 0.041075706481933594,
+   "blockedNeighbours": 0,
+   "neighbours": {
+    "west": {
+     "blocked": false,
+     "bedM": 1.4908885955810547,
+     "bedStepM": -0.041075706481933594,
+     "depthBeforeM": 3.7165111743422,
+     "depthAfterM": 3.5595544085870516
+    },
+    "east": {
+     "blocked": false,
+     "bedM": 1.5499792098999023,
+     "bedStepM": 0.018014907836914062,
+     "depthBeforeM": 0.05981773764459879,
+     "depthAfterM": 0.485658715393817
+    },
+    "north": {
+     "blocked": false,
+     "bedM": 1.5122489929199219,
+     "bedStepM": -0.019715309143066406,
+     "depthBeforeM": 3.7547415681363803,
+     "depthAfterM": 2.9344689434607276
+    },
+    "south": {
+     "blocked": false,
+     "bedM": 1.5287799835205078,
+     "bedStepM": -0.0031843185424804688,
+     "depthBeforeM": 0.01786449526227383,
+     "depthAfterM": 0.1712940384121925
+    }
+   },
+   "faces": {
+    "west": {
+     "dischargeIntoCellM2S": 10.502706222487816,
+     "donorDepthBeforeM": 3.7165111743422,
+     "donorLimitM2S": 52.58621426032205,
+     "atDonorLimit": false
+    },
+    "east": {
+     "dischargeIntoCellM2S": -1.4052531937703898,
+     "donorDepthBeforeM": 1.3190326041976936,
+     "donorLimitM2S": 18.663452869334453,
+     "atDonorLimit": false
+    },
+    "north": {
+     "dischargeIntoCellM2S": 16.541731101197406,
+     "donorDepthBeforeM": 3.7547415681363803,
+     "donorLimitM2S": 53.127149450614624,
+     "atDonorLimit": false
+    },
+    "south": {
+     "dischargeIntoCellM2S": -1.9266236162187897,
+     "donorDepthBeforeM": 1.3190326041976936,
+     "donorLimitM2S": 18.663452869334453,
+     "atDonorLimit": false
+    }
+   },
+   "donorHitsInTheStep": 42
+  },
+  {
+   "step": 1413,
+   "timeS": 99.86325053461398,
+   "changeM": 2.185987837259126,
+   "rose": true,
+   "siteRow": 354,
+   "siteColumn": 644,
+   "bedM": 1.1176643371582031,
+   "depthBeforeM": 1.165945071417149,
+   "depthAfterM": 3.3519329086762752,
+   "atTheInflow": false,
+   "rowsFromTheInflowEdge": 354,
+   "onTheFront": false,
+   "cellWasDry": false,
+   "dryNeighbours": 0,
+   "largestBedStepToANeighbourM": 0.035559654235839844,
+   "blockedNeighbours": 0,
+   "neighbours": {
+    "west": {
+     "blocked": false,
+     "bedM": 1.1105022430419922,
+     "bedStepM": -0.0071620941162109375,
+     "depthBeforeM": 4.210562254178335,
+     "depthAfterM": 4.049239888446754
+    },
+    "east": {
+     "blocked": false,
+     "bedM": 1.153223991394043,
+     "bedStepM": 0.035559654235839844,
+     "depthBeforeM": 0.027742205781417097,
+     "depthAfterM": 0.37753125234232243
+    },
+    "north": {
+     "blocked": false,
+     "bedM": 1.147226333618164,
+     "bedStepM": 0.029561996459960938,
+     "depthBeforeM": 4.404552290485903,
+     "depthAfterM": 3.4173594955284483
+    },
+    "south": {
+     "blocked": false,
+     "bedM": 1.0969047546386719,
+     "bedStepM": -0.02075958251953125,
+     "depthBeforeM": 0.008264832731581948,
+     "depthAfterM": 0.1340925899624698
+    }
+   },
+   "faces": {
+    "west": {
+     "dischargeIntoCellM2S": 13.45501576399179,
+     "donorDepthBeforeM": 4.210562254178335,
+     "donorLimitM2S": 59.57671549146791,
+     "atDonorLimit": false
+    },
+    "east": {
+     "dischargeIntoCellM2S": -1.098214275179647,
+     "donorDepthBeforeM": 1.165945071417149,
+     "donorLimitM2S": 16.49736391608204,
+     "atDonorLimit": false
+    },
+    "north": {
+     "dischargeIntoCellM2S": 20.135706892484524,
+     "donorDepthBeforeM": 4.404552290485903,
+     "donorLimitM2S": 62.32154824861493,
+     "atDonorLimit": false
+    },
+    "south": {
+     "dischargeIntoCellM2S": -1.5622032138670652,
+     "donorDepthBeforeM": 1.165945071417149,
+     "donorLimitM2S": 16.49736391608204,
+     "atDonorLimit": false
+    }
+   },
+   "donorHitsInTheStep": 63
+  },
+  {
+   "step": 1424,
+   "timeS": 100.640671451727,
+   "changeM": 2.2241567166566947,
+   "rose": true,
+   "siteRow": 357,
+   "siteColumn": 647,
+   "bedM": 1.1122121810913086,
+   "depthBeforeM": 1.453590237972203,
+   "depthAfterM": 3.6777469546288977,
+   "atTheInflow": false,
+   "rowsFromTheInflowEdge": 357,
+   "onTheFront": false,
+   "cellWasDry": false,
+   "dryNeighbours": 0,
+   "largestBedStepToANeighbourM": 0.025297164916992188,
+   "blockedNeighbours": 0,
+   "neighbours": {
+    "west": {
+     "blocked": false,
+     "bedM": 1.0869150161743164,
+     "bedStepM": -0.025297164916992188,
+     "depthBeforeM": 4.393308478475401,
+     "depthAfterM": 3.8310180183195817
+    },
+    "east": {
+     "blocked": false,
+     "bedM": 1.1106882095336914,
+     "bedStepM": -0.0015239715576171875,
+     "depthBeforeM": 0.04064068373083146,
+     "depthAfterM": 0.5291199611180508
+    },
+    "north": {
+     "blocked": false,
+     "bedM": 1.1332969665527344,
+     "bedStepM": 0.02108478546142578,
+     "depthBeforeM": 4.365764526954081,
+     "depthAfterM": 3.19486691729412
+    },
+    "south": {
+     "blocked": false,
+     "bedM": 1.1072864532470703,
+     "bedStepM": -0.004925727844238281,
+     "depthBeforeM": 0.011663004710823644,
+     "depthAfterM": 0.19237667257468385
+    }
+   },
+   "faces": {
+    "west": {
+     "dischargeIntoCellM2S": 14.753919004390585,
+     "donorDepthBeforeM": 4.393308478475401,
+     "donorLimitM2S": 62.16245562659646,
+     "atDonorLimit": false
+    },
+    "east": {
+     "dischargeIntoCellM2S": -1.7594177758327278,
+     "donorDepthBeforeM": 1.453590237972203,
+     "donorLimitM2S": 20.56735581166334,
+     "atDonorLimit": false
+    },
+    "north": {
+     "dischargeIntoCellM2S": 20.677252477655692,
+     "donorDepthBeforeM": 4.365764526954081,
+     "donorLimitM2S": 61.77272663929362,
+     "atDonorLimit": false
+    },
+    "south": {
+     "dischargeIntoCellM2S": -2.2013837371673595,
+     "donorDepthBeforeM": 1.453590237972203,
+     "donorLimitM2S": 20.56735581166334,
+     "atDonorLimit": false
+    }
+   },
+   "donorHitsInTheStep": 80
+  },
+  {
+   "step": 1698,
+   "timeS": 120.00551975072403,
+   "changeM": 2.399767369689573,
+   "rose": true,
+   "siteRow": 409,
+   "siteColumn": 737,
+   "bedM": 0.7916765213012695,
+   "depthBeforeM": 1.9896169371017285,
+   "depthAfterM": 4.389384306791301,
+   "atTheInflow": false,
+   "rowsFromTheInflowEdge": 409,
+   "onTheFront": false,
+   "cellWasDry": false,
+   "dryNeighbours": 0,
+   "largestBedStepToANeighbourM": 0.054046630859375,
+   "blockedNeighbours": 0,
+   "neighbours": {
+    "west": {
+     "blocked": false,
+     "bedM": 0.8029022216796875,
+     "bedStepM": 0.011225700378417969,
+     "depthBeforeM": 4.515887470870615,
+     "depthAfterM": 3.2022351650750647
+    },
+    "east": {
+     "blocked": false,
+     "bedM": 0.8457231521606445,
+     "bedStepM": 0.054046630859375,
+     "depthBeforeM": 0.015653754269943237,
+     "depthAfterM": 0.31762716360851134
+    },
+    "north": {
+     "blocked": false,
+     "bedM": 0.7923088073730469,
+     "bedStepM": 0.0006322860717773438,
+     "depthBeforeM": 4.789841451180465,
+     "depthAfterM": 3.7842611497208836
+    },
+    "south": {
+     "blocked": false,
+     "bedM": 0.7701559066772461,
+     "bedStepM": -0.021520614624023438,
+     "depthBeforeM": 0.06637825561445304,
+     "depthAfterM": 0.8459964967701756
+    }
+   },
+   "faces": {
+    "west": {
+     "dischargeIntoCellM2S": 23.150137700988704,
+     "donorDepthBeforeM": 4.515887470870615,
+     "donorLimitM2S": 63.896868589595286,
+     "atDonorLimit": false
+    },
+    "east": {
+     "dischargeIntoCellM2S": -3.5619498822562528,
+     "donorDepthBeforeM": 1.9896169371017285,
+     "donorLimitM2S": 28.151784736370516,
+     "atDonorLimit": false
+    },
+    "north": {
+     "dischargeIntoCellM2S": 17.55907084584985,
+     "donorDepthBeforeM": 4.789841451180465,
+     "donorLimitM2S": 67.77313911058776,
+     "atDonorLimit": false
+    },
+    "south": {
+     "dischargeIntoCellM2S": -3.192112249675821,
+     "donorDepthBeforeM": 1.9896169371017285,
+     "donorLimitM2S": 28.151784736370516,
+     "atDonorLimit": false
+    }
+   },
+   "donorHitsInTheStep": 140
+  },
+  {
+   "step": 1718,
+   "timeS": 121.41901232729316,
+   "changeM": 2.6241113613888545,
+   "rose": true,
+   "siteRow": 417,
+   "siteColumn": 741,
+   "bedM": 0.6463336944580078,
+   "depthBeforeM": 1.6606985999978092,
+   "depthAfterM": 4.284809961386664,
+   "atTheInflow": false,
+   "rowsFromTheInflowEdge": 417,
+   "onTheFront": false,
+   "cellWasDry": false,
+   "dryNeighbours": 0,
+   "largestBedStepToANeighbourM": 0.06148815155029297,
+   "blockedNeighbours": 0,
+   "neighbours": {
+    "west": {
+     "blocked": false,
+     "bedM": 0.7078218460083008,
+     "bedStepM": 0.06148815155029297,
+     "depthBeforeM": 4.700165063530711,
+     "depthAfterM": 3.2171371008580065
+    },
+    "east": {
+     "blocked": false,
+     "bedM": 0.6411619186401367,
+     "bedStepM": -0.005171775817871094,
+     "depthBeforeM": 0.009033047395087604,
+     "depthAfterM": 0.2596063836292762
+    },
+    "north": {
+     "blocked": false,
+     "bedM": 0.6072969436645508,
+     "bedStepM": -0.03903675079345703,
+     "depthBeforeM": 4.9315916485408025,
+     "depthAfterM": 3.7001347491581122
+    },
+    "south": {
+     "blocked": false,
+     "bedM": 0.6876239776611328,
+     "bedStepM": 0.041290283203125,
+     "depthBeforeM": 0.019672473178365374,
+     "depthAfterM": 0.482859879623979
+    }
+   },
+   "faces": {
+    "west": {
+     "dischargeIntoCellM2S": 22.616087934850714,
+     "donorDepthBeforeM": 4.700165063530711,
+     "donorLimitM2S": 66.50427659038391,
+     "atDonorLimit": false
+    },
+    "east": {
+     "dischargeIntoCellM2S": -2.6521987595320002,
+     "donorDepthBeforeM": 1.6606985999978092,
+     "donorLimitM2S": 23.497804339780714,
+     "atDonorLimit": false
+    },
+    "north": {
+     "dischargeIntoCellM2S": 19.41660977904748,
+     "donorDepthBeforeM": 4.9315916485408025,
+     "donorLimitM2S": 69.77881214644323,
+     "atDonorLimit": false
+    },
+    "south": {
+     "dischargeIntoCellM2S": -2.251031069108593,
+     "donorDepthBeforeM": 1.6606985999978092,
+     "donorLimitM2S": 23.497804339780714,
+     "atDonorLimit": false
+    }
+   },
+   "donorHitsInTheStep": 110
+  },
+  {
+   "step": 1846,
+   "timeS": 130.46536481733605,
+   "changeM": 2.4898992383410663,
+   "rose": true,
+   "siteRow": 447,
+   "siteColumn": 781,
+   "bedM": 0.6847000122070312,
+   "depthBeforeM": 1.4536565032156386,
+   "depthAfterM": 3.943555741556705,
+   "atTheInflow": false,
+   "rowsFromTheInflowEdge": 447,
+   "onTheFront": false,
+   "cellWasDry": false,
+   "dryNeighbours": 0,
+   "largestBedStepToANeighbourM": 0.1296100616455078,
+   "blockedNeighbours": 0,
+   "neighbours": {
+    "west": {
+     "blocked": false,
+     "bedM": 0.7369766235351562,
+     "bedStepM": 0.052276611328125,
+     "depthBeforeM": 4.606682309370109,
+     "depthAfterM": 3.218422393098226
+    },
+    "east": {
+     "blocked": false,
+     "bedM": 0.6796131134033203,
+     "bedStepM": -0.0050868988037109375,
+     "depthBeforeM": 0.008193997369166555,
+     "depthAfterM": 0.1973789981358615
+    },
+    "north": {
+     "blocked": false,
+     "bedM": 0.6895380020141602,
+     "bedStepM": 0.004837989807128906,
+     "depthBeforeM": 4.647464593729853,
+     "depthAfterM": 3.871017381367414
+    },
+    "south": {
+     "blocked": false,
+     "bedM": 0.8143100738525391,
+     "bedStepM": 0.1296100616455078,
+     "depthBeforeM": 0.011137101164528915,
+     "depthAfterM": 0.3128017513709005
+    }
+   },
+   "faces": {
+    "west": {
+     "dischargeIntoCellM2S": 21.68497887315326,
+     "donorDepthBeforeM": 4.606682309370109,
+     "donorLimitM2S": 65.18155646138968,
+     "atDonorLimit": false
+    },
+    "east": {
+     "dischargeIntoCellM2S": -2.139438931388375,
+     "donorDepthBeforeM": 1.4536565032156386,
+     "donorLimitM2S": 20.568293421729837,
+     "atDonorLimit": false
+    },
+    "north": {
+     "dischargeIntoCellM2S": 17.252053213148642,
+     "donorDepthBeforeM": 4.647464593729853,
+     "donorLimitM2S": 65.75859924231081,
+     "atDonorLimit": false
+    },
+    "south": {
+     "dischargeIntoCellM2S": -1.5671394600741457,
+     "donorDepthBeforeM": 1.4536565032156386,
+     "donorLimitM2S": 20.568293421729837,
+     "atDonorLimit": false
+    }
+   },
+   "donorHitsInTheStep": 87
+  },
+  {
+   "step": 2108,
+   "timeS": 148.98211757039533,
+   "changeM": 2.5208414973665203,
+   "rose": true,
+   "siteRow": 503,
+   "siteColumn": 861,
+   "bedM": 0.5593605041503906,
+   "depthBeforeM": 1.1741419769031196,
+   "depthAfterM": 3.69498347426964,
+   "atTheInflow": false,
+   "rowsFromTheInflowEdge": 503,
+   "onTheFront": false,
+   "cellWasDry": false,
+   "dryNeighbours": 0,
+   "largestBedStepToANeighbourM": 0.0909109115600586,
+   "blockedNeighbours": 0,
+   "neighbours": {
+    "west": {
+     "blocked": false,
+     "bedM": 0.5873279571533203,
+     "bedStepM": 0.027967453002929688,
+     "depthBeforeM": 4.92502828492359,
+     "depthAfterM": 3.635026385050981
+    },
+    "east": {
+     "blocked": false,
+     "bedM": 0.5606021881103516,
+     "bedStepM": 0.0012416839599609375,
+     "depthBeforeM": 0.0075705655072488085,
+     "depthAfterM": 0.12845777623559507
+    },
+    "north": {
+     "blocked": false,
+     "bedM": 0.5336084365844727,
+     "bedStepM": -0.02575206756591797,
+     "depthBeforeM": 4.475855740732051,
+     "depthAfterM": 4.794117064943674
+    },
+    "south": {
+     "blocked": false,
+     "bedM": 0.6502714157104492,
+     "bedStepM": 0.0909109115600586,
+     "depthBeforeM": 0.031494070198458346,
+     "depthAfterM": 0.4739887302891598
+    }
+   },
+   "faces": {
+    "west": {
+     "dischargeIntoCellM2S": 24.777491385364304,
+     "donorDepthBeforeM": 4.92502828492359,
+     "donorLimitM2S": 69.68594482296363,
+     "atDonorLimit": false
+    },
+    "east": {
+     "dischargeIntoCellM2S": -1.6360352768288664,
+     "donorDepthBeforeM": 1.1741419769031196,
+     "donorLimitM2S": 16.61334479382907,
+     "atDonorLimit": false
+    },
+    "north": {
+     "dischargeIntoCellM2S": 13.466165909988307,
+     "donorDepthBeforeM": 4.475855740732051,
+     "donorLimitM2S": 63.33044566241264,
+     "atDonorLimit": false
+    },
+    "south": {
+     "dischargeIntoCellM2S": -0.9393554969547614,
+     "donorDepthBeforeM": 1.1741419769031196,
+     "donorLimitM2S": 16.61334479382907,
+     "atDonorLimit": false
+    }
+   },
+   "donorHitsInTheStep": 89
+  },
+  {
+   "step": 2153,
+   "timeS": 152.1624758676765,
+   "changeM": 2.4330148753692185,
+   "rose": true,
+   "siteRow": 510,
+   "siteColumn": 878,
+   "bedM": 0.4177827835083008,
+   "depthBeforeM": 1.3173214711957915,
+   "depthAfterM": 3.75033634656501,
+   "atTheInflow": false,
+   "rowsFromTheInflowEdge": 510,
+   "onTheFront": false,
+   "cellWasDry": false,
+   "dryNeighbours": 0,
+   "largestBedStepToANeighbourM": 0.3203716278076172,
+   "blockedNeighbours": 0,
+   "neighbours": {
+    "west": {
+     "blocked": false,
+     "bedM": 0.5097208023071289,
+     "bedStepM": 0.09193801879882812,
+     "depthBeforeM": 4.763788566998043,
+     "depthAfterM": 3.485203426078775
+    },
+    "east": {
+     "blocked": false,
+     "bedM": 0.3413257598876953,
+     "bedStepM": -0.07645702362060547,
+     "depthBeforeM": 0.011118243716833228,
+     "depthAfterM": 0.16123348513674154
+    },
+    "north": {
+     "blocked": false,
+     "bedM": 0.24207019805908203,
+     "bedStepM": -0.17571258544921875,
+     "depthBeforeM": 4.534809444231383,
+     "depthAfterM": 4.656597854371996
+    },
+    "south": {
+     "blocked": false,
+     "bedM": 0.738154411315918,
+     "bedStepM": 0.3203716278076172,
+     "depthBeforeM": 0.026944440334795414,
+     "depthAfterM": 0.3963213175669886
+    }
+   },
+   "faces": {
+    "west": {
+     "dischargeIntoCellM2S": 24.445770403247902,
+     "donorDepthBeforeM": 4.763788566998043,
+     "donorLimitM2S": 67.40450775568308,
+     "atDonorLimit": false
+    },
+    "east": {
+     "dischargeIntoCellM2S": -2.046476246007573,
+     "donorDepthBeforeM": 1.3173214711957915,
+     "donorLimitM2S": 18.639241451032486,
+     "atDonorLimit": false
+    },
+    "north": {
+     "dischargeIntoCellM2S": 12.86735236856722,
+     "donorDepthBeforeM": 4.534809444231383,
+     "donorLimitM2S": 64.16460219746035,
+     "atDonorLimit": false
+    },
+    "south": {
+     "dischargeIntoCellM2S": -0.8410695443629536,
+     "donorDepthBeforeM": 1.3173214711957915,
+     "donorLimitM2S": 18.639241451032486,
+     "atDonorLimit": false
+    }
+   },
+   "donorHitsInTheStep": 93
+  },
+  {
+   "step": 2367,
+   "timeS": 167.2868464369692,
+   "changeM": 3.041101998759782,
+   "rose": true,
+   "siteRow": 488,
+   "siteColumn": 968,
+   "bedM": 0.5820827484130859,
+   "depthBeforeM": 3.0313646874640128,
+   "depthAfterM": 6.072466686223795,
+   "atTheInflow": false,
+   "rowsFromTheInflowEdge": 488,
+   "onTheFront": false,
+   "cellWasDry": false,
+   "dryNeighbours": 0,
+   "largestBedStepToANeighbourM": 0.048625946044921875,
+   "blockedNeighbours": 0,
+   "neighbours": {
+    "west": {
+     "blocked": false,
+     "bedM": 0.5883712768554688,
+     "bedStepM": 0.0062885284423828125,
+     "depthBeforeM": 6.353873834781833,
+     "depthAfterM": 4.459639572549328
+    },
+    "east": {
+     "blocked": false,
+     "bedM": 0.5883426666259766,
+     "bedStepM": 0.006259918212890625,
+     "depthBeforeM": 0.0719857748750899,
+     "depthAfterM": 0.6775601442863531
+    },
+    "north": {
+     "blocked": false,
+     "bedM": 0.6131143569946289,
+     "bedStepM": 0.03103160858154297,
+     "depthBeforeM": 4.467057431948571,
+     "depthAfterM": 5.8141659603028915
+    },
+    "south": {
+     "blocked": false,
+     "bedM": 0.5334568023681641,
+     "bedStepM": -0.048625946044921875,
+     "depthBeforeM": 3.3955474736830595,
+     "depthAfterM": 5.433628812029472
+    }
+   },
+   "faces": {
+    "west": {
+     "dischargeIntoCellM2S": 43.764971378882585,
+     "donorDepthBeforeM": 6.353873834781833,
+     "donorLimitM2S": 89.90317940266382,
+     "atDonorLimit": false
+    },
+    "east": {
+     "dischargeIntoCellM2S": -8.551675521686692,
+     "donorDepthBeforeM": 3.0313646874640128,
+     "donorLimitM2S": 42.89183739219378,
+     "atDonorLimit": false
+    },
+    "north": {
+     "dischargeIntoCellM2S": 6.508826352496574,
+     "donorDepthBeforeM": 4.467057431948571,
+     "donorLimitM2S": 63.20595531942358,
+     "atDonorLimit": false
+    },
+    "south": {
+     "dischargeIntoCellM2S": 1.3074917998982267,
+     "donorDepthBeforeM": 3.3955474736830595,
+     "donorLimitM2S": 48.04478679222497,
+     "atDonorLimit": false
+    }
+   },
+   "donorHitsInTheStep": 44
+  },
+  {
+   "step": 2436,
+   "timeS": 172.16339582613367,
+   "changeM": 2.572553736276374,
+   "rose": true,
+   "siteRow": 496,
+   "siteColumn": 999,
+   "bedM": 0.1758251190185547,
+   "depthBeforeM": 2.623484561676304,
+   "depthAfterM": 5.196038297952678,
+   "atTheInflow": false,
+   "rowsFromTheInflowEdge": 496,
+   "onTheFront": false,
+   "cellWasDry": false,
+   "dryNeighbours": 0,
+   "largestBedStepToANeighbourM": 0.034592628479003906,
+   "blockedNeighbours": 0,
+   "neighbours": {
+    "west": {
+     "blocked": false,
+     "bedM": 0.14123249053955078,
+     "bedStepM": -0.034592628479003906,
+     "depthBeforeM": 5.877967108716275,
+     "depthAfterM": 4.9377613581092685
+    },
+    "east": {
+     "outsideTheGrid": true
+    },
+    "north": {
+     "blocked": false,
+     "bedM": 0.1667308807373047,
+     "bedStepM": -0.00909423828125,
+     "depthBeforeM": 3.39019982051122,
+     "depthAfterM": 5.8580653466213874
+    },
+    "south": {
+     "blocked": false,
+     "bedM": 0.1813182830810547,
+     "bedStepM": 0.0054931640625,
+     "depthBeforeM": 1.86401018105707,
+     "depthAfterM": 4.383897688045774
+    }
+   },
+   "faces": {
+    "west": {
+     "dischargeIntoCellM2S": 38.801995339231425,
+     "donorDepthBeforeM": 5.877967108716275,
+     "donorLimitM2S": 83.16940896828828,
+     "atDonorLimit": false
+    },
+    "east": {
+     "dischargeIntoCellM2S": -3.0056774946622573,
+     "donorDepthBeforeM": 2.623484561676304,
+     "donorLimitM2S": 37.12059907727175,
+     "atDonorLimit": false
+    },
+    "north": {
+     "dischargeIntoCellM2S": 2.1534978205150845,
+     "donorDepthBeforeM": 3.39019982051122,
+     "donorLimitM2S": 47.969120980313605,
+     "atDonorLimit": false
+    },
+    "south": {
+     "dischargeIntoCellM2S": -1.5498546193690217,
+     "donorDepthBeforeM": 2.623484561676304,
+     "donorLimitM2S": 37.12059907727175,
+     "atDonorLimit": false
+    }
+   },
+   "donorHitsInTheStep": 51
+  },
+  {
+   "step": 2551,
+   "timeS": 180.29097814140778,
+   "changeM": 0.2884051802619383,
+   "rose": true,
+   "siteRow": 548,
+   "siteColumn": 997,
+   "bedM": 5.152858734130859,
+   "depthBeforeM": 0.6654050399914779,
+   "depthAfterM": 0.9538102202534162,
+   "atTheInflow": false,
+   "rowsFromTheInflowEdge": 548,
+   "onTheFront": false,
+   "cellWasDry": false,
+   "dryNeighbours": 0,
+   "largestBedStepToANeighbourM": 0.31270599365234375,
+   "blockedNeighbours": 0,
+   "neighbours": {
+    "west": {
+     "blocked": false,
+     "bedM": 5.263919830322266,
+     "bedStepM": 0.11106109619140625,
+     "depthBeforeM": 1.147697940893664,
+     "depthAfterM": 1.320992244994693
+    },
+    "east": {
+     "blocked": false,
+     "bedM": 5.115318298339844,
+     "bedStepM": -0.037540435791015625,
+     "depthBeforeM": 0.15887153494881662,
+     "depthAfterM": 0.3138056723418287
+    },
+    "north": {
+     "blocked": false,
+     "bedM": 4.840152740478516,
+     "bedStepM": -0.31270599365234375,
+     "depthBeforeM": 1.671193797526199,
+     "depthAfterM": 1.6275445035413094
+    },
+    "south": {
+     "blocked": false,
+     "bedM": 5.45738410949707,
+     "bedStepM": 0.30452537536621094,
+     "depthBeforeM": 0.02943742223569617,
+     "depthAfterM": 0.059226720101638944
+    }
+   },
+   "faces": {
+    "west": {
+     "dischargeIntoCellM2S": 1.3591889110778326,
+     "donorDepthBeforeM": 1.147697940893664,
+     "donorLimitM2S": 16.23917889514937,
+     "atDonorLimit": false
+    },
+    "east": {
+     "dischargeIntoCellM2S": -0.46914478101390156,
+     "donorDepthBeforeM": 0.6654050399914779,
+     "donorLimitM2S": 9.415048243217846,
+     "atDonorLimit": false
+    },
+    "north": {
+     "dischargeIntoCellM2S": 3.5764756489713094,
+     "donorDepthBeforeM": 1.671193797526199,
+     "donorLimitM2S": 23.646304554106045,
+     "atDonorLimit": false
+    },
+    "south": {
+     "dischargeIntoCellM2S": -0.3857741841493584,
+     "donorDepthBeforeM": 0.6654050399914779,
+     "donorLimitM2S": 9.415048243217846,
+     "atDonorLimit": false
+    }
+   },
+   "donorHitsInTheStep": 61
+  },
+  {
+   "step": 2721,
+   "timeS": 192.30566504224777,
+   "changeM": 0.18215572727146673,
+   "rose": true,
+   "siteRow": 420,
+   "siteColumn": 555,
+   "bedM": 8.542154312133789,
+   "depthBeforeM": 0.46452874203137234,
+   "depthAfterM": 0.6466844693028391,
+   "atTheInflow": false,
+   "rowsFromTheInflowEdge": 420,
+   "onTheFront": false,
+   "cellWasDry": false,
+   "dryNeighbours": 0,
+   "largestBedStepToANeighbourM": 0.03794288635253906,
+   "blockedNeighbours": 1,
+   "neighbours": {
+    "west": {
+     "blocked": true,
+     "bedM": 114.30485534667969,
+     "bedStepM": 105.7627010345459,
+     "depthBeforeM": 0,
+     "depthAfterM": 0
+    },
+    "east": {
+     "blocked": false,
+     "bedM": 8.528160095214844,
+     "bedStepM": -0.013994216918945312,
+     "depthBeforeM": 0.8769948645774045,
+     "depthAfterM": 0.8732743712718409
+    },
+    "north": {
+     "blocked": false,
+     "bedM": 8.580097198486328,
+     "bedStepM": 0.03794288635253906,
+     "depthBeforeM": 0.9762184712095833,
+     "depthAfterM": 1.0376851193858674
+    },
+    "south": {
+     "blocked": false,
+     "bedM": 8.52787971496582,
+     "bedStepM": -0.01427459716796875,
+     "depthBeforeM": 0.03539133818681027,
+     "depthAfterM": 0.07579811133927727
+    }
+   },
+   "faces": {
+    "west": {
+     "dischargeIntoCellM2S": 0,
+     "donorDepthBeforeM": 0.46452874203137234,
+     "donorLimitM2S": 6.572779365546558,
+     "atDonorLimit": false
+    },
+    "east": {
+     "dischargeIntoCellM2S": 1.4230388596630568,
+     "donorDepthBeforeM": 0.8769948645774045,
+     "donorLimitM2S": 12.408906549845662,
+     "atDonorLimit": false
+    },
+    "north": {
+     "dischargeIntoCellM2S": 1.5210907703565901,
+     "donorDepthBeforeM": 0.9762184712095833,
+     "donorLimitM2S": 13.812856004932444,
+     "atDonorLimit": false
+    },
+    "south": {
+     "dischargeIntoCellM2S": -0.3667446434838414,
+     "donorDepthBeforeM": 0.46452874203137234,
+     "donorLimitM2S": 6.572779365546558,
+     "atDonorLimit": false
+    }
+   },
+   "donorHitsInTheStep": 65
+  },
+  {
+   "step": 2835,
+   "timeS": 200.3625727286934,
+   "changeM": 0.16537562128981353,
+   "rose": true,
+   "siteRow": 408,
+   "siteColumn": 884,
+   "bedM": 7.681638717651367,
+   "depthBeforeM": 0.41594998737609523,
+   "depthAfterM": 0.5813256086659088,
+   "atTheInflow": false,
+   "rowsFromTheInflowEdge": 408,
+   "onTheFront": false,
+   "cellWasDry": false,
+   "dryNeighbours": 0,
+   "largestBedStepToANeighbourM": 0.03087615966796875,
+   "blockedNeighbours": 0,
+   "neighbours": {
+    "west": {
+     "blocked": false,
+     "bedM": 7.683074951171875,
+     "bedStepM": 0.0014362335205078125,
+     "depthBeforeM": 0.8893938134693196,
+     "depthAfterM": 0.8935584521033975
+    },
+    "east": {
+     "blocked": false,
+     "bedM": 7.695089340209961,
+     "bedStepM": 0.01345062255859375,
+     "depthBeforeM": 0.03254430758655864,
+     "depthAfterM": 0.06965734991062089
+    },
+    "north": {
+     "blocked": false,
+     "bedM": 7.712514877319336,
+     "bedStepM": 0.03087615966796875,
+     "depthBeforeM": 0.03099264283465919,
+     "depthAfterM": 0.0671369873642016
+    },
+    "south": {
+     "blocked": false,
+     "bedM": 7.690116882324219,
+     "bedStepM": 0.008478164672851562,
+     "depthBeforeM": 0.8942266745399926,
+     "depthAfterM": 0.9035283739044726
+    }
+   },
+   "faces": {
+    "west": {
+     "dischargeIntoCellM2S": 1.4660277899860883,
+     "donorDepthBeforeM": 0.8893938134693196,
+     "donorLimitM2S": 12.584343606926065,
+     "atDonorLimit": false
+    },
+    "east": {
+     "dischargeIntoCellM2S": -0.29685371841623487,
+     "donorDepthBeforeM": 0.41594998737609523,
+     "donorLimitM2S": 5.885421604203579,
+     "atDonorLimit": false
+    },
+    "north": {
+     "dischargeIntoCellM2S": -0.2682960563305131,
+     "donorDepthBeforeM": 0.41594998737609523,
+     "donorLimitM2S": 5.885421604203579,
+     "atDonorLimit": false
+    },
+    "south": {
+     "dischargeIntoCellM2S": 1.4390793928314796,
+     "donorDepthBeforeM": 0.8942266745399926,
+     "donorLimitM2S": 12.652725445653555,
+     "atDonorLimit": false
+    }
+   },
+   "donorHitsInTheStep": 57
+  },
+  {
+   "step": 2973,
+   "timeS": 210.11567150702234,
+   "changeM": 0.11827332872595142,
+   "rose": true,
+   "siteRow": 398,
+   "siteColumn": 904,
+   "bedM": 8.013444900512695,
+   "depthBeforeM": 0.5227690650033244,
+   "depthAfterM": 0.6410423937292759,
+   "atTheInflow": false,
+   "rowsFromTheInflowEdge": 398,
+   "onTheFront": false,
+   "cellWasDry": false,
+   "dryNeighbours": 0,
+   "largestBedStepToANeighbourM": 0.07111358642578125,
+   "blockedNeighbours": 1,
+   "neighbours": {
+    "west": {
+     "blocked": false,
+     "bedM": 7.942331314086914,
+     "bedStepM": -0.07111358642578125,
+     "depthBeforeM": 0.6962488546489566,
+     "depthAfterM": 0.6898023995579123
+    },
+    "east": {
+     "blocked": true,
+     "bedM": 114.30485534667969,
+     "bedStepM": 106.29141044616699,
+     "depthBeforeM": 0,
+     "depthAfterM": 0
+    },
+    "north": {
+     "blocked": false,
+     "bedM": 8.009773254394531,
+     "bedStepM": -0.0036716461181640625,
+     "depthBeforeM": 0.0678834886297399,
+     "depthAfterM": 0.11957880438122409
+    },
+    "south": {
+     "blocked": false,
+     "bedM": 8.014354705810547,
+     "bedStepM": 0.0009098052978515625,
+     "depthBeforeM": 0.8360372078923186,
+     "depthAfterM": 0.8395205233881242
+    }
+   },
+   "faces": {
+    "west": {
+     "dischargeIntoCellM2S": 0.8025662384684139,
+     "donorDepthBeforeM": 0.6962488546489566,
+     "donorLimitM2S": 9.851468146212195,
+     "atDonorLimit": false
+    },
+    "east": {
+     "dischargeIntoCellM2S": 0,
+     "donorDepthBeforeM": 0,
+     "donorLimitM2S": 0,
+     "atDonorLimit": false
+    },
+    "north": {
+     "dischargeIntoCellM2S": -0.5196442361323291,
+     "donorDepthBeforeM": 0.5227690650033244,
+     "donorLimitM2S": 7.396842030428898,
+     "atDonorLimit": false
+    },
+    "south": {
+     "dischargeIntoCellM2S": 1.390568622043702,
+     "donorDepthBeforeM": 0.8360372078923186,
+     "donorLimitM2S": 11.829382364660386,
+     "atDonorLimit": false
+    }
+   },
+   "donorHitsInTheStep": 63
+  },
+  {
+   "step": 3142,
+   "timeS": 222.05968377903386,
+   "changeM": 0.09091078008663223,
+   "rose": true,
+   "siteRow": 567,
+   "siteColumn": 938,
+   "bedM": 6.468751907348633,
+   "depthBeforeM": 0.872869313494417,
+   "depthAfterM": 0.9637800935810492,
+   "atTheInflow": false,
+   "rowsFromTheInflowEdge": 567,
+   "onTheFront": true,
+   "cellWasDry": false,
+   "dryNeighbours": 1,
+   "largestBedStepToANeighbourM": 0.7896957397460938,
+   "blockedNeighbours": 2,
+   "neighbours": {
+    "west": {
+     "blocked": true,
+     "bedM": 114.30485534667969,
+     "bedStepM": 107.83610343933105,
+     "depthBeforeM": 0,
+     "depthAfterM": 0
+    },
+    "east": {
+     "blocked": false,
+     "bedM": 7.258447647094727,
+     "bedStepM": 0.7896957397460938,
+     "depthBeforeM": 0,
+     "depthAfterM": 0.0003389743251333186
+    },
+    "north": {
+     "blocked": false,
+     "bedM": 6.976640701293945,
+     "bedStepM": 0.5078887939453125,
+     "depthBeforeM": 0.5638921891204024,
+     "depthAfterM": 0.6044281644825086
+    },
+    "south": {
+     "blocked": true,
+     "bedM": 114.30485534667969,
+     "bedStepM": 107.83610343933105,
+     "depthBeforeM": 0,
+     "depthAfterM": 0
+    }
+   },
+   "faces": {
+    "west": {
+     "dischargeIntoCellM2S": 0,
+     "donorDepthBeforeM": 0.872869313494417,
+     "donorLimitM2S": 12.350532687097816,
+     "atDonorLimit": false
+    },
+    "east": {
+     "dischargeIntoCellM2S": -0.004796266082359822,
+     "donorDepthBeforeM": 0.872869313494417,
+     "donorLimitM2S": 12.350532687097816,
+     "atDonorLimit": false
+    },
+    "north": {
+     "dischargeIntoCellM2S": 1.291124635875249,
+     "donorDepthBeforeM": 0.5638921891204024,
+     "donorLimitM2S": 7.978707472083928,
+     "atDonorLimit": false
+    },
+    "south": {
+     "dischargeIntoCellM2S": 0,
+     "donorDepthBeforeM": 0,
+     "donorLimitM2S": 0,
+     "atDonorLimit": false
+    }
+   },
+   "donorHitsInTheStep": 60
+  },
+  {
+   "step": 3358,
+   "timeS": 237.3254036059835,
+   "changeM": 0.09108258875461528,
+   "rose": true,
+   "siteRow": 375,
+   "siteColumn": 935,
+   "bedM": 8.14769172668457,
+   "depthBeforeM": 0.42111698917333285,
+   "depthAfterM": 0.5121995779279481,
+   "atTheInflow": false,
+   "rowsFromTheInflowEdge": 375,
+   "onTheFront": false,
+   "cellWasDry": false,
+   "dryNeighbours": 0,
+   "largestBedStepToANeighbourM": 0.03795051574707031,
+   "blockedNeighbours": 1,
+   "neighbours": {
+    "west": {
+     "blocked": false,
+     "bedM": 8.1097412109375,
+     "bedStepM": -0.03795051574707031,
+     "depthBeforeM": 0.7878072655381911,
+     "depthAfterM": 0.8058374250949004
+    },
+    "east": {
+     "blocked": false,
+     "bedM": 8.170417785644531,
+     "bedStepM": 0.022726058959960938,
+     "depthBeforeM": 0.05123489271390695,
+     "depthAfterM": 0.08178154706763446
+    },
+    "north": {
+     "blocked": true,
+     "bedM": 114.30485534667969,
+     "bedStepM": 106.15716361999512,
+     "depthBeforeM": 0,
+     "depthAfterM": 0
+    },
+    "south": {
+     "blocked": false,
+     "bedM": 8.176382064819336,
+     "bedStepM": 0.028690338134765625,
+     "depthBeforeM": 0.48345631203345996,
+     "depthAfterM": 0.50876331590335
+    }
+   },
+   "faces": {
+    "west": {
+     "dischargeIntoCellM2S": 1.2599479393692912,
+     "donorDepthBeforeM": 0.7878072655381911,
+     "donorLimitM2S": 11.146960070357443,
+     "atDonorLimit": false
+    },
+    "east": {
+     "dischargeIntoCellM2S": -0.3776480786874467,
+     "donorDepthBeforeM": 0.42111698917333285,
+     "donorLimitM2S": 5.958531316739584,
+     "atDonorLimit": false
+    },
+    "north": {
+     "dischargeIntoCellM2S": 0,
+     "donorDepthBeforeM": 0.42111698917333285,
+     "donorLimitM2S": 5.958531316739584,
+     "atDonorLimit": false
+    },
+    "south": {
+     "dischargeIntoCellM2S": 0.40645948994293807,
+     "donorDepthBeforeM": 0.48345631203345996,
+     "donorLimitM2S": 6.8405921622437695,
+     "atDonorLimit": false
+    }
+   },
+   "donorHitsInTheStep": 67
+  },
+  {
+   "step": 3401,
+   "timeS": 240.36441264560773,
+   "changeM": 0.07609878820394811,
+   "rose": true,
+   "siteRow": 376,
+   "siteColumn": 942,
+   "bedM": 8.16357421875,
+   "depthBeforeM": 0.4321424991115449,
+   "depthAfterM": 0.508241287315493,
+   "atTheInflow": false,
+   "rowsFromTheInflowEdge": 376,
+   "onTheFront": false,
+   "cellWasDry": false,
+   "dryNeighbours": 0,
+   "largestBedStepToANeighbourM": 0.3537464141845703,
+   "blockedNeighbours": 0,
+   "neighbours": {
+    "west": {
+     "blocked": false,
+     "bedM": 8.192855834960938,
+     "bedStepM": 0.0292816162109375,
+     "depthBeforeM": 0.6486569602360449,
+     "depthAfterM": 0.6635035787134321
+    },
+    "east": {
+     "blocked": false,
+     "bedM": 8.51732063293457,
+     "bedStepM": 0.3537464141845703,
+     "depthBeforeM": 0.003499008929938012,
+     "depthAfterM": 0.010620649716078484
+    },
+    "north": {
+     "blocked": false,
+     "bedM": 8.165716171264648,
+     "bedStepM": 0.0021419525146484375,
+     "depthBeforeM": 0.4247567789479634,
+     "depthAfterM": 0.49994714433532406
+    },
+    "south": {
+     "blocked": false,
+     "bedM": 8.166206359863281,
+     "bedStepM": 0.00263214111328125,
+     "depthBeforeM": 0.41414947758267695,
+     "depthAfterM": 0.4694247697065748
+    }
+   },
+   "faces": {
+    "west": {
+     "dischargeIntoCellM2S": 1.1569390939056023,
+     "donorDepthBeforeM": 0.6486569602360449,
+     "donorLimitM2S": 9.178073815009906,
+     "atDonorLimit": false
+    },
+    "east": {
+     "dischargeIntoCellM2S": -0.101369794592218,
+     "donorDepthBeforeM": 0.4321424991115449,
+     "donorLimitM2S": 6.114535106515016,
+     "atDonorLimit": false
+    },
+    "north": {
+     "dischargeIntoCellM2S": -0.01031208375273347,
+     "donorDepthBeforeM": 0.4321424991115449,
+     "donorLimitM2S": 6.114535106515016,
+     "atDonorLimit": false
+    },
+    "south": {
+     "dischargeIntoCellM2S": 0.031491109338969855,
+     "donorDepthBeforeM": 0.41414947758267695,
+     "donorLimitM2S": 5.859945562471709,
+     "atDonorLimit": false
+    }
+   },
+   "donorHitsInTheStep": 64
+  },
+  {
+   "step": 3545,
+   "timeS": 250.54155919690749,
+   "changeM": 0.05951478726542303,
+   "rose": true,
+   "siteRow": 374,
+   "siteColumn": 959,
+   "bedM": 8.084775924682617,
+   "depthBeforeM": 0.3270166599300713,
+   "depthAfterM": 0.3865314471954943,
+   "atTheInflow": false,
+   "rowsFromTheInflowEdge": 374,
+   "onTheFront": true,
+   "cellWasDry": false,
+   "dryNeighbours": 1,
+   "largestBedStepToANeighbourM": 0.4365978240966797,
+   "blockedNeighbours": 1,
+   "neighbours": {
+    "west": {
+     "blocked": false,
+     "bedM": 8.069353103637695,
+     "bedStepM": -0.015422821044921875,
+     "depthBeforeM": 0.5667166603893786,
+     "depthAfterM": 0.5837784811310941
+    },
+    "east": {
+     "blocked": false,
+     "bedM": 8.415613174438477,
+     "bedStepM": 0.3308372497558594,
+     "depthBeforeM": 0,
+     "depthAfterM": 0
+    },
+    "north": {
+     "blocked": true,
+     "bedM": 114.30485534667969,
+     "bedStepM": 106.22007942199707,
+     "depthBeforeM": 0,
+     "depthAfterM": 0
+    },
+    "south": {
+     "blocked": false,
+     "bedM": 8.521373748779297,
+     "bedStepM": 0.4365978240966797,
+     "depthBeforeM": 0.03351896757337983,
+     "depthAfterM": 0.04624173359868117
+    }
+   },
+   "faces": {
+    "west": {
+     "dischargeIntoCellM2S": 0.8334117214472738,
+     "donorDepthBeforeM": 0.5667166603893786,
+     "donorLimitM2S": 8.01867190225917,
+     "atDonorLimit": false
+    },
+    "east": {
+     "dischargeIntoCellM2S": 0,
+     "donorDepthBeforeM": 0,
+     "donorLimitM2S": 0,
+     "atDonorLimit": false
+    },
+    "north": {
+     "dischargeIntoCellM2S": 0,
+     "donorDepthBeforeM": 0.3270166599300713,
+     "donorLimitM2S": 4.627072902268696,
+     "atDonorLimit": false
+    },
+    "south": {
+     "dischargeIntoCellM2S": 0.00868378371448661,
+     "donorDepthBeforeM": 0.03351896757337983,
+     "donorLimitM2S": 0.4742715756560358,
+     "atDonorLimit": false
+    }
+   },
+   "donorHitsInTheStep": 68
+  },
+  {
+   "step": 3819,
+   "timeS": 269.90640749590284,
+   "changeM": 0.02698549507956785,
+   "rose": true,
+   "siteRow": 596,
+   "siteColumn": 977,
+   "bedM": 6.756975173950195,
+   "depthBeforeM": 0.19315481561873798,
+   "depthAfterM": 0.22014031069830584,
+   "atTheInflow": false,
+   "rowsFromTheInflowEdge": 596,
+   "onTheFront": false,
+   "cellWasDry": false,
+   "dryNeighbours": 0,
+   "largestBedStepToANeighbourM": 0.034008026123046875,
+   "blockedNeighbours": 1,
+   "neighbours": {
+    "west": {
+     "blocked": false,
+     "bedM": 6.790983200073242,
+     "bedStepM": 0.034008026123046875,
+     "depthBeforeM": 0.339920296844576,
+     "depthAfterM": 0.35070210954899395
+    },
+    "east": {
+     "blocked": false,
+     "bedM": 6.751564025878906,
+     "bedStepM": -0.0054111480712890625,
+     "depthBeforeM": 0.036038451189716846,
+     "depthAfterM": 0.04667288405824177
+    },
+    "north": {
+     "blocked": false,
+     "bedM": 6.734151840209961,
+     "bedStepM": -0.022823333740234375,
+     "depthBeforeM": 0.2701325043216259,
+     "depthAfterM": 0.282822576133409
+    },
+    "south": {
+     "blocked": true,
+     "bedM": 114.30485534667969,
+     "bedStepM": 107.54788017272949,
+     "depthBeforeM": 0,
+     "depthAfterM": 0
+    }
+   },
+   "faces": {
+    "west": {
+     "dischargeIntoCellM2S": 0.4251422906565227,
+     "donorDepthBeforeM": 0.339920296844576,
+     "donorLimitM2S": 4.8096509663972515,
+     "atDonorLimit": false
+    },
+    "east": {
+     "dischargeIntoCellM2S": -0.1493625422370064,
+     "donorDepthBeforeM": 0.19315481561873798,
+     "donorLimitM2S": 2.7330149279956717,
+     "atDonorLimit": false
+    },
+    "north": {
+     "dischargeIntoCellM2S": 0.10604744369869065,
+     "donorDepthBeforeM": 0.2701325043216259,
+     "donorLimitM2S": 3.8221991229311008,
+     "atDonorLimit": false
+    },
+    "south": {
+     "dischargeIntoCellM2S": 0,
+     "donorDepthBeforeM": 0,
+     "donorLimitM2S": 0,
+     "atDonorLimit": false
+    }
+   },
+   "donorHitsInTheStep": 85
+  },
+  {
+   "step": 3882,
+   "timeS": 274.3589091120947,
+   "changeM": 0.03438500959337948,
+   "rose": true,
+   "siteRow": 597,
+   "siteColumn": 984,
+   "bedM": 6.496091842651367,
+   "depthBeforeM": 0.22986757620416048,
+   "depthAfterM": 0.26425258579753996,
+   "atTheInflow": false,
+   "rowsFromTheInflowEdge": 597,
+   "onTheFront": false,
+   "cellWasDry": false,
+   "dryNeighbours": 0,
+   "largestBedStepToANeighbourM": 0.0433197021484375,
+   "blockedNeighbours": 1,
+   "neighbours": {
+    "west": {
+     "blocked": false,
+     "bedM": 6.539411544799805,
+     "bedStepM": 0.0433197021484375,
+     "depthBeforeM": 0.38371621609521195,
+     "depthAfterM": 0.39482983404171074
+    },
+    "east": {
+     "blocked": false,
+     "bedM": 6.499122619628906,
+     "bedStepM": 0.0030307769775390625,
+     "depthBeforeM": 0.03588772660619495,
+     "depthAfterM": 0.048726334131289406
+    },
+    "north": {
+     "blocked": false,
+     "bedM": 6.49534797668457,
+     "bedStepM": -0.000743865966796875,
+     "depthBeforeM": 0.30566101883897956,
+     "depthAfterM": 0.31732621174656883
+    },
+    "south": {
+     "blocked": true,
+     "bedM": 114.30485534667969,
+     "bedStepM": 107.80876350402832,
+     "depthBeforeM": 0,
+     "depthAfterM": 0
+    }
+   },
+   "faces": {
+    "west": {
+     "dischargeIntoCellM2S": 0.4853917932361366,
+     "donorDepthBeforeM": 0.38371621609521195,
+     "donorLimitM2S": 5.429334719628354,
+     "atDonorLimit": false
+    },
+    "east": {
+     "dischargeIntoCellM2S": -0.17328474117133097,
+     "donorDepthBeforeM": 0.22986757620416048,
+     "donorLimitM2S": 3.2524765961217295,
+     "atDonorLimit": false
+    },
+    "north": {
+     "dischargeIntoCellM2S": 0.17441845451885676,
+     "donorDepthBeforeM": 0.30566101883897956,
+     "donorLimitM2S": 4.324904479949488,
+     "atDonorLimit": false
+    },
+    "south": {
+     "dischargeIntoCellM2S": 0,
+     "donorDepthBeforeM": 0,
+     "donorLimitM2S": 0,
+     "atDonorLimit": false
+    }
+   },
+   "donorHitsInTheStep": 81
+  },
+  {
+   "step": 4003,
+   "timeS": 282.9105392003362,
+   "changeM": 0.02592528312434067,
+   "rose": true,
+   "siteRow": 600,
+   "siteColumn": 997,
+   "bedM": 6.082309722900391,
+   "depthBeforeM": 0.17606083689521207,
+   "depthAfterM": 0.20198612001955274,
+   "atTheInflow": false,
+   "rowsFromTheInflowEdge": 600,
+   "onTheFront": false,
+   "cellWasDry": false,
+   "dryNeighbours": 0,
+   "largestBedStepToANeighbourM": 0.04894828796386719,
+   "blockedNeighbours": 0,
+   "neighbours": {
+    "west": {
+     "blocked": false,
+     "bedM": 6.085601806640625,
+     "bedStepM": 0.003292083740234375,
+     "depthBeforeM": 0.3063947617810153,
+     "depthAfterM": 0.315323467006269
+    },
+    "east": {
+     "blocked": false,
+     "bedM": 6.100120544433594,
+     "bedStepM": 0.017810821533203125,
+     "depthBeforeM": 0.024189546539377375,
+     "depthAfterM": 0.033389269073852416
+    },
+    "north": {
+     "blocked": false,
+     "bedM": 6.083087921142578,
+     "bedStepM": 0.0007781982421875,
+     "depthBeforeM": 0.30300401017723877,
+     "depthAfterM": 0.3099466057778319
+    },
+    "south": {
+     "blocked": false,
+     "bedM": 6.131258010864258,
+     "bedStepM": 0.04894828796386719,
+     "depthBeforeM": 0.012587249037756567,
+     "depthAfterM": 0.01851999144896044
+    }
+   },
+   "faces": {
+    "west": {
+     "dischargeIntoCellM2S": 0.24602541760679134,
+     "donorDepthBeforeM": 0.3063947617810153,
+     "donorLimitM2S": 4.335286465029547,
+     "atDonorLimit": false
+    },
+    "east": {
+     "dischargeIntoCellM2S": -0.08085330716476838,
+     "donorDepthBeforeM": 0.17606083689521207,
+     "donorLimitM2S": 2.491146254514333,
+     "atDonorLimit": false
+    },
+    "north": {
+     "dischargeIntoCellM2S": 0.2674683947216767,
+     "donorDepthBeforeM": 0.30300401017723877,
+     "donorLimitM2S": 4.287309536675152,
+     "atDonorLimit": false
+    },
+    "south": {
+     "dischargeIntoCellM2S": -0.06581462218289919,
+     "donorDepthBeforeM": 0.17606083689521207,
+     "donorLimitM2S": 2.491146254514333,
+     "atDonorLimit": false
+    }
+   },
+   "donorHitsInTheStep": 69
+  },
+  {
+   "step": 4154,
+   "timeS": 293.58240815343095,
+   "changeM": 0.017611682220673414,
+   "rose": true,
+   "siteRow": 600,
+   "siteColumn": 997,
+   "bedM": 6.082309722900391,
+   "depthBeforeM": 0.1575514119727896,
+   "depthAfterM": 0.17516309419346301,
+   "atTheInflow": false,
+   "rowsFromTheInflowEdge": 600,
+   "onTheFront": false,
+   "cellWasDry": false,
+   "dryNeighbours": 0,
+   "largestBedStepToANeighbourM": 0.04894828796386719,
+   "blockedNeighbours": 0,
+   "neighbours": {
+    "west": {
+     "blocked": false,
+     "bedM": 6.085601806640625,
+     "bedStepM": 0.003292083740234375,
+     "depthBeforeM": 0.2640899681569606,
+     "depthAfterM": 0.27438019160463084
+    },
+    "east": {
+     "blocked": false,
+     "bedM": 6.100120544433594,
+     "bedStepM": 0.017810821533203125,
+     "depthBeforeM": 0.040119758874222367,
+     "depthAfterM": 0.04661433037854529
+    },
+    "north": {
+     "blocked": false,
+     "bedM": 6.083087921142578,
+     "bedStepM": 0.0007781982421875,
+     "depthBeforeM": 0.2632294278654284,
+     "depthAfterM": 0.2711009798417255
+    },
+    "south": {
+     "blocked": false,
+     "bedM": 6.131258010864258,
+     "bedStepM": 0.04894828796386719,
+     "depthBeforeM": 0.014914844595677143,
+     "depthAfterM": 0.01956383400394402
+    }
+   },
+   "faces": {
+    "west": {
+     "dischargeIntoCellM2S": 0.1678738452458446,
+     "donorDepthBeforeM": 0.2640899681569606,
+     "donorLimitM2S": 3.7367011689293688,
+     "atDonorLimit": false
+    },
+    "east": {
+     "dischargeIntoCellM2S": -0.062170446750965204,
+     "donorDepthBeforeM": 0.1575514119727896,
+     "donorLimitM2S": 2.229249938548559,
+     "atDonorLimit": false
+    },
+    "north": {
+     "dischargeIntoCellM2S": 0.19936062105396504,
+     "donorDepthBeforeM": 0.2632294278654284,
+     "donorLimitM2S": 3.7245250838788073,
+     "atDonorLimit": false
+    },
+    "south": {
+     "dischargeIntoCellM2S": -0.05587017852535932,
+     "donorDepthBeforeM": 0.1575514119727896,
+     "donorLimitM2S": 2.229249938548559,
+     "atDonorLimit": false
+    }
+   },
+   "donorHitsInTheStep": 75
+  }
+ ]
+}

@@ -1,0 +1,1978 @@
+{
+ "what": "experiment 015, task B.1: a run of the experiment's copy of the reference's step beside LISFLOOD-FP 8.0's acc and fv1 on test 4 at 5 m, up to 3.0 h. It judges nothing",
+ "run": "t4-equal",
+ "switchesNotTheEngines": [],
+ "edges": "closed",
+ "points": [
+  {
+   "id": 1,
+   "acc": {
+    "at": {
+     "1h": {
+      "runM": 0.2912768744985293,
+      "theirsM": 0.3081,
+      "runLessTheirsM": -0.016823125501470693,
+      "relative": -0.05460280915764587
+     },
+     "2h": {
+      "runM": 0.3047660399068585,
+      "theirsM": 0.3219,
+      "runLessTheirsM": -0.017133960093141498,
+      "relative": -0.05322758649624572
+     },
+     "3h": {
+      "runM": 0.3069786974507993,
+      "theirsM": 0.3242,
+      "runLessTheirsM": -0.01722130254920068,
+      "relative": -0.05311937862184047
+     }
+    },
+    "largestRunOverTheirsM": 0.0,
+    "atSeconds": 60.0,
+    "largestRunUnderTheirsM": -0.01722130254920068,
+    "underAtSeconds": 10800.0,
+    "meanOverSamplesWhereTheirsIsWetM": -0.015651704717831387,
+    "meanRelativeWhereTheirsIsWet": -0.05898200820549162,
+    "meanRelativeFromOneHourAfterFirstWater": -0.053308135848595145
+   },
+   "fv1": {
+    "at": {
+     "1h": {
+      "runM": 0.2912768744985293,
+      "theirsM": 0.3092,
+      "runLessTheirsM": -0.017923125501470683,
+      "relative": -0.05796612387280299
+     },
+     "2h": {
+      "runM": 0.3047660399068585,
+      "theirsM": 0.3231,
+      "runLessTheirsM": -0.018333960093141477,
+      "relative": -0.05674391857982506
+     },
+     "3h": {
+      "runM": 0.3069786974507993,
+      "theirsM": 0.3255,
+      "runLessTheirsM": -0.018521302549200702,
+      "relative": -0.05690108310046298
+     }
+    },
+    "largestRunOverTheirsM": 0.0,
+    "atSeconds": 60.0,
+    "largestRunUnderTheirsM": -0.018521302549200702,
+    "underAtSeconds": 10800.0,
+    "meanOverSamplesWhereTheirsIsWetM": -0.015681529279234895,
+    "meanRelativeWhereTheirsIsWet": -0.056886305607412396,
+    "meanRelativeFromOneHourAfterFirstWater": -0.056794829481562094
+   }
+  },
+  {
+   "id": 2,
+   "acc": {
+    "at": {
+     "1h": {
+      "runM": 0.23142082277089135,
+      "theirsM": 0.2457,
+      "runLessTheirsM": -0.014279177229108653,
+      "relative": -0.058116309438781655
+     },
+     "2h": {
+      "runM": 0.25455380566913044,
+      "theirsM": 0.2693,
+      "runLessTheirsM": -0.014746194330869544,
+      "relative": -0.05475749844362995
+     },
+     "3h": {
+      "runM": 0.25842082467564503,
+      "theirsM": 0.2732,
+      "runLessTheirsM": -0.014779175324354965,
+      "relative": -0.054096542182851266
+     }
+    },
+    "largestRunOverTheirsM": 0.0,
+    "atSeconds": 60.0,
+    "largestRunUnderTheirsM": -0.014807418415386797,
+    "underAtSeconds": 10620.0,
+    "meanOverSamplesWhereTheirsIsWetM": -0.013771214776425896,
+    "meanRelativeWhereTheirsIsWet": -0.061491217044948206,
+    "meanRelativeFromOneHourAfterFirstWater": -0.05466397668868995
+   },
+   "fv1": {
+    "at": {
+     "1h": {
+      "runM": 0.23142082277089135,
+      "theirsM": 0.2409,
+      "runLessTheirsM": -0.009479177229108654,
+      "relative": -0.039349012989243065
+     },
+     "2h": {
+      "runM": 0.25455380566913044,
+      "theirsM": 0.2652,
+      "runLessTheirsM": -0.010646194330869552,
+      "relative": -0.04014402085546588
+     },
+     "3h": {
+      "runM": 0.25842082467564503,
+      "theirsM": 0.2694,
+      "runLessTheirsM": -0.01097917532435494,
+      "relative": -0.040754177150538015
+     }
+    },
+    "largestRunOverTheirsM": 0.0,
+    "atSeconds": 60.0,
+    "largestRunUnderTheirsM": -0.02324584983112099,
+    "underAtSeconds": 960.0,
+    "meanOverSamplesWhereTheirsIsWetM": -0.009483885982921495,
+    "meanRelativeWhereTheirsIsWet": -0.053311024233549456,
+    "meanRelativeFromOneHourAfterFirstWater": -0.0403155265294886
+   }
+  },
+  {
+   "id": 3,
+   "acc": {
+    "at": {
+     "1h": {
+      "runM": 0.16109017039632204,
+      "theirsM": 0.1731,
+      "runLessTheirsM": -0.012009829603677968,
+      "relative": -0.06938087581558618
+     },
+     "2h": {
+      "runM": 0.20415116848757026,
+      "theirsM": 0.2166,
+      "runLessTheirsM": -0.012448831512429731,
+      "relative": -0.057473829697274846
+     },
+     "3h": {
+      "runM": 0.2115843536208827,
+      "theirsM": 0.2241,
+      "runLessTheirsM": -0.012515646379117285,
+      "relative": -0.05584848897419583
+     }
+    },
+    "largestRunOverTheirsM": 0.0,
+    "atSeconds": 60.0,
+    "largestRunUnderTheirsM": -0.019397478155823995,
+    "underAtSeconds": 1860.0,
+    "meanOverSamplesWhereTheirsIsWetM": -0.012324112022780642,
+    "meanRelativeWhereTheirsIsWet": -0.07790173894991066,
+    "meanRelativeFromOneHourAfterFirstWater": -0.05728833042251043
+   },
+   "fv1": {
+    "at": {
+     "1h": {
+      "runM": 0.16109017039632204,
+      "theirsM": 0.1674,
+      "runLessTheirsM": -0.006309829603677958,
+      "relative": -0.03769312785948601
+     },
+     "2h": {
+      "runM": 0.20415116848757026,
+      "theirsM": 0.2119,
+      "runLessTheirsM": -0.007748831512429749,
+      "relative": -0.036568341257337184
+     },
+     "3h": {
+      "runM": 0.2115843536208827,
+      "theirsM": 0.2199,
+      "runLessTheirsM": -0.008315646379117303,
+      "relative": -0.03781558153304822
+     }
+    },
+    "largestRunOverTheirsM": 0.0,
+    "atSeconds": 60.0,
+    "largestRunUnderTheirsM": -0.03145533700344182,
+    "underAtSeconds": 1800.0,
+    "meanOverSamplesWhereTheirsIsWetM": -0.007959744545358673,
+    "meanRelativeWhereTheirsIsWet": -0.06724775583477476,
+    "meanRelativeFromOneHourAfterFirstWater": -0.0370459686177039
+   }
+  },
+  {
+   "id": 4,
+   "acc": {
+    "at": {
+     "1h": {
+      "runM": 0.10044787722799844,
+      "theirsM": 0.1124,
+      "runLessTheirsM": -0.011952122772001555,
+      "relative": -0.10633561185054764
+     },
+     "2h": {
+      "runM": 0.17137504086548258,
+      "theirsM": 0.1827,
+      "runLessTheirsM": -0.01132495913451742,
+      "relative": -0.0619866400356728
+     },
+     "3h": {
+      "runM": 0.18318281439802536,
+      "theirsM": 0.1946,
+      "runLessTheirsM": -0.011417185601974633,
+      "relative": -0.058670018509633264
+     }
+    },
+    "largestRunOverTheirsM": 0.0,
+    "atSeconds": 60.0,
+    "largestRunUnderTheirsM": -0.02623978611239014,
+    "underAtSeconds": 2760.0,
+    "meanOverSamplesWhereTheirsIsWetM": -0.01189765144333867,
+    "meanRelativeWhereTheirsIsWet": -0.09318525312524119,
+    "meanRelativeFromOneHourAfterFirstWater": -0.06063529835139384
+   },
+   "fv1": {
+    "at": {
+     "1h": {
+      "runM": 0.10044787722799844,
+      "theirsM": 0.1079,
+      "runLessTheirsM": -0.0074521227720015515,
+      "relative": -0.06906508593143236
+     },
+     "2h": {
+      "runM": 0.17137504086548258,
+      "theirsM": 0.178,
+      "runLessTheirsM": -0.006624959134517411,
+      "relative": -0.03721887154223265
+     },
+     "3h": {
+      "runM": 0.18318281439802536,
+      "theirsM": 0.1904,
+      "runLessTheirsM": -0.007217185601974652,
+      "relative": -0.03790538656499291
+     }
+    },
+    "largestRunOverTheirsM": 0.0,
+    "atSeconds": 60.0,
+    "largestRunUnderTheirsM": -0.03823978611239014,
+    "underAtSeconds": 2760.0,
+    "meanOverSamplesWhereTheirsIsWetM": -0.008076838822259418,
+    "meanRelativeWhereTheirsIsWet": -0.08898272157530128,
+    "meanRelativeFromOneHourAfterFirstWater": -0.03763687296362718
+   }
+  },
+  {
+   "id": 5,
+   "acc": {
+    "at": {
+     "1h": {
+      "runM": 0.0,
+      "theirsM": 0.0025,
+      "runLessTheirsM": -0.0025,
+      "relative": -1.0
+     },
+     "2h": {
+      "runM": 0.14343708667676808,
+      "theirsM": 0.1543,
+      "runLessTheirsM": -0.010862913323231915,
+      "relative": -0.07040125290493789
+     },
+     "3h": {
+      "runM": 0.16107163331336505,
+      "theirsM": 0.1717,
+      "runLessTheirsM": -0.010628366686634944,
+      "relative": -0.06190079607824662
+     }
+    },
+    "largestRunOverTheirsM": 0.0,
+    "atSeconds": 60.0,
+    "largestRunUnderTheirsM": -0.0300216713356464,
+    "underAtSeconds": 3780.0,
+    "meanOverSamplesWhereTheirsIsWetM": -0.011920941550337898,
+    "meanRelativeWhereTheirsIsWet": -0.11056880091020155,
+    "meanRelativeFromOneHourAfterFirstWater": -0.06501783340670614
+   },
+   "fv1": {
+    "at": {
+     "1h": {
+      "runM": 0.0,
+      "theirsM": 0.0316,
+      "runLessTheirsM": -0.0316,
+      "relative": -1.0
+     },
+     "2h": {
+      "runM": 0.14343708667676808,
+      "theirsM": 0.1496,
+      "runLessTheirsM": -0.006162913323231933,
+      "relative": -0.04119594467401025
+     },
+     "3h": {
+      "runM": 0.16107163331336505,
+      "theirsM": 0.1676,
+      "runLessTheirsM": -0.006528366686634951,
+      "relative": -0.038952068536008064
+     }
+    },
+    "largestRunOverTheirsM": 0.0,
+    "atSeconds": 60.0,
+    "largestRunUnderTheirsM": -0.04290302539391339,
+    "underAtSeconds": 3720.0,
+    "meanOverSamplesWhereTheirsIsWetM": -0.00871542730677861,
+    "meanRelativeWhereTheirsIsWet": -0.1148649295661496,
+    "meanRelativeFromOneHourAfterFirstWater": -0.039565771124167086
+   }
+  },
+  {
+   "id": 6,
+   "acc": {
+    "at": {
+     "1h": {
+      "runM": 0.008985269949109356,
+      "theirsM": 0.0,
+      "runLessTheirsM": 0.008985269949109356,
+      "relative": null
+     },
+     "2h": {
+      "runM": 0.14996391249257265,
+      "theirsM": 0.1471,
+      "runLessTheirsM": 0.0028639124925726456,
+      "relative": 0.019469153586489773
+     },
+     "3h": {
+      "runM": 0.16605816189081296,
+      "theirsM": 0.1664,
+      "runLessTheirsM": -0.0003418381091870315,
+      "relative": -0.002054315560018218
+     }
+    },
+    "largestRunOverTheirsM": 0.06027549491744602,
+    "atSeconds": 3900.0,
+    "largestRunUnderTheirsM": -0.0003418381091870315,
+    "underAtSeconds": 10800.0,
+    "meanOverSamplesWhereTheirsIsWetM": 0.005948689698651489,
+    "meanRelativeWhereTheirsIsWet": 0.09868873626009662,
+    "meanRelativeFromOneHourAfterFirstWater": 0.005056922953534356
+   },
+   "fv1": {
+    "at": {
+     "1h": {
+      "runM": 0.008985269949109356,
+      "theirsM": 0.0032,
+      "runLessTheirsM": 0.005785269949109356,
+      "relative": 1.8078968590966737
+     },
+     "2h": {
+      "runM": 0.14996391249257265,
+      "theirsM": 0.1421,
+      "runLessTheirsM": 0.00786391249257265,
+      "relative": 0.05534069312155278
+     },
+     "3h": {
+      "runM": 0.16605816189081296,
+      "theirsM": 0.162,
+      "runLessTheirsM": 0.004058161890812956,
+      "relative": 0.025050382042055282
+     }
+    },
+    "largestRunOverTheirsM": 0.027175494917446016,
+    "atSeconds": 3900.0,
+    "largestRunUnderTheirsM": -0.000576078685724046,
+    "underAtSeconds": 3540.0,
+    "meanOverSamplesWhereTheirsIsWetM": 0.010306321250525786,
+    "meanRelativeWhereTheirsIsWet": 0.134504497907784,
+    "meanRelativeFromOneHourAfterFirstWater": 0.036315797362941174
+   }
+  }
+ ],
+ "grids": [
+  {
+   "hours": 1,
+   "run": {
+    "volumeM3": 33009.379971027374,
+    "cellsWith1cm": 10296,
+    "meanDepthOfWetCellsM": 0.12811981377335493,
+    "largestDepthM": 0.533603532699773,
+    "depthAtTheInflowCellM": 0.533603532699773,
+    "reachM": {
+     "alongTheAxis": 385.0,
+     "alongTheDiagonals": 424.26406871192853,
+     "alongTheWall": 385.0
+    },
+    "volumeBySectorM3": {
+     "axis, within 15 degrees": 5015.792459622014,
+     "diagonal, 30 to 60 degrees": 11985.083065795145,
+     "wall, over 75 degrees": 5026.482089674212
+    }
+   },
+   "acc": {
+    "volumeM3": 32981.575,
+    "cellsWith1cm": 9852,
+    "meanDepthOfWetCellsM": 0.13381780349167682,
+    "largestDepthM": 0.536,
+    "depthAtTheInflowCellM": 0.536,
+    "reachM": {
+     "alongTheAxis": 400.0,
+     "alongTheDiagonals": 395.9797974644666,
+     "alongTheWall": 400.0
+    },
+    "volumeBySectorM3": {
+     "axis, within 15 degrees": 5522.325000000001,
+     "diagonal, 30 to 60 degrees": 10946.000000000002,
+     "wall, over 75 degrees": 5525.35
+    }
+   },
+   "fv1": {
+    "volumeM3": 32991.65,
+    "cellsWith1cm": 11186,
+    "meanDepthOfWetCellsM": 0.1176661898802074,
+    "largestDepthM": 0.512,
+    "depthAtTheInflowCellM": 0.512,
+    "reachM": {
+     "alongTheAxis": 425.0,
+     "alongTheDiagonals": 417.19300090006305,
+     "alongTheWall": 425.0
+    },
+    "volumeBySectorM3": {
+     "axis, within 15 degrees": 5573.25,
+     "diagonal, 30 to 60 degrees": 10937.0,
+     "wall, over 75 degrees": 5482.550000000001
+    }
+   },
+   "runAgainstAcc": {
+    "F": 0.9261950286806884,
+    "cellsWetInTheRunOnly": 608,
+    "cellsWetInTheirsOnly": 164,
+    "cellsWhereTheRunIsShallowerByOver1mm": 6130,
+    "cellsWhereTheRunIsDeeperByOver1mm": 3940,
+    "volumeWhereTheRunIsShallowerM3": 1370.3180460258718,
+    "volumeWhereTheRunIsDeeperM3": 1398.1230170532463,
+    "meanRelativeDifferenceWhereBothAreWet": 0.041605400732248984
+   },
+   "ringsAgainstAcc": [
+    {
+     "fromM": 0,
+     "toM": 50,
+     "axis, within 15 degrees": {
+      "runM": 0.334510798105589,
+      "theirsM": 0.3526923076923077,
+      "runLessTheirsM": -0.018181509586718714
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.35222343737046197,
+      "theirsM": 0.3629259259259258,
+      "runLessTheirsM": -0.010702488555463852
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.3392325124072321,
+      "theirsM": 0.3549230769230769,
+      "runLessTheirsM": -0.015690564515844774
+     }
+    },
+    {
+     "fromM": 50,
+     "toM": 100,
+     "axis, within 15 degrees": {
+      "runM": 0.2585326387402018,
+      "theirsM": 0.2730512820512821,
+      "runLessTheirsM": -0.01451864331108027
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.26695261488846406,
+      "theirsM": 0.2733291139240507,
+      "runLessTheirsM": -0.006376499035586625
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.2590300815644444,
+      "theirsM": 0.2732307692307692,
+      "runLessTheirsM": -0.014200687666324818
+     }
+    },
+    {
+     "fromM": 100,
+     "toM": 150,
+     "axis, within 15 degrees": {
+      "runM": 0.21259343930334418,
+      "theirsM": 0.22513076923076922,
+      "runLessTheirsM": -0.01253732992742504
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.22128652329332482,
+      "theirsM": 0.22492366412213743,
+      "runLessTheirsM": -0.003637140828812613
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.21278838285740279,
+      "theirsM": 0.22515384615384618,
+      "runLessTheirsM": -0.01236546329644339
+     }
+    },
+    {
+     "fromM": 150,
+     "toM": 200,
+     "axis, within 15 degrees": {
+      "runM": 0.17845219142030141,
+      "theirsM": 0.18973913043478263,
+      "runLessTheirsM": -0.011286939014481218
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.18831470645655582,
+      "theirsM": 0.18943715846994535,
+      "runLessTheirsM": -0.0011224520133895355
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.17857376799566993,
+      "theirsM": 0.18973913043478263,
+      "runLessTheirsM": -0.011165362439112703
+     }
+    },
+    {
+     "fromM": 200,
+     "toM": 250,
+     "axis, within 15 degrees": {
+      "runM": 0.1484786983120686,
+      "theirsM": 0.1589322033898305,
+      "runLessTheirsM": -0.010453505077761882
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.16026250142653112,
+      "theirsM": 0.15873617021276595,
+      "runLessTheirsM": 0.0015263312137651641
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.14857830894873755,
+      "theirsM": 0.15894067796610167,
+      "runLessTheirsM": -0.01036236901736412
+     }
+    },
+    {
+     "fromM": 250,
+     "toM": 300,
+     "axis, within 15 degrees": {
+      "runM": 0.11899792932581038,
+      "theirsM": 0.12899305555555557,
+      "runLessTheirsM": -0.009995126229745188
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.13354028283561314,
+      "theirsM": 0.12858188153310104,
+      "runLessTheirsM": 0.0049584013025121
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.11910159810957335,
+      "theirsM": 0.12900694444444444,
+      "runLessTheirsM": -0.009905346334871085
+     }
+    },
+    {
+     "fromM": 300,
+     "toM": 350,
+     "axis, within 15 degrees": {
+      "runM": 0.08569039034464287,
+      "theirsM": 0.09605294117647059,
+      "runLessTheirsM": -0.010362550831827716
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.10563059462491878,
+      "theirsM": 0.09524778761061946,
+      "runLessTheirsM": 0.01038280701429932
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.08583431150509283,
+      "theirsM": 0.09607647058823529,
+      "runLessTheirsM": -0.010242159083142466
+     }
+    },
+    {
+     "fromM": 350,
+     "toM": 400,
+     "axis, within 15 degrees": {
+      "runM": 0.032775313693520845,
+      "theirsM": 0.04810204081632653,
+      "runLessTheirsM": -0.015326727122805688
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.07094765973128588,
+      "theirsM": 0.04289593908629442,
+      "runLessTheirsM": 0.02805172064499146
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.03307049982604547,
+      "theirsM": 0.048178571428571425,
+      "runLessTheirsM": -0.015108071602525953
+     }
+    },
+    {
+     "fromM": 400,
+     "toM": 450,
+     "axis, within 15 degrees": {
+      "runM": 3.3543898849877325e-06,
+      "theirsM": 0.00016666666666666666,
+      "runLessTheirsM": -0.00016331227678167894
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.013204356994869357,
+      "theirsM": 0.0,
+      "runLessTheirsM": 0.013204356994869357
+     },
+     "wall, over 75 degrees": {
+      "runM": 4.02209163879249e-06,
+      "theirsM": 0.0001711711711711712,
+      "runLessTheirsM": -0.0001671490795323787
+     }
+    },
+    {
+     "fromM": 450,
+     "toM": 500,
+     "axis, within 15 degrees": {
+      "runM": 0.0,
+      "theirsM": 0.0,
+      "runLessTheirsM": 0.0
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.0,
+      "theirsM": 0.0,
+      "runLessTheirsM": 0.0
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.0,
+      "theirsM": 0.0,
+      "runLessTheirsM": 0.0
+     }
+    },
+    {
+     "fromM": 500,
+     "toM": 550,
+     "axis, within 15 degrees": {
+      "runM": 0.0,
+      "theirsM": 0.0,
+      "runLessTheirsM": 0.0
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.0,
+      "theirsM": 0.0,
+      "runLessTheirsM": 0.0
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.0,
+      "theirsM": 0.0,
+      "runLessTheirsM": 0.0
+     }
+    },
+    {
+     "fromM": 550,
+     "toM": 600,
+     "axis, within 15 degrees": {
+      "runM": 0.0,
+      "theirsM": 0.0,
+      "runLessTheirsM": 0.0
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.0,
+      "theirsM": 0.0,
+      "runLessTheirsM": 0.0
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.0,
+      "theirsM": 0.0,
+      "runLessTheirsM": 0.0
+     }
+    }
+   ],
+   "runAgainstFv1": {
+    "F": 0.9156411628321741,
+    "cellsWetInTheRunOnly": 28,
+    "cellsWetInTheirsOnly": 918,
+    "cellsWhereTheRunIsShallowerByOver1mm": 5450,
+    "cellsWhereTheRunIsDeeperByOver1mm": 5670,
+    "volumeWhereTheRunIsShallowerM3": 1315.7254888399882,
+    "volumeWhereTheRunIsDeeperM3": 1333.4554598673628,
+    "meanRelativeDifferenceWhereBothAreWet": 0.044643297572656476
+   },
+   "ringsAgainstFv1": [
+    {
+     "fromM": 0,
+     "toM": 50,
+     "axis, within 15 degrees": {
+      "runM": 0.334510798105589,
+      "theirsM": 0.3569230769230769,
+      "runLessTheirsM": -0.02241227881748792
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.35222343737046197,
+      "theirsM": 0.3417777777777778,
+      "runLessTheirsM": 0.010445659592684176
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.3392325124072321,
+      "theirsM": 0.3146923076923077,
+      "runLessTheirsM": 0.024540204714924407
+     }
+    },
+    {
+     "fromM": 50,
+     "toM": 100,
+     "axis, within 15 degrees": {
+      "runM": 0.2585326387402018,
+      "theirsM": 0.26956410256410257,
+      "runLessTheirsM": -0.011031463823900745
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.26695261488846406,
+      "theirsM": 0.26329113924050634,
+      "runLessTheirsM": 0.0036614756479577126
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.2590300815644444,
+      "theirsM": 0.2614871794871794,
+      "runLessTheirsM": -0.0024570979227350187
+     }
+    },
+    {
+     "fromM": 100,
+     "toM": 150,
+     "axis, within 15 degrees": {
+      "runM": 0.21259343930334418,
+      "theirsM": 0.2196615384615385,
+      "runLessTheirsM": -0.007068099158194313
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.22128652329332482,
+      "theirsM": 0.217206106870229,
+      "runLessTheirsM": 0.004080416423095812
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.21278838285740279,
+      "theirsM": 0.2171076923076923,
+      "runLessTheirsM": -0.004319309450289521
+     }
+    },
+    {
+     "fromM": 150,
+     "toM": 200,
+     "axis, within 15 degrees": {
+      "runM": 0.17845219142030141,
+      "theirsM": 0.18405434782608696,
+      "runLessTheirsM": -0.005602156405785541
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.18831470645655582,
+      "theirsM": 0.18249726775956288,
+      "runLessTheirsM": 0.005817438696992944
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.17857376799566993,
+      "theirsM": 0.18268478260869567,
+      "runLessTheirsM": -0.0041110146130257375
+     }
+    },
+    {
+     "fromM": 200,
+     "toM": 250,
+     "axis, within 15 degrees": {
+      "runM": 0.1484786983120686,
+      "theirsM": 0.1532372881355932,
+      "runLessTheirsM": -0.004758589823524589
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.16026250142653112,
+      "theirsM": 0.15222978723404257,
+      "runLessTheirsM": 0.00803271419248855
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.14857830894873755,
+      "theirsM": 0.15238983050847457,
+      "runLessTheirsM": -0.003811521559737019
+     }
+    },
+    {
+     "fromM": 250,
+     "toM": 300,
+     "axis, within 15 degrees": {
+      "runM": 0.11899792932581038,
+      "theirsM": 0.12385416666666667,
+      "runLessTheirsM": -0.004856237340856287
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.13354028283561314,
+      "theirsM": 0.12278397212543556,
+      "runLessTheirsM": 0.010756310710177588
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.11910159810957335,
+      "theirsM": 0.12308333333333334,
+      "runLessTheirsM": -0.003981735223759983
+     }
+    },
+    {
+     "fromM": 300,
+     "toM": 350,
+     "axis, within 15 degrees": {
+      "runM": 0.08569039034464287,
+      "theirsM": 0.09269999999999998,
+      "runLessTheirsM": -0.007009609655357102
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.10563059462491878,
+      "theirsM": 0.0914513274336283,
+      "runLessTheirsM": 0.014179267191290479
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.08583431150509283,
+      "theirsM": 0.0919941176470588,
+      "runLessTheirsM": -0.0061598061419659705
+     }
+    },
+    {
+     "fromM": 350,
+     "toM": 400,
+     "axis, within 15 degrees": {
+      "runM": 0.032775313693520845,
+      "theirsM": 0.0555969387755102,
+      "runLessTheirsM": -0.022821625081989358
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.07094765973128588,
+      "theirsM": 0.0531269035532995,
+      "runLessTheirsM": 0.017820756177986376
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.03307049982604547,
+      "theirsM": 0.054698979591836734,
+      "runLessTheirsM": -0.021628479765791263
+     }
+    },
+    {
+     "fromM": 400,
+     "toM": 450,
+     "axis, within 15 degrees": {
+      "runM": 3.3543898849877325e-06,
+      "theirsM": 0.011387387387387388,
+      "runLessTheirsM": -0.0113840329975024
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.013204356994869357,
+      "theirsM": 0.008756152125279642,
+      "runLessTheirsM": 0.004448204869589715
+     },
+     "wall, over 75 degrees": {
+      "runM": 4.02209163879249e-06,
+      "theirsM": 0.010707207207207206,
+      "runLessTheirsM": -0.010703185115568413
+     }
+    },
+    {
+     "fromM": 450,
+     "toM": 500,
+     "axis, within 15 degrees": {
+      "runM": 0.0,
+      "theirsM": 0.0,
+      "runLessTheirsM": 0.0
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.0,
+      "theirsM": 0.0,
+      "runLessTheirsM": 0.0
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.0,
+      "theirsM": 0.0,
+      "runLessTheirsM": 0.0
+     }
+    },
+    {
+     "fromM": 500,
+     "toM": 550,
+     "axis, within 15 degrees": {
+      "runM": 0.0,
+      "theirsM": 0.0,
+      "runLessTheirsM": 0.0
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.0,
+      "theirsM": 0.0,
+      "runLessTheirsM": 0.0
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.0,
+      "theirsM": 0.0,
+      "runLessTheirsM": 0.0
+     }
+    },
+    {
+     "fromM": 550,
+     "toM": 600,
+     "axis, within 15 degrees": {
+      "runM": 0.0,
+      "theirsM": 0.0,
+      "runLessTheirsM": 0.0
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.0,
+      "theirsM": 0.0,
+      "runLessTheirsM": 0.0
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.0,
+      "theirsM": 0.0,
+      "runLessTheirsM": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "hours": 2,
+   "run": {
+    "volumeM3": 105018.7600851059,
+    "cellsWith1cm": 34264,
+    "meanDepthOfWetCellsM": 0.1225215523792826,
+    "largestDepthM": 0.536215289075306,
+    "depthAtTheInflowCellM": 0.536215289075306,
+    "reachM": {
+     "alongTheAxis": 700.0,
+     "alongTheDiagonals": 777.8174593052023,
+     "alongTheWall": 700.0
+    },
+    "volumeBySectorM3": {
+     "axis, within 15 degrees": 15933.065259051404,
+     "diagonal, 30 to 60 degrees": 38230.18578575532,
+     "wall, over 75 degrees": 15943.720897677695
+    }
+   },
+   "acc": {
+    "volumeM3": 105005.05000000002,
+    "cellsWith1cm": 32760,
+    "meanDepthOfWetCellsM": 0.1281480463980464,
+    "largestDepthM": 0.539,
+    "depthAtTheInflowCellM": 0.539,
+    "reachM": {
+     "alongTheAxis": 725.0,
+     "alongTheDiagonals": 721.2489168102785,
+     "alongTheWall": 725.0
+    },
+    "volumeBySectorM3": {
+     "axis, within 15 degrees": 17561.8,
+     "diagonal, 30 to 60 degrees": 34879.74999999999,
+     "wall, over 75 degrees": 17565.100000000002
+    }
+   },
+   "fv1": {
+    "volumeM3": 105006.75000000001,
+    "cellsWith1cm": 36206,
+    "meanDepthOfWetCellsM": 0.11577788211898579,
+    "largestDepthM": 0.514,
+    "depthAtTheInflowCellM": 0.514,
+    "reachM": {
+     "alongTheAxis": 765.0,
+     "alongTheDiagonals": 756.6042558696059,
+     "alongTheWall": 760.0
+    },
+    "volumeBySectorM3": {
+     "axis, within 15 degrees": 17615.4,
+     "diagonal, 30 to 60 degrees": 34867.0,
+     "wall, over 75 degrees": 17519.45
+    }
+   },
+   "runAgainstAcc": {
+    "F": 0.9249813314952037,
+    "cellsWetInTheRunOnly": 2058,
+    "cellsWetInTheirsOnly": 554,
+    "cellsWhereTheRunIsShallowerByOver1mm": 21044,
+    "cellsWhereTheRunIsDeeperByOver1mm": 12076,
+    "volumeWhereTheRunIsShallowerM3": 4500.955092102194,
+    "volumeWhereTheRunIsDeeperM3": 4514.665177208088,
+    "meanRelativeDifferenceWhereBothAreWet": 0.03103620553370879
+   },
+   "ringsAgainstAcc": [
+    {
+     "fromM": 0,
+     "toM": 50,
+     "axis, within 15 degrees": {
+      "runM": 0.3442255055126004,
+      "theirsM": 0.3628461538461538,
+      "runLessTheirsM": -0.018620648333553425
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.36090733263019575,
+      "theirsM": 0.3725185185185185,
+      "runLessTheirsM": -0.011611185888322773
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.3486929754091944,
+      "theirsM": 0.3648461538461538,
+      "runLessTheirsM": -0.016153178436959403
+     }
+    },
+    {
+     "fromM": 50,
+     "toM": 100,
+     "axis, within 15 degrees": {
+      "runM": 0.2768466404569515,
+      "theirsM": 0.2918974358974359,
+      "runLessTheirsM": -0.015050795440484377
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.28397867369059987,
+      "theirsM": 0.2922278481012658,
+      "runLessTheirsM": -0.008249174410665916
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.27725690169206396,
+      "theirsM": 0.292025641025641,
+      "runLessTheirsM": -0.01476873933357703
+     }
+    },
+    {
+     "fromM": 100,
+     "toM": 150,
+     "axis, within 15 degrees": {
+      "runM": 0.24013615422194245,
+      "theirsM": 0.2534,
+      "runLessTheirsM": -0.01326384577805756
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.24683643875324618,
+      "theirsM": 0.2532442748091603,
+      "runLessTheirsM": -0.006407836055914107
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.24027459063348414,
+      "theirsM": 0.2534461538461539,
+      "runLessTheirsM": -0.01317156321266974
+     }
+    },
+    {
+     "fromM": 150,
+     "toM": 200,
+     "axis, within 15 degrees": {
+      "runM": 0.2156397656943452,
+      "theirsM": 0.22784782608695653,
+      "runLessTheirsM": -0.012208060392611325
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.22252551499115136,
+      "theirsM": 0.22772677595628416,
+      "runLessTheirsM": -0.005201260965132792
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.21571185088761685,
+      "theirsM": 0.22786956521739132,
+      "runLessTheirsM": -0.012157714329774472
+     }
+    },
+    {
+     "fromM": 200,
+     "toM": 250,
+     "axis, within 15 degrees": {
+      "runM": 0.19650774287794562,
+      "theirsM": 0.20789830508474577,
+      "runLessTheirsM": -0.011390562206800153
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.20385635678765338,
+      "theirsM": 0.20785531914893618,
+      "runLessTheirsM": -0.003998962361282804
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.19655402342784145,
+      "theirsM": 0.20790677966101698,
+      "runLessTheirsM": -0.011352756233175526
+     }
+    },
+    {
+     "fromM": 250,
+     "toM": 300,
+     "axis, within 15 degrees": {
+      "runM": 0.18026290088640126,
+      "theirsM": 0.19103472222222223,
+      "runLessTheirsM": -0.010771821335820969
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.18809925843518216,
+      "theirsM": 0.19103484320557493,
+      "runLessTheirsM": -0.0029355847703927684
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.18029695222351463,
+      "theirsM": 0.19104166666666667,
+      "runLessTheirsM": -0.010744714443152031
+     }
+    },
+    {
+     "fromM": 300,
+     "toM": 350,
+     "axis, within 15 degrees": {
+      "runM": 0.1656280748515756,
+      "theirsM": 0.1758941176470588,
+      "runLessTheirsM": -0.01026604279548321
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.17414842941662842,
+      "theirsM": 0.1759675516224189,
+      "runLessTheirsM": -0.0018191222057904743
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.16565587129223416,
+      "theirsM": 0.17589411764705884,
+      "runLessTheirsM": -0.010238246354824676
+     }
+    },
+    {
+     "fromM": 350,
+     "toM": 400,
+     "axis, within 15 degrees": {
+      "runM": 0.15181531544704435,
+      "theirsM": 0.1617091836734694,
+      "runLessTheirsM": -0.009893868226425045
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.16115391086088746,
+      "theirsM": 0.16173604060913707,
+      "runLessTheirsM": -0.0005821297482496157
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.15184012206991257,
+      "theirsM": 0.1617091836734694,
+      "runLessTheirsM": -0.009869061603556828
+     }
+    },
+    {
+     "fromM": 400,
+     "toM": 450,
+     "axis, within 15 degrees": {
+      "runM": 0.13827359689431115,
+      "theirsM": 0.14788288288288287,
+      "runLessTheirsM": -0.00960928598857172
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.1486086118846476,
+      "theirsM": 0.14774720357941828,
+      "runLessTheirsM": 0.000861408305229322
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.13829761379723168,
+      "theirsM": 0.14788738738738733,
+      "runLessTheirsM": -0.009589773590155642
+     }
+    },
+    {
+     "fromM": 450,
+     "toM": 500,
+     "axis, within 15 degrees": {
+      "runM": 0.12444991757490007,
+      "theirsM": 0.133876,
+      "runLessTheirsM": -0.00942608242509993
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.13620680206399188,
+      "theirsM": 0.1336693386773547,
+      "runLessTheirsM": 0.0025374633866371843
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.12447508949471386,
+      "theirsM": 0.13388,
+      "runLessTheirsM": -0.009404910505286135
+     }
+    },
+    {
+     "fromM": 500,
+     "toM": 550,
+     "axis, within 15 degrees": {
+      "runM": 0.10978981423268225,
+      "theirsM": 0.11922262773722628,
+      "runLessTheirsM": -0.00943281350454403
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.12353867679574244,
+      "theirsM": 0.11889617486338798,
+      "runLessTheirsM": 0.004642501932354465
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.10981841616348198,
+      "theirsM": 0.11923357664233578,
+      "runLessTheirsM": -0.009415160478853796
+     }
+    },
+    {
+     "fromM": 550,
+     "toM": 600,
+     "axis, within 15 degrees": {
+      "runM": 0.09344767482940285,
+      "theirsM": 0.10314900662251654,
+      "runLessTheirsM": -0.009701331793113693
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.11013844583240243,
+      "theirsM": 0.10265224625623959,
+      "runLessTheirsM": 0.007486199576162839
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.0934832664298681,
+      "theirsM": 0.10315894039735098,
+      "runLessTheirsM": -0.009675673967482881
+     }
+    }
+   ],
+   "runAgainstFv1": {
+    "F": 0.9245684946471487,
+    "cellsWetInTheRunOnly": 410,
+    "cellsWetInTheirsOnly": 2352,
+    "cellsWhereTheRunIsShallowerByOver1mm": 17986,
+    "cellsWhereTheRunIsDeeperByOver1mm": 16930,
+    "volumeWhereTheRunIsShallowerM3": 4040.5643636771315,
+    "volumeWhereTheRunIsDeeperM3": 4052.574448783025,
+    "meanRelativeDifferenceWhereBothAreWet": 0.05378679142409247
+   },
+   "ringsAgainstFv1": [
+    {
+     "fromM": 0,
+     "toM": 50,
+     "axis, within 15 degrees": {
+      "runM": 0.3442255055126004,
+      "theirsM": 0.36669230769230765,
+      "runLessTheirsM": -0.022466802179707257
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.36090733263019575,
+      "theirsM": 0.3520740740740741,
+      "runLessTheirsM": 0.00883325855612166
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.3486929754091944,
+      "theirsM": 0.32607692307692304,
+      "runLessTheirsM": 0.022616052332271375
+     }
+    },
+    {
+     "fromM": 50,
+     "toM": 100,
+     "axis, within 15 degrees": {
+      "runM": 0.2768466404569515,
+      "theirsM": 0.28879487179487184,
+      "runLessTheirsM": -0.011948231337920334
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.28397867369059987,
+      "theirsM": 0.28330379746835443,
+      "runLessTheirsM": 0.0006748762222454352
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.27725690169206396,
+      "theirsM": 0.28171794871794875,
+      "runLessTheirsM": -0.00446104702588479
+     }
+    },
+    {
+     "fromM": 100,
+     "toM": 150,
+     "axis, within 15 degrees": {
+      "runM": 0.24013615422194245,
+      "theirsM": 0.2487692307692308,
+      "runLessTheirsM": -0.008633076547288343
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.24683643875324618,
+      "theirsM": 0.24683206106870229,
+      "runLessTheirsM": 4.377684543893645e-06
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.24027459063348414,
+      "theirsM": 0.24683076923076924,
+      "runLessTheirsM": -0.006556178597285106
+     }
+    },
+    {
+     "fromM": 150,
+     "toM": 200,
+     "axis, within 15 degrees": {
+      "runM": 0.2156397656943452,
+      "theirsM": 0.2230434782608696,
+      "runLessTheirsM": -0.00740371256652439
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.22252551499115136,
+      "theirsM": 0.22203825136612024,
+      "runLessTheirsM": 0.00048726362503112575
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.21571185088761685,
+      "theirsM": 0.2221521739130435,
+      "runLessTheirsM": -0.006440323025426659
+     }
+    },
+    {
+     "fromM": 200,
+     "toM": 250,
+     "axis, within 15 degrees": {
+      "runM": 0.19650774287794562,
+      "theirsM": 0.20315254237288136,
+      "runLessTheirsM": -0.006644799494935738
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.20385635678765338,
+      "theirsM": 0.20254893617021277,
+      "runLessTheirsM": 0.0013074206174406022
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.19655402342784145,
+      "theirsM": 0.2026271186440678,
+      "runLessTheirsM": -0.006073095216226343
+     }
+    },
+    {
+     "fromM": 250,
+     "toM": 300,
+     "axis, within 15 degrees": {
+      "runM": 0.18026290088640126,
+      "theirsM": 0.1863125,
+      "runLessTheirsM": -0.00604959911359873
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.18809925843518216,
+      "theirsM": 0.18585365853658536,
+      "runLessTheirsM": 0.002245599898596795
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.18029695222351463,
+      "theirsM": 0.18593749999999998,
+      "runLessTheirsM": -0.005640547776485344
+     }
+    },
+    {
+     "fromM": 300,
+     "toM": 350,
+     "axis, within 15 degrees": {
+      "runM": 0.1656280748515756,
+      "theirsM": 0.1711705882352941,
+      "runLessTheirsM": -0.0055425133837185
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.17414842941662842,
+      "theirsM": 0.17089085545722715,
+      "runLessTheirsM": 0.0032575739594012665
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.16565587129223416,
+      "theirsM": 0.17090588235294116,
+      "runLessTheirsM": -0.005250011060706994
+     }
+    },
+    {
+     "fromM": 350,
+     "toM": 400,
+     "axis, within 15 degrees": {
+      "runM": 0.15181531544704435,
+      "theirsM": 0.156984693877551,
+      "runLessTheirsM": -0.00516937843050666
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.16115391086088746,
+      "theirsM": 0.15668274111675126,
+      "runLessTheirsM": 0.004471169744136194
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.15184012206991257,
+      "theirsM": 0.15675510204081633,
+      "runLessTheirsM": -0.00491497997090376
+     }
+    },
+    {
+     "fromM": 400,
+     "toM": 450,
+     "axis, within 15 degrees": {
+      "runM": 0.13827359689431115,
+      "theirsM": 0.14320720720720723,
+      "runLessTheirsM": -0.004933610312896075
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.1486086118846476,
+      "theirsM": 0.14276510067114095,
+      "runLessTheirsM": 0.0058435112135066525
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.13829761379723168,
+      "theirsM": 0.14298198198198198,
+      "runLessTheirsM": -0.004684368184750293
+     }
+    },
+    {
+     "fromM": 450,
+     "toM": 500,
+     "axis, within 15 degrees": {
+      "runM": 0.12444991757490007,
+      "theirsM": 0.129296,
+      "runLessTheirsM": -0.004846082425099929
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.13620680206399188,
+      "theirsM": 0.12877755511022046,
+      "runLessTheirsM": 0.007429246953771423
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.12447508949471386,
+      "theirsM": 0.129116,
+      "runLessTheirsM": -0.004640910505286144
+     }
+    },
+    {
+     "fromM": 500,
+     "toM": 550,
+     "axis, within 15 degrees": {
+      "runM": 0.10978981423268225,
+      "theirsM": 0.11487956204379562,
+      "runLessTheirsM": -0.0050897478111133765
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.12353867679574244,
+      "theirsM": 0.11431147540983608,
+      "runLessTheirsM": 0.009227201385906367
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.10981841616348198,
+      "theirsM": 0.11470437956204381,
+      "runLessTheirsM": -0.0048859633985618295
+     }
+    },
+    {
+     "fromM": 550,
+     "toM": 600,
+     "axis, within 15 degrees": {
+      "runM": 0.09344767482940285,
+      "theirsM": 0.09940066225165563,
+      "runLessTheirsM": -0.005952987422252781
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.11013844583240243,
+      "theirsM": 0.09869051580698834,
+      "runLessTheirsM": 0.011447930025414083
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.0934832664298681,
+      "theirsM": 0.09920860927152317,
+      "runLessTheirsM": -0.005725342841655073
+     }
+    }
+   ]
+  },
+  {
+   "hours": 3,
+   "run": {
+    "volumeM3": 177005.79093694687,
+    "cellsWith1cm": 61424,
+    "meanDepthOfWetCellsM": 0.1151995663317503,
+    "largestDepthM": 0.5367009628580471,
+    "depthAtTheInflowCellM": 0.536700962858047,
+    "reachM": {
+     "alongTheAxis": 935.0,
+     "alongTheDiagonals": 1039.4469683442248,
+     "alongTheWall": 935.0
+    },
+    "volumeBySectorM3": {
+     "axis, within 15 degrees": 26836.79409318977,
+     "diagonal, 30 to 60 degrees": 64501.60689502726,
+     "wall, over 75 degrees": 26847.342864669474
+    }
+   },
+   "acc": {
+    "volumeM3": 177015.825,
+    "cellsWith1cm": 58752,
+    "meanDepthOfWetCellsM": 0.12046372889433553,
+    "largestDepthM": 0.54,
+    "depthAtTheInflowCellM": 0.54,
+    "reachM": {
+     "alongTheAxis": 970.0,
+     "alongTheDiagonals": 961.6652224137047,
+     "alongTheWall": 970.0
+    },
+    "volumeBySectorM3": {
+     "axis, within 15 degrees": 29586.299999999992,
+     "diagonal, 30 to 60 degrees": 58840.675,
+     "wall, over 75 degrees": 29589.599999999995
+    }
+   },
+   "fv1": {
+    "volumeM3": 176906.95,
+    "cellsWith1cm": 64150,
+    "meanDepthOfWetCellsM": 0.11015653936087295,
+    "largestDepthM": 0.515,
+    "depthAtTheInflowCellM": 0.515,
+    "reachM": {
+     "alongTheAxis": 1000.0,
+     "alongTheDiagonals": 1011.162697096763,
+     "alongTheWall": 1000.0
+    },
+    "volumeBySectorM3": {
+     "axis, within 15 degrees": 29607.950000000004,
+     "diagonal, 30 to 60 degrees": 58798.0,
+     "wall, over 75 degrees": 29513.249999999993
+    }
+   },
+   "runAgainstAcc": {
+    "F": 0.9242322349249047,
+    "cellsWetInTheRunOnly": 3702,
+    "cellsWetInTheirsOnly": 1030,
+    "cellsWhereTheRunIsShallowerByOver1mm": 37624,
+    "cellsWhereTheRunIsDeeperByOver1mm": 21338,
+    "volumeWhereTheRunIsShallowerM3": 7614.295615182764,
+    "volumeWhereTheRunIsDeeperM3": 7604.261552129628,
+    "meanRelativeDifferenceWhereBothAreWet": 0.02857393792740706
+   },
+   "ringsAgainstAcc": [
+    {
+     "fromM": 0,
+     "toM": 50,
+     "axis, within 15 degrees": {
+      "runM": 0.34582412623279724,
+      "theirsM": 0.36446153846153845,
+      "runLessTheirsM": -0.018637412228741213
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.36233328026020495,
+      "theirsM": 0.3741481481481481,
+      "runLessTheirsM": -0.01181486788794317
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.3502520762962529,
+      "theirsM": 0.3663846153846154,
+      "runLessTheirsM": -0.01613253908836254
+     }
+    },
+    {
+     "fromM": 50,
+     "toM": 100,
+     "axis, within 15 degrees": {
+      "runM": 0.2798773274440833,
+      "theirsM": 0.29500000000000004,
+      "runLessTheirsM": -0.01512267255591676
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.28677563169431086,
+      "theirsM": 0.295367088607595,
+      "runLessTheirsM": -0.008591456913284112
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.28027423716859245,
+      "theirsM": 0.29515384615384616,
+      "runLessTheirsM": -0.0148796089852537
+     }
+    },
+    {
+     "fromM": 100,
+     "toM": 150,
+     "axis, within 15 degrees": {
+      "runM": 0.24478689652514266,
+      "theirsM": 0.25813846153846154,
+      "runLessTheirsM": -0.013351565013318883
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.25111350424548334,
+      "theirsM": 0.2580458015267176,
+      "runLessTheirsM": -0.006932297281234234
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.2449170368314528,
+      "theirsM": 0.2581538461538461,
+      "runLessTheirsM": -0.013236809322393323
+     }
+    },
+    {
+     "fromM": 150,
+     "toM": 200,
+     "axis, within 15 degrees": {
+      "runM": 0.22202251074549742,
+      "theirsM": 0.23432608695652174,
+      "runLessTheirsM": -0.01230357621102432
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.22834908463834785,
+      "theirsM": 0.2342185792349727,
+      "runLessTheirsM": -0.005869494596624836
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.2220879891413679,
+      "theirsM": 0.2343586956521739,
+      "runLessTheirsM": -0.012270706510806001
+     }
+    },
+    {
+     "fromM": 200,
+     "toM": 250,
+     "axis, within 15 degrees": {
+      "runM": 0.20479633099235708,
+      "theirsM": 0.2163050847457627,
+      "runLessTheirsM": -0.011508753753405626
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.21134394520501673,
+      "theirsM": 0.21634468085106387,
+      "runLessTheirsM": -0.005000735646047139
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.20483658357490345,
+      "theirsM": 0.21632203389830512,
+      "runLessTheirsM": -0.011485450323401675
+     }
+    },
+    {
+     "fromM": 250,
+     "toM": 300,
+     "axis, within 15 degrees": {
+      "runM": 0.19068321806652969,
+      "theirsM": 0.20161111111111113,
+      "runLessTheirsM": -0.010927893044581444
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.19742757902158745,
+      "theirsM": 0.20157839721254356,
+      "runLessTheirsM": -0.004150818190956113
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.19071121314856962,
+      "theirsM": 0.2016111111111111,
+      "runLessTheirsM": -0.010899897962541483
+     }
+    },
+    {
+     "fromM": 300,
+     "toM": 350,
+     "axis, within 15 degrees": {
+      "runM": 0.178476097638806,
+      "theirsM": 0.18891176470588236,
+      "runLessTheirsM": -0.010435667067076354
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.1855264112088529,
+      "theirsM": 0.18898525073746314,
+      "runLessTheirsM": -0.0034588395286102303
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.17849732961168274,
+      "theirsM": 0.18891176470588236,
+      "runLessTheirsM": -0.01041443509419962
+     }
+    },
+    {
+     "fromM": 350,
+     "toM": 400,
+     "axis, within 15 degrees": {
+      "runM": 0.16748292538917897,
+      "theirsM": 0.17751020408163265,
+      "runLessTheirsM": -0.010027278692453678
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.17486891079631994,
+      "theirsM": 0.1775177664974619,
+      "runLessTheirsM": -0.0026488557011419556
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.16750015109162483,
+      "theirsM": 0.17751020408163265,
+      "runLessTheirsM": -0.010010052990007817
+     }
+    },
+    {
+     "fromM": 400,
+     "toM": 450,
+     "axis, within 15 degrees": {
+      "runM": 0.15728426596794082,
+      "theirsM": 0.16695045045045045,
+      "runLessTheirsM": -0.009666184482509638
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.16503620174046885,
+      "theirsM": 0.166910514541387,
+      "runLessTheirsM": -0.0018743128009181542
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.15729904725622926,
+      "theirsM": 0.1669639639639639,
+      "runLessTheirsM": -0.009664916707734644
+     }
+    },
+    {
+     "fromM": 450,
+     "toM": 500,
+     "axis, within 15 degrees": {
+      "runM": 0.1475485624746966,
+      "theirsM": 0.15689999999999998,
+      "runLessTheirsM": -0.009351437525303374
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.15582113424012717,
+      "theirsM": 0.15685571142284568,
+      "runLessTheirsM": -0.0010345771827185157
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.14756190021195295,
+      "theirsM": 0.156904,
+      "runLessTheirsM": -0.009342099788047037
+     }
+    },
+    {
+     "fromM": 500,
+     "toM": 550,
+     "axis, within 15 degrees": {
+      "runM": 0.13806565420321404,
+      "theirsM": 0.1472810218978102,
+      "runLessTheirsM": -0.00921536769459616
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.14699411694918688,
+      "theirsM": 0.14712477231329688,
+      "runLessTheirsM": -0.00013065536410999945
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.138078272147649,
+      "theirsM": 0.1472846715328467,
+      "runLessTheirsM": -0.009206399385197683
+     }
+    },
+    {
+     "fromM": 550,
+     "toM": 600,
+     "axis, within 15 degrees": {
+      "runM": 0.12864963178780073,
+      "theirsM": 0.13759271523178807,
+      "runLessTheirsM": -0.008943083443987337
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.13837952974456993,
+      "theirsM": 0.13750915141430947,
+      "runLessTheirsM": 0.0008703783302604629
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.12866211908754813,
+      "theirsM": 0.1376026490066225,
+      "runLessTheirsM": -0.008940529919074375
+     }
+    }
+   ],
+   "runAgainstFv1": {
+    "F": 0.9290586211134325,
+    "cellsWetInTheRunOnly": 946,
+    "cellsWetInTheirsOnly": 3672,
+    "cellsWhereTheRunIsShallowerByOver1mm": 31346,
+    "cellsWhereTheRunIsDeeperByOver1mm": 29052,
+    "volumeWhereTheRunIsShallowerM3": 6736.249522897183,
+    "volumeWhereTheRunIsDeeperM3": 6835.090459844049,
+    "meanRelativeDifferenceWhereBothAreWet": 0.05546596756741503
+   },
+   "ringsAgainstFv1": [
+    {
+     "fromM": 0,
+     "toM": 50,
+     "axis, within 15 degrees": {
+      "runM": 0.34582412623279724,
+      "theirsM": 0.3683846153846154,
+      "runLessTheirsM": -0.022560489151818186
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.36233328026020495,
+      "theirsM": 0.35370370370370374,
+      "runLessTheirsM": 0.008629576556501206
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.3502520762962529,
+      "theirsM": 0.32807692307692304,
+      "runLessTheirsM": 0.022175153219329835
+     }
+    },
+    {
+     "fromM": 50,
+     "toM": 100,
+     "axis, within 15 degrees": {
+      "runM": 0.2798773274440833,
+      "theirsM": 0.2921025641025641,
+      "runLessTheirsM": -0.012225236658480798
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.28677563169431086,
+      "theirsM": 0.28668354430379744,
+      "runLessTheirsM": 9.208739051341785e-05
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.28027423716859245,
+      "theirsM": 0.2851794871794871,
+      "runLessTheirsM": -0.004905250010894646
+     }
+    },
+    {
+     "fromM": 100,
+     "toM": 150,
+     "axis, within 15 degrees": {
+      "runM": 0.24478689652514266,
+      "theirsM": 0.2539076923076923,
+      "runLessTheirsM": -0.009120795782549623
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.25111350424548334,
+      "theirsM": 0.25199236641221373,
+      "runLessTheirsM": -0.0008788621667303875
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.2449170368314528,
+      "theirsM": 0.25204615384615386,
+      "runLessTheirsM": -0.007129117014701064
+     }
+    },
+    {
+     "fromM": 150,
+     "toM": 200,
+     "axis, within 15 degrees": {
+      "runM": 0.22202251074549742,
+      "theirsM": 0.22996739130434787,
+      "runLessTheirsM": -0.007944880558850453
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.22834908463834785,
+      "theirsM": 0.22901639344262298,
+      "runLessTheirsM": -0.0006673088042751241
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.2220879891413679,
+      "theirsM": 0.22921739130434785,
+      "runLessTheirsM": -0.007129402162979942
+     }
+    },
+    {
+     "fromM": 200,
+     "toM": 250,
+     "axis, within 15 degrees": {
+      "runM": 0.20479633099235708,
+      "theirsM": 0.21208474576271186,
+      "runLessTheirsM": -0.007288414770354773
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.21134394520501673,
+      "theirsM": 0.21155319148936172,
+      "runLessTheirsM": -0.00020924628434498826
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.20483658357490345,
+      "theirsM": 0.21161864406779662,
+      "runLessTheirsM": -0.006782060492893177
+     }
+    },
+    {
+     "fromM": 250,
+     "toM": 300,
+     "axis, within 15 degrees": {
+      "runM": 0.19068321806652969,
+      "theirsM": 0.19741666666666668,
+      "runLessTheirsM": -0.006733448600136999
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.19742757902158745,
+      "theirsM": 0.19709407665505227,
+      "runLessTheirsM": 0.0003335023665351766
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.19071121314856962,
+      "theirsM": 0.19713194444444446,
+      "runLessTheirsM": -0.0064207312958748375
+     }
+    },
+    {
+     "fromM": 300,
+     "toM": 350,
+     "axis, within 15 degrees": {
+      "runM": 0.178476097638806,
+      "theirsM": 0.18474117647058824,
+      "runLessTheirsM": -0.006265078831782234
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.1855264112088529,
+      "theirsM": 0.18449262536873154,
+      "runLessTheirsM": 0.0010337858401213706
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.17849732961168274,
+      "theirsM": 0.1845235294117647,
+      "runLessTheirsM": -0.006026199800081955
+     }
+    },
+    {
+     "fromM": 350,
+     "toM": 400,
+     "axis, within 15 degrees": {
+      "runM": 0.16748292538917897,
+      "theirsM": 0.17337755102040817,
+      "runLessTheirsM": -0.0058946256312291945
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.17486891079631994,
+      "theirsM": 0.17313197969543148,
+      "runLessTheirsM": 0.0017369311008884614
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.16750015109162483,
+      "theirsM": 0.17322448979591837,
+      "runLessTheirsM": -0.005724338704293536
+     }
+    },
+    {
+     "fromM": 400,
+     "toM": 450,
+     "axis, within 15 degrees": {
+      "runM": 0.15728426596794082,
+      "theirsM": 0.16276576576576576,
+      "runLessTheirsM": -0.005481499797824946
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.16503620174046885,
+      "theirsM": 0.16253691275167784,
+      "runLessTheirsM": 0.0024992889887910097
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.15729904725622926,
+      "theirsM": 0.1626261261261261,
+      "runLessTheirsM": -0.005327078869896834
+     }
+    },
+    {
+     "fromM": 450,
+     "toM": 500,
+     "axis, within 15 degrees": {
+      "runM": 0.1475485624746966,
+      "theirsM": 0.15270799999999998,
+      "runLessTheirsM": -0.005159437525303373
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.15582113424012717,
+      "theirsM": 0.15250501002004008,
+      "runLessTheirsM": 0.003316124220087091
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.14756190021195295,
+      "theirsM": 0.15263200000000002,
+      "runLessTheirsM": -0.005070099788047067
+     }
+    },
+    {
+     "fromM": 500,
+     "toM": 550,
+     "axis, within 15 degrees": {
+      "runM": 0.13806565420321404,
+      "theirsM": 0.14312773722627736,
+      "runLessTheirsM": -0.005062083023063324
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.14699411694918688,
+      "theirsM": 0.14277413479052822,
+      "runLessTheirsM": 0.004219982158658653
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.138078272147649,
+      "theirsM": 0.142985401459854,
+      "runLessTheirsM": -0.004907129312204994
+     }
+    },
+    {
+     "fromM": 550,
+     "toM": 600,
+     "axis, within 15 degrees": {
+      "runM": 0.12864963178780073,
+      "theirsM": 0.13349668874172185,
+      "runLessTheirsM": -0.004847056953921125
+     },
+     "diagonal, 30 to 60 degrees": {
+      "runM": 0.13837952974456993,
+      "theirsM": 0.1332246256239601,
+      "runLessTheirsM": 0.005154904120609843
+     },
+     "wall, over 75 degrees": {
+      "runM": 0.12866211908754813,
+      "theirsM": 0.1334271523178808,
+      "runLessTheirsM": -0.0047650332303326715
+     }
+    }
+   ]
+  }
+ ]
+}

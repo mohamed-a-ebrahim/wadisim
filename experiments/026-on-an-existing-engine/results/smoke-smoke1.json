@@ -1,0 +1,180 @@
+{
+ "what": "experiment 026: block \"smoke\", hidden page; times indicative",
+ "startedAt": "2026-11-25T10:07:37.936Z",
+ "madeBy": {
+  "recordedAt": "2026-11-25T10:07:37.936Z",
+  "node": "24.18.0",
+  "nodePath": "/opt/homebrew/Cellar/node@24/24.18.0/bin/node",
+  "nodePinned": "24.18.0",
+  "v8": "13.6.233.17-node.50",
+  "platform": "darwin arm64",
+  "osRelease": "27.2.0",
+  "cpu": "Apple M4",
+  "commit": "425045550b23e92d29ffd4df4f0a958f1c6b7924",
+  "treeClean": false,
+  "changed": [
+   " M <a file not published>",
+   " M .dependency-cruiser.cjs",
+   " M package-lock.json",
+   " M package.json",
+   " M tools/check_site.py",
+   " M tools/package.py",
+   "?? apps/viewer-giro3d/",
+   "?? data/runs/paiporta-domain/",
+   "?? docs/adr/015-the-turn.md",
+   "?? experiments/026-on-an-existing-engine/",
+   "?? modules/giro3d/",
+   "?? tools/cog.py"
+  ],
+  "changedCount": 12,
+  "options": {
+   "site": "paiporta-pilot",
+   "limit": "4",
+   "name": "smoke1",
+   "steps": "25",
+   "results": "experiments/026-on-an-existing-engine/results",
+   "shots-folder": ".scratch/qa/026",
+   "block": "smoke"
+  }
+ },
+ "options": {
+  "site": "paiporta-pilot",
+  "limit": "4",
+  "name": "smoke1",
+  "steps": "25",
+  "results": "experiments/026-on-an-existing-engine/results",
+  "shots-folder": ".scratch/qa/026",
+  "block": "smoke"
+ },
+ "loadAtStart": {
+  "loadAverage1m5m15m": [
+   3.4306640625,
+   3.35205078125,
+   3.578125
+  ],
+  "logicalCpus": 10,
+  "at": "2026-11-25T10:07:37.972Z"
+ },
+ "stoppedAtLimit": false,
+ "browser": {
+  "version": "Chrome/157.0.8103.38",
+  "launchedAs": "open",
+  "flags": [
+   "--user-data-dir=<repo>/.scratch/browser-profile-9335",
+   "--remote-debugging-port=9335",
+   "--no-first-run",
+   "--no-default-browser-check",
+   "--window-size=1440,900",
+   "--use-mock-keychain",
+   "--disable-background-timer-throttling",
+   "--disable-renderer-backgrounding"
+  ]
+ },
+ "open": {
+  "readySeconds": 2.121,
+  "idleAfterReadySeconds": 0.263,
+  "loadSeconds": 2.384,
+  "timings": {
+   "package": 55.10000002384186,
+   "scene": 157.7999999821186,
+   "flood": 87.90000000596046,
+   "coupling": 63.80000001192093
+  },
+  "loadTimings": {
+   "fetchMs": 20.19999995827675,
+   "parseMs": 31.000000029802322,
+   "buildMs": 3.800000011920929,
+   "totalMs": 55,
+   "longestBlockMs": 34.20000001788139
+  }
+ },
+ "engine": {
+  "parts": 7099,
+  "lines": 641,
+  "canvas": {
+   "width": 1440,
+   "height": 693,
+   "clientWidth": 1440,
+   "clientHeight": 693,
+   "devicePixelRatio": 2
+  },
+  "memory": {
+   "giro3d": {
+    "gpuMemory": 10103976,
+    "cpuMemory": 10103976
+   },
+   "renderer": {
+    "geometries": 6950,
+    "textures": 21
+   }
+  }
+ },
+ "frames": {
+  "runId": "flood-gpu-1-0",
+  "steps": 100,
+  "time": 14.134925765692284,
+  "running": false,
+  "stopped": null,
+  "ratio": null,
+  "stepsLastFrame": 0,
+  "pace": {
+   "kind": "ratio",
+   "simulatedPerSecond": 60,
+   "maxStepsPerFrame": 30
+  },
+  "timeStep": 0.1413492576569226,
+  "cellSize": 2,
+  "cells": 250000,
+  "blockedCells": 107394,
+  "stepping": 1,
+  "scenarioOn": false,
+  "shownRun": "base",
+  "wallMs": 404.30000001192093,
+  "frames": 24
+ },
+ "mapping": {
+  "stamp": {
+   "runId": "flood-gpu-1-0",
+   "steps": 100,
+   "time": 14.134925765692284
+  },
+  "cells": 250000,
+  "differ": 0,
+  "wet": 451,
+  "glError": 0
+ },
+ "reads": {
+  "inFrames": 0,
+  "first": [],
+  "outside": 5,
+  "intervalReads": [
+   0
+  ]
+ },
+ "screen": {
+  "floodState": "0 min 14 s of the flood so far, paused.",
+  "shownRun": "On the screen: the water as the place is, without street-barrier. Only this case runs.",
+  "pace": "The clock runs at 60 times real time: a minute of the flood every second.",
+  "sun": "2026-11-25, 14:00 local solar time (14:01 UTC). The sun is 22° high, in the south-south-west (214° from true north). Today at 14:00 is the default.",
+  "status": "site: paiporta-pilot   frame: EPSG:25830, vertical datum unknown\nengine: Giro3D, its plain look; the terrain from the package's COG; 7099 solids, 641 lines draped; the sun from modules/sun\nscenario: street-barrier, version 1; 1 barrier drawn\nlayers: buildings 1638; building_parts 7137; parcels 1745; roads 641\nload 55 ms, scene 158 ms, flood 88 ms, link 64 ms\nflood: 14.1 s simulated, paused; 2 m cells, 250000 of them, 107394 blocked; 1 run(s) stepping\nwater shown: the base run; on WebGL 2, on the engine's context\nresults per feature: base not read; identity 0ca8172500d2"
+ },
+ "picture": {
+  "file": ".scratch/qa/026/smoke-paiporta-pilot-smoke1.png",
+  "bytes": 1630932,
+  "sha256": "617d857e787fc5ac1950cf47f23595e71aa5ba926e8955fd125c9be06b844379"
+ },
+ "errors": [
+  "warn: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.",
+  "warn: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+ ],
+ "loadAtEnd": {
+  "loadAverage1m5m15m": [
+   3.39599609375,
+   3.34619140625,
+   3.57470703125
+  ],
+  "logicalCpus": 10,
+  "at": "2026-11-25T10:07:43.795Z"
+ },
+ "blockSeconds": 5.822
+}

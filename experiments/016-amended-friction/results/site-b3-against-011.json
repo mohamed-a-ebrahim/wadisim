@@ -1,0 +1,215 @@
+{
+ "what": "experiment 016, task D.5: the second site's 3,200 m3/s run to 3,000 s with ADR-004 amendment 4 against experiment 011's, by the rule of experiment 011's task B.3",
+ "rule": {
+  "differenceM": 0.05,
+  "wetM": 0.1
+ },
+ "experiment011": {
+  "madeBy": null,
+  "options": {
+   "name": "b3-engine-full",
+   "solver": "engine",
+   "site": "paiporta-pilot",
+   "dischargeM3S": 3200,
+   "rampSeconds": 120,
+   "untilSeconds": 3000,
+   "step": "full",
+   "outflow": "critical flow, relaxed",
+   "edgeRelaxPerStep": 0.2,
+   "manning": 0.035,
+   "depthCap": 10,
+   "inflowColumns": [
+    459,
+    539
+   ]
+  },
+  "timeStep": 0.0706746288284613,
+  "steps": 42449,
+  "reachedSeconds": 3000.0673191387373,
+  "failure": null,
+  "stoppedAtLimit": false,
+  "wallSeconds": 2133.556,
+  "largestDepthOverTheRunM": 9.254653930664062,
+  "cellsThatReached10cm": 193862,
+  "atTheEnd": {
+   "wetCells1cm": 211894,
+   "wetCells10cm": 164762,
+   "wetCellsAgainstABuilding10cm": 12215,
+   "deepestM": 8.729875752708304,
+   "deepestAtColRow": [
+    481,
+    0
+   ],
+   "largestChangeOfDepthOverTheLast100SecondsM": 0.5267255846778749
+  },
+  "volumes": {
+   "inM3": 9408215.421627045,
+   "storedM3": 382293.28540082654,
+   "outM3": 9025922.13622621,
+   "clampedM3": 9.596395698371444e-16,
+   "balanceLessClampM3": -7.450581556563398e-09
+  },
+  "limits": {},
+  "cellsWith10cmAtTheEnd": {
+   "all": 164762,
+   "outsideTheChannel": 111704
+  },
+  "cellsThatReached10cmOutsideTheChannel": 140648,
+  "depthAlongTheChannelBedAtTheEndM": {
+   "median": 7.956344127655029,
+   "smallest": 7.3542585372924805,
+   "largest": 8.34202766418457
+  }
+ },
+ "amended": {
+  "madeBy": {
+   "recordedAt": "2026-11-19T05:08:05.472Z",
+   "node": "24.18.0",
+   "nodePath": "/opt/homebrew/Cellar/node@24/24.18.0/bin/node",
+   "nodePinned": "24.18.0",
+   "v8": "13.6.233.17-node.50",
+   "platform": "darwin arm64",
+   "osRelease": "27.0.0",
+   "cpu": "Apple M4",
+   "commit": "0b8b372c576c61b2f9ac3fda9802ace581343ee5",
+   "treeClean": false,
+   "changed": [
+    " M experiments/014-benchmark/gpu.mjs",
+    "?? experiments/016-amended-friction/node/",
+    "?? experiments/016-amended-friction/results/",
+    "?? experiments/016-amended-friction/vitest.run.config.ts"
+   ],
+   "changedCount": 4,
+   "options": {
+    "name": "b3-engine-full",
+    "solver": "engine",
+    "site": "paiporta-pilot",
+    "dischargeM3S": 3200,
+    "rampSeconds": 120,
+    "untilSeconds": 3000,
+    "step": "full",
+    "outflow": "critical flow, relaxed",
+    "edgeRelaxPerStep": 0.2,
+    "theta": 0.9,
+    "manning": 0.035,
+    "depthCap": 10,
+    "stabiliserDepth": 10,
+    "inflowColumns": [
+     459,
+     539
+    ]
+   }
+  },
+  "options": {
+   "name": "b3-engine-full",
+   "solver": "engine",
+   "site": "paiporta-pilot",
+   "dischargeM3S": 3200,
+   "rampSeconds": 120,
+   "untilSeconds": 3000,
+   "step": "full",
+   "outflow": "critical flow, relaxed",
+   "edgeRelaxPerStep": 0.2,
+   "theta": 0.9,
+   "manning": 0.035,
+   "depthCap": 10,
+   "stabiliserDepth": 10,
+   "inflowColumns": [
+    459,
+    539
+   ]
+  },
+  "timeStep": 0.0706746288284613,
+  "steps": 42449,
+  "reachedSeconds": 3000.0673191387373,
+  "failure": null,
+  "stoppedAtLimit": false,
+  "wallSeconds": 1049.331,
+  "largestDepthOverTheRunM": 9.326593399047852,
+  "cellsThatReached10cm": 236847,
+  "atTheEnd": {
+   "wetCells1cm": 272016,
+   "wetCells10cm": 224433,
+   "wetCellsAgainstABuilding10cm": 19036,
+   "deepestM": 9.0048290313349,
+   "deepestAtColRow": [
+    481,
+    0
+   ],
+   "largestChangeOfDepthOverTheLast100SecondsM": 0.143464708686183
+  },
+  "volumes": {
+   "inM3": 9408215.421627045,
+   "storedM3": 423092.8200598289,
+   "outM3": 8985122.60156718,
+   "clampedM3": 6.61607403053865e-16,
+   "balanceLessClampM3": -3.5390258496995587e-08
+  },
+  "limits": {
+   "facesTheDonorLimitCut": 8695680,
+   "cellsWhoseOutgoingFacesWereScaled": 3640212,
+   "perSimulatedSecond": {
+    "donor": 2898.4949586052508,
+    "scaled": 1213.3767721735778
+   }
+  },
+  "cellsWith10cmAtTheEnd": {
+   "all": 224433,
+   "outsideTheChannel": 171300
+  },
+  "cellsThatReached10cmOutsideTheChannel": 183628,
+  "depthAlongTheChannelBedAtTheEndM": {
+   "median": 8.247536659240723,
+   "smallest": 7.4003119468688965,
+   "largest": 8.59796142578125
+  }
+ },
+ "amendedAgainstExperiment011": {
+  "cellsThatDifferByMoreThan5cm": 206893,
+  "cellsWith10cmOrMoreInEitherRun": 238622,
+  "share": 0.8670323775678689,
+  "cellsOver": {
+   "1cm": 270567,
+   "2cm": 254173,
+   "5cm": 206893,
+   "10cm": 123241,
+   "20cm": 37404,
+   "50cm": 525,
+   "100cm": 93
+  },
+  "deeperThanExperiment011": {
+   "1cm": 219120,
+   "2cm": 206274,
+   "5cm": 168936,
+   "10cm": 108870,
+   "20cm": 37214,
+   "50cm": 485,
+   "100cm": 93
+  },
+  "shallowerThanExperiment011": {
+   "1cm": 51447,
+   "2cm": 47899,
+   "5cm": 37957,
+   "10cm": 14371,
+   "20cm": 190,
+   "50cm": 40,
+   "100cm": 0
+  },
+  "largestDifferenceM": 1.7479115724563599,
+  "at": {
+   "row": 483,
+   "col": 279,
+   "amendedM": 1.7479115724563599,
+   "experiment011M": 0.0,
+   "insideTheChannel": false
+  },
+  "over5cmInsideTheChannel": 43810,
+  "over5cmOutsideTheChannel": 163083,
+  "medianSizeOverWetCellsM": 0.1032266765832901,
+  "meanOfAmendedLessExperiment011OverWetCellsM": 0.09015675002858883,
+  "atTheEnd": {
+   "medianOfAmendedLessExperiment011WhereBothAreWetM": 0.15759386867284775,
+   "alongTheChannelBedMedianM": 0.2158050537109375
+  }
+ }
+}
