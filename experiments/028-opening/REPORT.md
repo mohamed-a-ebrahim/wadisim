@@ -1,7 +1,7 @@
 # Experiment 028: Opening the lab: a first run for a stranger
 
 - **Date:** 2026-12-29
-- **Plan step:** the opening ordered by D-092. The lab stays parked.
+- **Plan step:** the opening ordered by D-092.
 - **Question:** can someone with a clean clone get from nothing to a flood
   moving on the screen, with data anyone can fetch, and can the pictures of the
   public pages be made from the running tool?
